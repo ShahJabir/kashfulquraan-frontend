@@ -1,40 +1,184 @@
-import React from 'react'
-import { Button } from './ui/button'
-import Link from 'next/link'
-import { ArrowUpRight } from 'lucide-react'
+"use client";
+import React from "react";
+import { Button } from "./ui/button";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 
 const Navbar = () => {
   return (
-    <div className='px-2 md:px-40 py-1 md:py-2'>
-    <div className='mb-3 text-black flex justify-between items-center'>
+    <div className="px-2 md:px-40 py-1 md:py-2">
+      {/* Top Section */}
+      <div className="mb-3 text-black flex justify-between items-center">
         <div>
-            <h1 className=' text-xl md:text-2xl font-bold'>Kashful Quraan</h1>
+          <h1 className=" text-xl md:text-2xl font-bold">Kashful Quraan</h1>
         </div>
-        <div className='hidden md:absolute md:top-2 md:left-1/2 md:-translate-x-1/2 md:flex md:items-center md:gap-2 text-2xl font-bold'>
-            logo
+        <div className="hidden md:absolute md:top-2 md:left-1/2 md:-translate-x-1/2 md:flex md:items-center md:gap-2 text-2xl font-bold">
+          logo
         </div>
-        <div className='flex  gap-2 md:gap-8 items-center'>
-            <Link href="/login">Login</Link>
-            <Button className='bg-green-600 text-white hover:bg-green-700 md:px-4 md:py-5 px-2 py-3 rounded-full'>
-                Registration
-                <span className="bg-white rounded-full p-1">
-        <ArrowUpRight className="h-4 w-4 text-green-600" />
-      </span>
-            </Button>
+        <div className="flex gap-2 md:gap-8 items-center">
+          <Link href="/login">লগইন</Link>
+          <Button className="bg-green-600 text-white hover:bg-green-700 md:px-4 md:py-5 px-2 py-3 rounded-full">
+            এডমিশন
+            <span className="bg-white rounded-full p-1">
+              <ArrowUpRight className="h-4 w-4 text-green-600" />
+            </span>
+          </Button>
         </div>
-    </div>
-    <div className='mt-3 md:px-10 flex gap-1 md:gap-8 text-sm md:text-lg font-medium text-gray-600 justify-around'>
-        <Link href="/">Home</Link>
-        <Link href="/about">About</Link>
-        <Link href="/division">Division</Link>
-        <Link href="/admission">Admission</Link>
-        <Link href="/address">Address</Link>
-        <Link href="/speciality">Speciality</Link>
-        <Link href="/media">Media</Link>
-        <Link href="/contact">Contact</Link>
-    </div>
-    </div>
-  )
-}
+      </div>
 
-export default Navbar
+      {/* Nav Links */}
+      <div className="mt-3 md:px-10 flex gap-1 md:gap-8 text-sm md:text-lg font-medium text-gray-600 justify-around">
+        <Link href="/" className="hover:text-orange-500">
+          হোম
+        </Link>
+
+        {/* পরিচিতি Dropdown */}
+        <div className="relative group">
+          <Link href="/about" className="hover:text-orange-500">
+            পরিচিতি
+          </Link>
+
+          {/* dropdown */}
+          <div className="absolute left-0 top-full w-56 bg-white shadow-lg border rounded-md z-50 hidden group-hover:block">
+            <ul className="flex flex-col text-sm">
+              <li>
+                <Link
+                  href="/about/overview"
+                  className="block px-4 py-2 hover:bg-orange-100"
+                >
+                  এক নজরে মাদরাসা
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/about/chairman"
+                  className="block px-4 py-2 hover:bg-orange-100"
+                >
+                  চেয়ারম্যানের বাণী
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/about/mission"
+                  className="block px-4 py-2 hover:bg-orange-100"
+                >
+                  লক্ষ্য ও উদ্দেশ্য
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/about/features"
+                  className="block px-4 py-2 hover:bg-orange-100"
+                >
+                  বৈশিষ্ট্য
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/about/plan"
+                  className="block px-4 py-2 hover:bg-orange-100"
+                >
+                  প্রতিষ্ঠার পরিকল্পনা
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/about/teachers"
+                  className="block px-4 py-2 hover:bg-orange-100"
+                >
+                  শিক্ষক মন্ডলীর তথ্য
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/about/staff"
+                  className="block px-4 py-2 hover:bg-orange-100"
+                >
+                  কর্মকর্তা কর্মচারী
+                </Link>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        {/* জেনারেল বিভাগ Dropdown */}
+<div className="relative group">
+  <Link href="/division" className="hover:text-orange-500">
+    বিভাগ
+  </Link>
+  <div className="absolute left-0 top-full w-56 bg-white shadow-lg border rounded-md z-50 hidden group-hover:block">
+    <ul className="flex flex-col text-sm">
+      <li>
+        <Link
+          href="/division/curriculum"
+          className="block px-4 py-2 hover:bg-orange-100"
+        >
+          আমাদের পাঠ্যক্রম
+        </Link>
+      </li>
+      <li>
+        <Link
+          href="/division/rules"
+          className="block px-4 py-2 hover:bg-orange-100"
+        >
+          নিয়মাবলী
+        </Link>
+      </li>
+      <li>
+        <Link
+          href="/division/class-teachers"
+          className="block px-4 py-2 hover:bg-orange-100"
+        >
+          শ্রেণী শিক্ষকের তালিকা
+        </Link>
+      </li>
+      <li>
+        <Link
+          href="/division/class-routine"
+          className="block px-4 py-2 hover:bg-orange-100"
+        >
+          ক্লাস রুটিন
+        </Link>
+      </li>
+      <li>
+        <Link
+          href="/division/exams"
+          className="block px-4 py-2 hover:bg-orange-100"
+        >
+          পরিক্ষা
+        </Link>
+      </li>
+      <li>
+        <Link
+          href="/division/holidays"
+          className="block px-4 py-2 hover:bg-orange-100"
+        >
+          ছুটির তালিকা
+        </Link>
+      </li>
+    </ul>
+  </div>
+</div>
+
+
+        <Link href="/admission" className="hover:text-orange-500">
+          ভর্তি
+        </Link>
+        <Link href="/address" className="hover:text-orange-500">
+          আবাসন
+        </Link>
+        <Link href="/speciality" className="hover:text-orange-500">
+          বৈশিষ্ট্য
+        </Link>
+        <Link href="/media" className="hover:text-orange-500">
+          মিডিয়া
+        </Link>
+        <Link href="/contact" className="hover:text-orange-500">
+          যোগাযোগ
+        </Link>
+      </div>
+    </div>
+  );
+};
+
+export default Navbar;
