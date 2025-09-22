@@ -6,9 +6,9 @@ import { ArrowUpRight } from "lucide-react";
 
 const Navbar = () => {
   return (
-    <div className="px-2 md:px-40 py-1 md:py-2">
+    <div className="mx-auto w-full max-w-full px-4 py-8 md:py-12 bg-gray-100">
       {/* Top Section */}
-      <div className="mb-3 text-black flex justify-between items-center">
+      <div className="mb-3 md:px-35 text-black flex justify-between items-center">
         <div>
           <h1 className=" text-xl md:text-2xl font-bold">Kashful Quraan</h1>
         </div>
@@ -27,7 +27,7 @@ const Navbar = () => {
       </div>
 
       {/* Nav Links */}
-      <div className="mt-3 md:px-10 flex gap-1 md:gap-8 text-sm md:text-lg font-medium text-gray-600 justify-around">
+      <div className="mt-3 md:px-20 flex gap-1 md:gap-1 text-sm md:text-lg font-medium text-gray-600 justify-around">
         <Link href="/" className="hover:text-orange-500">
           হোম
         </Link>
@@ -102,64 +102,63 @@ const Navbar = () => {
         </div>
 
         {/* জেনারেল বিভাগ Dropdown */}
-<div className="relative group">
-  <Link href="/division" className="hover:text-orange-500">
-    বিভাগ
-  </Link>
-  <div className="absolute left-0 top-full w-56 bg-white shadow-lg border rounded-md z-50 hidden group-hover:block">
-    <ul className="flex flex-col text-sm">
-      <li>
-        <Link
-          href="/division/curriculum"
-          className="block px-4 py-2 hover:bg-orange-100"
-        >
-          আমাদের পাঠ্যক্রম
-        </Link>
-      </li>
-      <li>
-        <Link
-          href="/division/rules"
-          className="block px-4 py-2 hover:bg-orange-100"
-        >
-          নিয়মাবলী
-        </Link>
-      </li>
-      <li>
-        <Link
-          href="/division/class-teachers"
-          className="block px-4 py-2 hover:bg-orange-100"
-        >
-          শ্রেণী শিক্ষকের তালিকা
-        </Link>
-      </li>
-      <li>
-        <Link
-          href="/division/class-routine"
-          className="block px-4 py-2 hover:bg-orange-100"
-        >
-          ক্লাস রুটিন
-        </Link>
-      </li>
-      <li>
-        <Link
-          href="/division/exams"
-          className="block px-4 py-2 hover:bg-orange-100"
-        >
-          পরিক্ষা
-        </Link>
-      </li>
-      <li>
-        <Link
-          href="/division/holidays"
-          className="block px-4 py-2 hover:bg-orange-100"
-        >
-          ছুটির তালিকা
-        </Link>
-      </li>
-    </ul>
-  </div>
-</div>
-
+        <div className="relative group">
+          <Link href="/division" className="hover:text-orange-500">
+            বিভাগ
+          </Link>
+          <div className="absolute left-0 top-full w-56 bg-white shadow-lg border rounded-md z-50 hidden group-hover:block">
+            <ul className="flex flex-col text-sm">
+              <li>
+                <Link
+                  href="/division/curriculum"
+                  className="block px-4 py-2 hover:bg-orange-100"
+                >
+                  আমাদের পাঠ্যক্রম
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/division/rules"
+                  className="block px-4 py-2 hover:bg-orange-100"
+                >
+                  নিয়মাবলী
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/division/class-teachers"
+                  className="block px-4 py-2 hover:bg-orange-100"
+                >
+                  শ্রেণী শিক্ষকের তালিকা
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/division/class-routine"
+                  className="block px-4 py-2 hover:bg-orange-100"
+                >
+                  ক্লাস রুটিন
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/division/exams"
+                  className="block px-4 py-2 hover:bg-orange-100"
+                >
+                  পরিক্ষা
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/division/holidays"
+                  className="block px-4 py-2 hover:bg-orange-100"
+                >
+                  ছুটির তালিকা
+                </Link>
+              </li>
+            </ul>
+          </div>
+        </div>
 
         <Link href="/admission" className="hover:text-orange-500">
           ভর্তি
