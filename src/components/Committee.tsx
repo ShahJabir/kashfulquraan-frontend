@@ -55,16 +55,6 @@ export default function Committee() {
   return (
     <section className="py-16 px-6 md:px-16 bg-white">
       <div className="max-w-7xl mx-auto">
-        {/* Section Header */}
-        <div className="text-center mb-12">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4 font-serif">
-            Committe
-          </h2>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            আমাদের অভিজ্ঞ ও দক্ষ শিক্ষক মণ্ডলী যারা আপনাদের সেবায় নিয়োজিত
-          </p>
-        </div>
-
         {/* Committee Members Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {committeeMembers.map((member) => (
@@ -143,41 +133,6 @@ export default function Committee() {
               </div>
             </div>
           ))}
-        </div>
-
-        {/* Additional Info Section */}
-        <div className="mt-16 text-center">
-          <div className="bg-gradient-to-r from-[#d4c4a0] to-[#e0d1b0] rounded-xl p-8">
-            <h3 className="text-2xl font-bold text-[#2c1810] mb-4 font-serif">
-              আমাদের শিক্ষক মণ্ডলী সম্পর্কে
-            </h3>
-            <p className="text-[#2c1810] opacity-80 max-w-3xl mx-auto leading-relaxed mb-6">
-              আমাদের প্রতিষ্ঠানে রয়েছে অভিজ্ঞ ও যোগ্য শিক্ষকমণ্ডলী যারা ইসলামী
-              শিক্ষার পাশাপাশি আধুনিক শিক্ষায়ও পারদর্শী। তাঁরা শিক্ষার্থীদের
-              সর্বাঙ্গীণ উন্নতির জন্য নিরলসভাবে কাজ করে যাচ্ছেন।
-            </p>
-
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
-              <div className="text-center">
-                <div className="text-3xl font-bold text-[#2c1810] mb-2">
-                  ৫০+
-                </div>
-                <div className="text-[#2c1810] opacity-80">অভিজ্ঞ শিক্ষক</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-[#2c1810] mb-2">
-                  ১৫+
-                </div>
-                <div className="text-[#2c1810] opacity-80">বছরের অভিজ্ঞতা</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-[#2c1810] mb-2">
-                  ১০০০+
-                </div>
-                <div className="text-[#2c1810] opacity-80">সফল শিক্ষার্থী</div>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </section>
