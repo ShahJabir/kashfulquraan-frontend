@@ -1,6 +1,6 @@
 import Image from "next/image"
 
-export default function MessageSection() {
+export default function MessageSection( props: { title?: string } ) {
   return (
     <section 
       className="py-16 px-6 md:px-16 relative overflow-hidden"
@@ -19,7 +19,7 @@ export default function MessageSection() {
         {/* Text Section */}
         <div className="order-2 lg:order-1">
           <h2 className="text-3xl md:text-4xl font-bold text-[#2c1810] mb-6 font-serif">
-            অধ্যক্ষের বাণী
+            {props.title ?? 'অধ্যক্ষের বাণী'}
           </h2>
           <div className="bg-white/80 backdrop-blur-sm p-6 rounded-lg shadow-lg border border-[#d4af37]/20">
             <p className="text-[#2c1810] leading-relaxed text-justify mb-4 text-base md:text-lg">

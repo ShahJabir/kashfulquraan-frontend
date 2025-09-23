@@ -198,19 +198,6 @@ export default function ContactUs() {
               </div>
             </div>
           </div>
-
-          {/* Institution Info */}
-          <div className="mt-8 p-6 bg-gradient-to-r from-[#d4c4a0] to-[#e0d1b0] rounded-xl">
-            <div className="text-center">
-              <h4 className="text-xl font-bold text-[#2c1810] mb-2 font-serif">
-                তামীর উম্মিল্লাত দারুল উলূম মাদ্রাসা
-              </h4>
-              <p className="text-[#2c1810] opacity-80 text-sm">
-                ইসলামী শিক্ষা ও আধুনিক জ্ঞান-বিজ্ঞানের সমন্বয়ে গড়ে তুলছি আদর্শ
-                মুসলিম প্রজন্ম
-              </p>
-            </div>
-          </div>
         </div>
       </div>
     </footer>
