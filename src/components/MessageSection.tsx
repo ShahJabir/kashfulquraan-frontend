@@ -68,7 +68,7 @@ export default function MessageSection( props: { title?: string } ) {
             <div className="relative p-12">
               <div className="bg-white rounded-lg overflow-hidden shadow-2xl border-4 border-[#d4af37]">
                 <Image
-                  src="/principal.png" // Replace with your image path
+                  src="/placeholder.svg" // Replace with your image path
                   alt="অধ্যক্ষ ড. মোঃ ফেয়জুর রহমান"
                   width={320}
                   height={400}

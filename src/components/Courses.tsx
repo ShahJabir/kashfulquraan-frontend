@@ -1,137 +1,89 @@
-"use client";
 
-import { GraduationCap, ArrowRight } from "lucide-react";
 
-interface Course {
-  id: string;
-  title: string;
-  categories: string[];
-  isAdmissionOpen: boolean;
-  description?: string;
-}
+import { Course } from "@/types/courses";
+import { InteractiveCard } from "./cards/interactiveCard";
+
 
 const coursesData: Course[] = [
   {
     id: "1",
-    title: "দাখিল",
+    title: "হিফয বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: false,
     description: "মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
   },
   {
     id: "2",
-    title: "আলিম",
+    title: "নূরাণী মক্তব বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: false,
     description: "উচ্চ মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
   },
   {
     id: "3",
-    title: "কামিল",
+    title: "নাজরানা বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: true,
     description: "স্নাতক স্তরের ইসলামী শিক্ষা কোর্স",
   },
   {
     id: "4",
-    title: "আলিম",
+    title: "শুনানি বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: false,
     description: "উচ্চ মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
   },
   {
     id: "5",
-    title: "হিফজুল বিভাগ",
+    title: "কিতাব বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: false,
     description: "পবিত্র কুরআন হিফজ কোর্স",
   },
   {
     id: "6",
-    title: "ইবতেদায়ী",
+    title: "সাংস্কৃতিক বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: false,
     description: "প্রাথমিক স্তরের ইসলামী শিক্ষা কোর্স",
   },
 ];
 
+
 export default function Courses() {
   return (
-    <section className="py-16 px-6 md:px-16 bg-gray-50">
-      <div className="max-w-7xl mx-auto">
+    <section className="py-16 px-6 md:px-16 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden">
+      {/* Background Pattern */}
+      <div className="absolute inset-0 opacity-5">
+        <div
+          className="w-full h-full"
+          style={{
+            backgroundImage: `
+              radial-gradient(circle at 25% 25%, rgba(212, 175, 55, 0.1) 0%, transparent 50%),
+              radial-gradient(circle at 75% 75%, rgba(244, 208, 63, 0.1) 0%, transparent 50%)
+            `,
+          }}
+        />
+      </div>
+
+      <div className="max-w-7xl mx-auto relative z-10">
         {/* Section Header */}
         <div className="text-center mb-12">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4 font-serif">
-            Cources
-          </h2>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+          <div className="inline-block">
+            <h2 className="text-2xl md:text-5xl font-bold mb-1 pt-3 font-serif bg-gradient-to-r from-[#8b6914] to-[#d4af37] bg-clip-text text-transparent">
+              বিভাগ
+            </h2>
+            <div className="h-1 bg-gradient-to-r from-[#d4af37] to-[#f4d03f] rounded-full mx-auto w-20"></div>
+          </div>
+          <p className="text-lg text-gray-600 max-w-2xl mx-auto mt-6 leading-relaxed">
             আমাদের প্রতিষ্ঠানে বিভিন্ন স্তরের ইসলামী শিক্ষার কোর্স সমূহ
           </p>
         </div>
 
         {/* Courses Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {coursesData.map((course) => (
-            <div
-              key={course.id}
-              className="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 relative overflow-hidden"
-            >
-              {/* Admission Status Badge */}
-              {course.isAdmissionOpen && (
-                <div className="absolute top-4 right-4">
-                  <div className="bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full flex items-center gap-1">
-                    <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
-                    Admission Going On!
-                  </div>
-                </div>
-              )}
-
-              {/* Course Icon */}
-              <div className="mb-6">
-                <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center">
-                  <GraduationCap className="w-8 h-8 text-orange-600" />
-                </div>
-              </div>
-
-              {/* Course Title */}
-              <h3 className="text-2xl font-bold text-gray-900 mb-4 font-serif">
-                {course.title}
-              </h3>
-
-              {/* Course Categories */}
-              <div className="flex flex-wrap gap-2 mb-6">
-                {course.categories.map((category, index) => (
-                  <span
-                    key={index}
-                    className="px-3 py-1 bg-orange-100 text-orange-700 text-sm font-medium rounded-full"
-                  >
-                    {category}
-                  </span>
-                ))}
-              </div>
-
-              {/* Course Description */}
-              {course.description && (
-                <p className="text-gray-600 text-sm mb-6 leading-relaxed">
-                  {course.description}
-                </p>
-              )}
-
-              {/* Action Button */}
-              <div className="mt-auto">
-                {course.isAdmissionOpen ? (
-                  <button className="w-full bg-green-500 hover:bg-green-600 text-white font-medium py-3 px-6 rounded-full transition-colors duration-300 flex items-center justify-center gap-2">
-                    Apply Now
-                    <ArrowRight className="w-4 h-4" />
-                  </button>
-                ) : (
-                  <button className="w-full border border-green-500 text-green-500 hover:bg-green-50 font-medium py-3 px-6 rounded-full transition-colors duration-300 flex items-center justify-center gap-2">
-                    Learn More
-                    <ArrowRight className="w-4 h-4" />
-                  </button>
-                )}
-              </div>
-            </div>
+            <InteractiveCard key={course.id} course={course} />
           ))}
         </div>
       </div>
