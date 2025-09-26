@@ -4,4 +4,5 @@ export interface Course {
   categories: string[];
   isAdmissionOpen: boolean;
   description?: string;
+  image?: string;
 }

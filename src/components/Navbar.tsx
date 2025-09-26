@@ -3,17 +3,24 @@ import React from "react";
 import { Button } from "./ui/button";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 
 const Navbar = () => {
   return (
-    <div className="mx-auto w-full max-w-full px-4 py-8 md:py-12 bg-gray-100">
+    <div className="mx-auto w-full max-w-full px-4 py-2 md:py-3 bg-gray-100">
       {/* Top Section */}
       <div className="mb-3 md:px-35 text-black flex justify-between items-center">
         <div>
           <h1 className=" text-xl md:text-2xl font-bold">Kashful Quraan</h1>
         </div>
-        <div className="hidden md:absolute md:top-2 md:left-1/2 md:-translate-x-1/2 md:flex md:items-center md:gap-2 text-2xl font-bold">
-          logo
+        {/* Logo Section */}
+        <div className="">
+          <Image
+            src="/Kashful_Logo_New.svg"
+            alt="Kashful Quraan Logo"
+            width={200}
+            height={200}
+          />
         </div>
         <div className="flex gap-2 md:gap-8 items-center">
           <Link href="/login">লগইন</Link>

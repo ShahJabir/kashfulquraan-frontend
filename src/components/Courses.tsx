@@ -1,8 +1,6 @@
-
-
 import { Course } from "@/types/courses";
-import { InteractiveCard } from "./cards/interactiveCard";
-
+import MaskedDiv from "./ui/masked-div";
+import { ArrowUpRight } from "lucide-react";
 
 const coursesData: Course[] = [
   {
@@ -11,6 +9,8 @@ const coursesData: Course[] = [
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: false,
     description: "মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
+    image:
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop&crop=center",
   },
   {
     id: "2",
@@ -18,6 +18,8 @@ const coursesData: Course[] = [
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: false,
     description: "উচ্চ মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
+    image:
+      "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=500&h=600&fit=crop&crop=center",
   },
   {
     id: "3",
@@ -25,6 +27,8 @@ const coursesData: Course[] = [
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: true,
     description: "স্নাতক স্তরের ইসলামী শিক্ষা কোর্স",
+    image:
+      "https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=500&h=600&fit=crop&crop=center",
   },
   {
     id: "4",
@@ -32,6 +36,8 @@ const coursesData: Course[] = [
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: false,
     description: "উচ্চ মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
+    image:
+      "https://images.unsplash.com/photo-1585009146921-ad1da11d15c4?w=500&h=600&fit=crop&crop=center",
   },
   {
     id: "5",
@@ -39,6 +45,8 @@ const coursesData: Course[] = [
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: false,
     description: "পবিত্র কুরআন হিফজ কোর্স",
+    image:
+      "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?w=500&h=600&fit=crop&crop=center",
   },
   {
     id: "6",
@@ -46,9 +54,10 @@ const coursesData: Course[] = [
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: false,
     description: "প্রাথমিক স্তরের ইসলামী শিক্ষা কোর্স",
+    image:
+      "https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?w=500&h=600&fit=crop&crop=center",
   },
 ];
-
 
 export default function Courses() {
   return (
@@ -81,9 +90,55 @@ export default function Courses() {
         </div>
 
         {/* Courses Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
           {coursesData.map((course) => (
-            <InteractiveCard key={course.id} course={course} />
+            <div key={course.id} className="relative group cursor-pointer">
+              {/* Circular Arrow Button - Top Right */}
+              <button className="absolute top-2 right-2 z-20 w-22 h-22 bg-white/90 backdrop-blur-sm border border-[#62ad25]/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] hover:text-white hover:scale-110 shadow-lg group/btn">
+                <ArrowUpRight className="w-15 h-15 text-[#69d35b] group-hover/btn:text-white transition-colors duration-300" />
+              </button>
+
+              {/* MaskedDiv with Course Image */}
+              <div className="relative overflow-hidden">
+                <MaskedDiv
+                  maskType="type-1"
+                  className="transition-all duration-500"
+                  backgroundColor="linear-gradient(135deg, rgba(212, 175, 55, 0.15), rgba(244, 208, 63, 0.1))"
+                  size={1}
+                >
+                  <img
+                    src={"/placeholder.svg"}
+                    alt={course.title}
+                    className="w-full h-full object-cover transition-all duration-500 group-hover:brightness-110"
+                  />
+                </MaskedDiv>
+              </div>
+
+              {/* Course Content */}
+              <div className="absolute bottom-4 left-4 right-4 z-10">
+                <div className="p-4 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                  <h3 className="text-lg font-bold text-green-400 mb-2 line-clamp-1">
+                    {course.title}
+                  </h3>
+                  <p className="text-sm text-slate-600 mb-3 line-clamp-2">
+                    {course.description}
+                  </p>
+
+                  {/* Admission Status & Action */}
+                  <div className="flex items-center justify-between">
+                    <span
+                      className={`px-3 py-1 rounded-full text-xs font-medium ${
+                        course.isAdmissionOpen
+                          ? "bg-green-500 text-white"
+                          : "bg-red-500 text-white"
+                      }`}
+                    >
+                      {course.isAdmissionOpen ? "ভর্তি চালু" : "ভর্তি বন্ধ"}
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
           ))}
         </div>
       </div>
