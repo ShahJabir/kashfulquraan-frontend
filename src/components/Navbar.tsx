@@ -219,7 +219,7 @@ const Navbar = () => {
         <Link href="/address" className="hover:text-orange-500">
           আবাসন
         </Link>
-        <Link href="/speciality" className="hover:text-orange-500">
+        <Link href="/about/features" className="hover:text-orange-500">
           বৈশিষ্ট্য
         </Link>
         <Link href="/media" className="hover:text-orange-500">
