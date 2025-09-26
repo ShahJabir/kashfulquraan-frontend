@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { InteractiveCardWrapper } from "@/components/cards/InteractiveCardWrapper";
 import { Button } from "@/components/ui/button";
@@ -90,10 +90,10 @@ const AdmissionPage = () => {
         <div className="text-center mb-6">
           <div className="inline-block">
             <h2 className="text-4xl md:text-5xl font-bold mb-2
-            pt-3 font-serif bg-gradient-to-r from-[#8b6914] to-[#d4af37] bg-clip-text text-transparent">
+            pt-3 font-serif bg-gradient-to-r from-[#62ad25] to-[#1dc706] bg-clip-text text-transparent">
               ভর্তি তথ্য
             </h2>
-            <div className="h-1 bg-gradient-to-r from-[#d4af37] to-[#f4d03f] rounded-full mx-auto w-20"></div>
+            <div className="h-1 bg-gradient-to-r from-[#62ad25] to-[#1dc706] rounded-full mx-auto w-20"></div>
           </div>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto mt-6 leading-relaxed">
             কাশফুল কুরআন মাদরাসায় আগামী শিক্ষাবর্ষে ভর্তির জন্য আবেদন করুন
@@ -102,7 +102,7 @@ const AdmissionPage = () => {
 
         {/* Admission Notice */}
         <InteractiveCardWrapper className="mb-12">
-          <div className="bg-gradient-to-r from-[#d4af37]/10 to-[#f4d03f]/10 backdrop-blur-sm border border-[#d4af37]/20 rounded-2xl p-6">
+          <div className="bg-gradient-to-r from-[#62ad25]/10 to-[#1dc706]/10 backdrop-blur-sm border border-[#d4af37]/20 rounded-2xl p-6">
             <div className="flex items-center gap-3 mb-4">
               <AlertCircle className="w-6 h-6 text-[#d4af37]" />
               <h2 className="text-2xl font-bold text-slate-800">
@@ -128,7 +128,7 @@ const AdmissionPage = () => {
               <InteractiveCardWrapper key={index}>
                 <div className="bg-white/70 backdrop-blur-sm border border-white/20 rounded-2xl p-6 h-full">
                   <div className="flex items-center justify-between mb-4">
-                    <GraduationCap className="w-8 h-8 text-[#d4af37]" />
+                    <GraduationCap className="w-8 h-8 text-[#2eaf1c]" />
                     <span
                       className={`px-3 py-1 rounded-full text-sm font-medium ${
                         course.admissionOpen
@@ -145,20 +145,20 @@ const AdmissionPage = () => {
                   <p className="text-slate-600 mb-4">{course.description}</p>
                   <div className="space-y-2 text-sm text-slate-700">
                     <div className="flex items-center gap-2">
-                      <Clock className="w-4 h-4 text-[#d4af37]" />
+                      <Clock className="w-4 h-4 text-[#37d43f]" />
                       <span>সময়কাল: {course.duration}</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <Users className="w-4 h-4 text-[#d4af37]" />
+                      <Users className="w-4 h-4 text-[#37d43f]" />
                       <span>আসন: {course.seats}</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <CheckCircle className="w-4 h-4 text-[#d4af37]" />
+                      <CheckCircle className="w-4 h-4 text-[#37d43f]" />
                       <span>{course.eligibility}</span>
                     </div>
                   </div>
                   <div className="mt-4 pt-4 border-t border-slate-200">
-                    <p className="font-semibold text-[#d4af37]">
+                    <p className="font-semibold text-[#37d43f]">
                       {course.fees}
                     </p>
                   </div>
@@ -170,7 +170,7 @@ const AdmissionPage = () => {
 
         {/* Admission Process */}
         <section className="mb-12">
-          <h2 className="text-3xl font-bold text-slate-800 text-center mb-8">
+          <h2 className="text-3xl font-bold text-[#37d43f] text-center mb-8">
             ভর্তি প্রক্রিয়া
           </h2>
           <div className="max-w-4xl mx-auto">
@@ -179,13 +179,13 @@ const AdmissionPage = () => {
                 <div className="grid md:grid-cols-2 gap-8">
                   <div>
                     <h3 className="text-2xl font-bold text-slate-800 mb-6 flex items-center gap-3">
-                      <FileText className="w-6 h-6 text-[#d4af37]" />
+                      <FileText className="w-6 h-6 text-[#37d43f]" />
                       ভর্তির ধাপ সমূহ
                     </h3>
                     <div className="space-y-4">
                       {admissionSteps.map((step, index) => (
                         <div key={index} className="flex items-center gap-3">
-                          <div className="w-8 h-8 bg-[#d4af37] text-white rounded-full flex items-center justify-center font-bold">
+                          <div className="w-8 h-8 bg-[#37d43f] text-white rounded-full flex items-center justify-center font-bold">
                             {index + 1}
                           </div>
                           <p className="text-slate-700">{step}</p>
@@ -195,7 +195,7 @@ const AdmissionPage = () => {
                   </div>
                   <div>
                     <h3 className="text-2xl font-bold text-slate-800 mb-6 flex items-center gap-3">
-                      <BookOpen className="w-6 h-6 text-[#d4af37]" />
+                      <BookOpen className="w-6 h-6 text-[#37d43f]" />
                       প্রয়োজনীয় কাগজপত্র
                     </h3>
                     <div className="space-y-3">
@@ -217,15 +217,15 @@ const AdmissionPage = () => {
         <section className="mb-12">
           <div className="grid md:grid-cols-2 gap-8">
             <InteractiveCardWrapper>
-              <div className="bg-gradient-to-br from-[#d4af37]/10 to-[#f4d03f]/10 backdrop-blur-sm border border-[#d4af37]/20 rounded-2xl p-8 text-center">
-                <Download className="w-12 h-12 text-[#d4af37] mx-auto mb-4" />
+              <div className="bg-gradient-to-br from-[#1dc706]/10 to-[#62ad25]/10 backdrop-blur-sm border border-[#1dc706]/20 rounded-2xl p-8 text-center">
+                <Download className="w-12 h-12 text-[#1dc706] mx-auto mb-4" />
                 <h3 className="text-2xl font-bold text-slate-800 mb-4">
                   আবেদনপত্র ডাউনলোড
                 </h3>
                 <p className="text-slate-600 mb-6">
                   ভর্তির জন্য আবেদনপত্র ডাউনলোড করুন এবং যথাযথভাবে পূরণ করুন
                 </p>
-                <Button className="bg-[#d4af37] hover:bg-[#8b6914] text-white px-8 py-3">
+                <Button className="bg-green-600 hover:bg-green-700 text-white px-8 py-3">
                   আবেদনপত্র ডাউনলোড করুন
                 </Button>
               </div>
@@ -256,7 +256,7 @@ const AdmissionPage = () => {
         <section>
           <InteractiveCardWrapper>
             <div className="bg-gradient-to-r from-blue-50 to-indigo-100 border border-blue-200 rounded-2xl p-8 text-center">
-              <Clock className="w-12 h-12 text-blue-600 mx-auto mb-4" />
+              <Clock className="w-12 h-12 text-green-600 mx-auto mb-4" />
               <h3 className="text-2xl font-bold text-slate-800 mb-4">
                 অফিস সময়
               </h3>

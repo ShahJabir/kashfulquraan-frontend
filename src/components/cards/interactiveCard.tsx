@@ -93,14 +93,14 @@ export function InteractiveCard({ course }: InteractiveCardProps) {
 
         {/* Course Icon with Glow */}
         <div className="relative mb-6 z-10">
-          <div className="w-16 h-16 bg-gradient-to-r from-[#d4af37] to-[#f4d03f] rounded-full flex items-center justify-center shadow-lg group-hover:shadow-xl transition-shadow duration-300">
+          <div className="w-16 h-16 bg-gradient-to-r from-[#62ad25] to-[#15b300] rounded-full flex items-center justify-center shadow-lg group-hover:shadow-xl transition-shadow duration-300">
             <div className="absolute inset-0  rounded-full blur opacity-0 group-hover:opacity-50 transition-opacity duration-300 scale-110" />
             <GraduationCap className="w-8 h-8 text-white relative z-10" />
           </div>
         </div>
 
         {/* Course Title */}
-        <h3 className="text-2xl font-bold text-gray-900 mb-4 font-serif relative z-10 group-hover:text-[#8b6914] transition-colors duration-300">
+        <h3 className="text-2xl font-bold text-gray-900 mb-4 font-serif relative z-10 group-hover:text-green-700 transition-colors duration-300">
           {course.title}
         </h3>
 
@@ -109,7 +109,7 @@ export function InteractiveCard({ course }: InteractiveCardProps) {
           {course.categories.map((category, index) => (
             <span
               key={index}
-              className="px-3 py-1 bg-gradient-to-r from-[#d4af37]/10 to-[#f4d03f]/10 text-[#8b6914] text-sm font-medium rounded-full border border-[#d4af37]/20 group-hover:border-[#d4af37]/40 transition-colors duration-300"
+              className="px-3 py-1 bg-gradient-to-r from-[#d4af37]/10 to-[#f4d03f]/10 text-green-500 text-sm font-medium rounded-full border border-[#d4af37]/20 group-hover:border-[#d4af37]/40 transition-colors duration-300"
             >
               {category}
             </span>
@@ -131,7 +131,7 @@ export function InteractiveCard({ course }: InteractiveCardProps) {
               <ArrowRight className="w-4 h-4" />
             </button>
           ) : (
-            <button className="w-full border-2 border-[#d4af37] text-[#8b6914] hover:bg-gradient-to-r hover:from-[#d4af37] hover:to-[#f4d03f] hover:text-white font-medium py-3 px-6 rounded-full transition-all duration-300 flex items-center justify-center gap-2 transform hover:scale-105">
+            <button className="w-full border text-[#148b1a] hover:bg-gradient-to-r hover:from-[#62ad25] hover:to-[#15b300] hover:text-white font-medium py-3 px-6 rounded-full transition-all duration-300 flex items-center justify-center gap-2 transform hover:scale-105">
               Learn More
               <ArrowRight className="w-4 h-4" />
             </button>

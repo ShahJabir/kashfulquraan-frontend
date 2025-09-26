@@ -46,7 +46,7 @@ export function InteractiveCardWrapper({
     >
       {/* Glowing Background Effect */}
       <div
-        className="absolute -inset-0.5 bg-gradient-to-r from-[#d4af37] via-[#f4d03f] to-[#d4af37] rounded-2xl blur-sm opacity-0 group-hover:opacity-75 transition-opacity duration-500"
+        className="absolute -inset-0.5 bg-gradient-to-r from-[#62ad25] via-[#4dbe18] to-[#15b300] rounded-2xl blur-sm opacity-0 group-hover:opacity-75 transition-opacity duration-500"
         style={{
           background: isHovered
             ? `radial-gradient(circle at ${mousePosition.x}px ${mousePosition.y}px, rgba(212, 175, 55, 0.8) 0%, rgba(244, 208, 63, 0.6) 25%, rgba(212, 175, 55, 0.4) 50%, transparent 70%)`
