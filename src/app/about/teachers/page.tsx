@@ -15,7 +15,7 @@ const teachersPage = () => {
       id: 1,
       title: 'Learn about our history',
       image: {
-        src: '/api/placeholder/400/300',
+        src: '/placeholder.jpg',
         alt: 'Historical Islamic architecture with arched corridors'
       },
       cta: {
@@ -28,7 +28,7 @@ const teachersPage = () => {
       id: 2,
       title: 'Our Mission and Vision',
       image: {
-        src: '/api/placeholder/400/300',
+        src: '/placeholder.jpg',
         alt: 'Beautiful white mosque with blue sky background'
       },
       cta: {
@@ -41,7 +41,7 @@ const teachersPage = () => {
       id: 3,
       title: 'See what we offer at a glance',
       image: {
-        src: '/api/placeholder/400/300',
+        src: '/placeholder.jpg',
         alt: 'Students in traditional dress reading books'
       },
       cta: {

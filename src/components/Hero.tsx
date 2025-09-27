@@ -17,9 +17,9 @@ interface HeroProps {
 
 export default function Hero({
   slides = [
-    { src: "/placeholder.svg", alt: "Slide 1" },
-    { src: "/placeholder.svg", alt: "Slide 2" },
-    { src: "/placeholder.svg", alt: "Slide 3" },
+    { src: "/placeholder.jpg", alt: "Slide 1" },
+    { src: "/placeholder.jpg", alt: "Slide 2" },
+    { src: "/placeholder.jpg", alt: "Slide 3" },
   ],
 }: HeroProps) {
   const plugin = React.useRef(Autoplay({ delay: 3500, stopOnInteraction: false }))

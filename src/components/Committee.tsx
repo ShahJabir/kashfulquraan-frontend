@@ -10,7 +10,7 @@ const committeeMembers: CommitteeMember[] = [
     role: "বিষয়: গণিত",
     department: "অভিজ্ঞতা: ৭ বছর",
     experience: "৭ বছর",
-    photo: "/placeholder.svg",
+    photo: "/male-placeholder.jpg",
   },
   {
     id: "2",
@@ -18,7 +18,7 @@ const committeeMembers: CommitteeMember[] = [
     role: "বিষয়: ইংরেজি",
     department: "অভিজ্ঞতা: ৩ বছর",
     experience: "৩ বছর",
-    photo: "/placeholder.svg",
+    photo: "/male-placeholder.jpg",
   },
   {
     id: "3",
@@ -26,7 +26,7 @@ const committeeMembers: CommitteeMember[] = [
     role: "বিষয়: বাংলা",
     department: "অভিজ্ঞতা: ২০ বছর",
     experience: "২০ বছর",
-    photo: "/committee-member-3.jpg",
+    photo: "/male-placeholder.jpg",
   },
   {
     id: "4",
@@ -34,7 +34,7 @@ const committeeMembers: CommitteeMember[] = [
     role: "বিষয়: মানবিক বিভাগ",
     department: "অভিজ্ঞতা: ৩ বছর",
     experience: "৩ বছর",
-    photo: "/committee-member-4.jpg",
+    photo: "/male-placeholder.jpg",
   },
 ];
 

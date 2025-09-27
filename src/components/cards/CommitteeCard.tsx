@@ -18,19 +18,12 @@ export function CommitteeCard({ member }: CommitteeCardProps) {
           <div className="absolute inset-0 bg-gradient-to-br from-[#d4af37]/10 to-[#f4d03f]/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
           {/* Placeholder for member photo */}
-          <div className="w-24 h-24 bg-gradient-to-br from-[#d4af37] to-[#f4d03f] rounded-full flex items-center justify-center shadow-lg group-hover:shadow-xl transition-shadow duration-300 relative z-30">
-            <div className="absolute inset-0 bg-gradient-to-br from-[#d4af37] to-[#f4d03f] rounded-full blur opacity-0 group-hover:opacity-50 transition-opacity duration-300 scale-110" />
-            <span className="text-white text-2xl font-bold relative z-10">
-              {member.name.charAt(0)}
-            </span>
-          </div>
-          {/* Uncomment when you have actual images */}
-          {/* <Image
+           <Image
             src={member.photo}
             alt={member.name}
             fill
             className="object-cover"
-          /> */}
+          />
         </div>
       </div>
 
