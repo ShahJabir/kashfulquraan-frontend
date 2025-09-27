@@ -2,8 +2,9 @@
 import React from "react";
 import { Button } from "./ui/button";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import Image from "next/image";
+import Logo from "./Logo";
 
 const Navbar = () => {
   return (
@@ -14,14 +15,7 @@ const Navbar = () => {
           <h1 className=" text-xl md:text-2xl font-bold">Kashful Quraan</h1>
         </div>
         {/* Logo Section */}
-        <div className="">
-          <Image
-            src="/Kashful_Logo_New.svg"
-            alt="Kashful Quraan Logo"
-            width={200}
-            height={200}
-          />
-        </div>
+        <Logo />
         <div className="flex gap-2 md:gap-8 items-center">
           <Link href="/login">লগইন</Link>
           <Button className="bg-green-600 text-white hover:bg-green-700 md:px-4 md:py-5 px-2 py-3 rounded-full">
@@ -34,14 +28,14 @@ const Navbar = () => {
       </div>
 
       {/* Nav Links */}
-      <div className="mt-3 md:px-20 flex gap-1 md:gap-1 text-sm md:text-lg font-medium text-gray-600 justify-around">
-        <Link href="/" className="hover:text-orange-500">
+      <div className="mt-1 md:px-80 flex gap-1 md:gap-1 text-sm md:text-lg font-bold text-gray-600 justify-around">
+        <Link href="/" className="hover:text-green-700">
           হোম
         </Link>
 
         {/* পরিচিতি Dropdown */}
         <div className="relative group">
-          <Link href="/about" className="hover:text-orange-500">
+          <Link href="/about" className="hover:text-green-700">
             পরিচিতি
           </Link>
 
@@ -51,7 +45,7 @@ const Navbar = () => {
               <li>
                 <Link
                   href="/about/overview"
-                  className="block px-4 py-2 hover:bg-orange-100"
+                  className="block px-4 py-2 hover:bg-green-100"
                 >
                   এক নজরে মাদরাসা
                 </Link>
@@ -59,7 +53,7 @@ const Navbar = () => {
               <li>
                 <Link
                   href="/about/chairman"
-                  className="block px-4 py-2 hover:bg-orange-100"
+                  className="block px-4 py-2 hover:bg-green-100"
                 >
                   চেয়ারম্যানের বাণী
                 </Link>
@@ -67,7 +61,7 @@ const Navbar = () => {
               <li>
                 <Link
                   href="/about/mission"
-                  className="block px-4 py-2 hover:bg-orange-100"
+                  className="block px-4 py-2 hover:bg-green-100"
                 >
                   লক্ষ্য ও উদ্দেশ্য
                 </Link>
@@ -75,7 +69,7 @@ const Navbar = () => {
               <li>
                 <Link
                   href="/about/features"
-                  className="block px-4 py-2 hover:bg-orange-100"
+                  className="block px-4 py-2 hover:bg-green-100"
                 >
                   বৈশিষ্ট্য
                 </Link>
@@ -83,7 +77,7 @@ const Navbar = () => {
               <li>
                 <Link
                   href="/about/plan"
-                  className="block px-4 py-2 hover:bg-orange-100"
+                  className="block px-4 py-2 hover:bg-green-100"
                 >
                   প্রতিষ্ঠার পরিকল্পনা
                 </Link>
@@ -91,7 +85,7 @@ const Navbar = () => {
               <li>
                 <Link
                   href="/about/teachers"
-                  className="block px-4 py-2 hover:bg-orange-100"
+                  className="block px-4 py-2 hover:bg-green-100"
                 >
                   শিক্ষক মন্ডলীর তথ্য
                 </Link>
@@ -99,7 +93,7 @@ const Navbar = () => {
               <li>
                 <Link
                   href="/about/staff"
-                  className="block px-4 py-2 hover:bg-orange-100"
+                  className="block px-4 py-2 hover:bg-green-100"
                 >
                   কর্মকর্তা কর্মচারী
                 </Link>
@@ -110,7 +104,7 @@ const Navbar = () => {
 
         {/* জেনারেল বিভাগ Dropdown */}
         <div className="relative group">
-          <Link href="/division" className="hover:text-orange-500">
+          <Link href="/division" className="hover:text-green-700">
             বিভাগ
           </Link>
           <div className="absolute left-0 top-full w-56 bg-white shadow-lg border rounded-md z-50 hidden group-hover:block">
@@ -119,9 +113,10 @@ const Navbar = () => {
               <li className="relative group/hifz">
                 <Link
                   href="/division/hifz"
-                  className="block px-4 py-2 hover:bg-orange-100"
+                  className="block px-4 py-2 hover:bg-green-100"
                 >
                   হিফয বিভাগ
+                  <ArrowRight className="w-4 h-4 inline-block ml-22" />
                 </Link>
                 {/* Nested dropdown for হিফয বিভাগ */}
                 <div className="absolute left-full top-0 w-56 bg-white shadow-lg border rounded-md z-50 hidden group-hover/hifz:block">
@@ -129,7 +124,7 @@ const Navbar = () => {
                     <li>
                       <Link
                         href="/division/hifz/nurani"
-                        className="block px-4 py-2 hover:bg-orange-100"
+                        className="block px-4 py-2 hover:bg-green-100"
                       >
                         নূরাণী মক্তব বিভাগ
                       </Link>
@@ -137,7 +132,7 @@ const Navbar = () => {
                     <li>
                       <Link
                         href="/division/hifz/nazrana"
-                        className="block px-4 py-2 hover:bg-orange-100"
+                        className="block px-4 py-2 hover:bg-green-100"
                       >
                         নাজরানা বিভাগ
                       </Link>
@@ -145,7 +140,7 @@ const Navbar = () => {
                     <li>
                       <Link
                         href="/division/hifz/shunani"
-                        className="block px-4 py-2 hover:bg-orange-100"
+                        className="block px-4 py-2 hover:bg-green-100"
                       >
                         শুনানি বিভাগ
                       </Link>
@@ -158,9 +153,10 @@ const Navbar = () => {
               <li className="relative group/kitab">
                 <Link
                   href="/division/kitab"
-                  className="block px-4 py-2 hover:bg-orange-100"
+                  className="block px-4 py-2 hover:bg-green-100"
                 >
                   কিতাব বিভাগ
+                  <ArrowRight className="w-4 h-4 inline-block ml-21" />
                 </Link>
                 {/* Nested dropdown for কিতাব বিভাগ */}
                 <div className="absolute left-full top-0 w-56 bg-white shadow-lg border rounded-md z-50 hidden group-hover/kitab:block">
@@ -168,7 +164,7 @@ const Navbar = () => {
                     <li>
                       <Link
                         href="/division/kitab/curriculum"
-                        className="block px-4 py-2 hover:bg-orange-100"
+                        className="block px-4 py-2 hover:bg-green-100"
                       >
                         আমাদের পাঠ্যক্রম
                       </Link>
@@ -176,7 +172,7 @@ const Navbar = () => {
                     <li>
                       <Link
                         href="/division/kitab/rules"
-                        className="block px-4 py-2 hover:bg-orange-100"
+                        className="block px-4 py-2 hover:bg-green-100"
                       >
                         নিয়মাবলী
                       </Link>
@@ -184,7 +180,7 @@ const Navbar = () => {
                     <li>
                       <Link
                         href="/division/kitab/class-teachers"
-                        className="block px-4 py-2 hover:bg-orange-100"
+                        className="block px-4 py-2 hover:bg-green-100"
                       >
                         শ্রেণী শিক্ষকের তালিকা
                       </Link>
@@ -192,7 +188,7 @@ const Navbar = () => {
                     <li>
                       <Link
                         href="/division/kitab/class-routine"
-                        className="block px-4 py-2 hover:bg-orange-100"
+                        className="block px-4 py-2 hover:bg-green-100"
                       >
                         ক্লাস রুটিন
                       </Link>
@@ -200,17 +196,9 @@ const Navbar = () => {
                     <li>
                       <Link
                         href="/division/kitab/exams"
-                        className="block px-4 py-2 hover:bg-orange-100"
+                        className="block px-4 py-2 hover:bg-green-100"
                       >
                         পরিক্ষা
-                      </Link>
-                    </li>
-                    <li>
-                      <Link
-                        href="/division/kitab/holidays"
-                        className="block px-4 py-2 hover:bg-orange-100"
-                      >
-                        ছুটির তালিকা
                       </Link>
                     </li>
                   </ul>
@@ -220,19 +208,19 @@ const Navbar = () => {
           </div>
         </div>
 
-        <Link href="/admission" className="hover:text-orange-500">
+        <Link href="/admission" className="hover:text-green-700">
           ভর্তি
         </Link>
-        <Link href="/address" className="hover:text-orange-500">
+        <Link href="/address" className="hover:text-green-700">
           আবাসন
         </Link>
-        <Link href="/about/features" className="hover:text-orange-500">
+        <Link href="/about/features" className="hover:text-green-700">
           বৈশিষ্ট্য
         </Link>
-        <Link href="/media" className="hover:text-orange-500">
+        <Link href="/media" className="hover:text-green-700">
           মিডিয়া
         </Link>
-        <Link href="/contact" className="hover:text-orange-500">
+        <Link href="/contact" className="hover:text-green-700">
           যোগাযোগ
         </Link>
       </div>

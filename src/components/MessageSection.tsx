@@ -66,9 +66,9 @@ export default function MessageSection( props: { title?: string } ) {
             
             {/* Image container with proper padding to fit inside frame */}
             <div className="relative p-12">
-              <div className="bg-white rounded-lg overflow-hidden shadow-2xl border-4 border-[#d4af37]">
+              <div className="bg-white rounded-lg overflow-hidden shadow-2xl border-2 border-[#08b817]">
                 <Image
-                  src="/placeholder.svg" // Replace with your image path
+                  src="/male-placeholder.jpg"
                   alt="অধ্যক্ষ ড. মোঃ ফেয়জুর রহমান"
                   width={320}
                   height={400}

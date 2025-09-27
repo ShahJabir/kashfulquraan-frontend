@@ -23,6 +23,7 @@
         "embla-carousel-react": "^8.6.0",
         "framer-motion": "^12.23.22",
         "gsap": "^3.13.0",
+        "lottie-react": "^2.4.1",
         "lucide-react": "^0.544.0",
         "next": "15.3.3",
         "react": "19.0.0",

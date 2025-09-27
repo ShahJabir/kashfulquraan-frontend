@@ -72,10 +72,10 @@ const LoginPage = () => {
           {/* Header */}
           <div className="text-center mb-8">
             <div className="inline-block">
-              <h1 className="text-4xl font-bold mb-2 font-serif bg-gradient-to-r from-[#8b6914] to-[#d4af37] bg-clip-text text-transparent">
+              <h1 className="text-4xl font-bold mb-2 font-serif bg-gradient-to-r from-[#056608] to-[#52C755] bg-clip-text text-transparent">
                 Kashful Quraan
               </h1>
-              <div className="h-1 bg-gradient-to-r from-[#d4af37] to-[#f4d03f] rounded-full mx-auto w-20"></div>
+              <div className="h-1 bg-gradient-to-r from-[#056608] to-[#52C755] rounded-full mx-auto w-20"></div>
             </div>
             <p className="text-gray-600 mt-4 text-lg">স্বাগতম | Welcome Back</p>
           </div>
@@ -101,7 +101,7 @@ const LoginPage = () => {
                   </label>
                   <div className="relative">
                     <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-                      <User className="h-5 w-5 text-gray-400 group-hover:text-[#d4af37] transition-colors duration-200" />
+                      <User className="h-5 w-5 text-gray-400 group-hover:text-[#52C755] transition-colors duration-200" />
                     </div>
                     <input
                       type="text"
@@ -109,7 +109,7 @@ const LoginPage = () => {
                       name="email"
                       value={formData.email}
                       onChange={handleInputChange}
-                      className="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#d4af37] focus:border-[#d4af37] transition-colors duration-200 bg-white/50 backdrop-blur-sm"
+                      className="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 backdrop-blur-sm"
                       placeholder="আপনার ইমেইল লিখুন"
                       required
                     />
@@ -126,7 +126,7 @@ const LoginPage = () => {
                   </label>
                   <div className="relative">
                     <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-                      <Lock className="h-5 w-5 text-gray-400 group-hover:text-[#d4af37] transition-colors duration-200" />
+                      <Lock className="h-5 w-5 text-gray-400 group-hover:text-[#52C755] transition-colors duration-200" />
                     </div>
                     <input
                       type={showPassword ? "text" : "password"}
@@ -134,14 +134,14 @@ const LoginPage = () => {
                       name="password"
                       value={formData.password}
                       onChange={handleInputChange}
-                      className="block w-full pl-10 pr-10 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#d4af37] focus:border-[#d4af37] transition-colors duration-200 bg-white/50 backdrop-blur-sm"
+                      className="block w-full pl-10 pr-10 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 backdrop-blur-sm"
                       placeholder="আপনার পাসওয়ার্ড লিখুন"
                       required
                     />
                     <button
                       type="button"
                       onClick={() => setShowPassword(!showPassword)}
-                      className="absolute inset-y-0 right-0 pr-3 flex items-center text-gray-400 hover:text-[#d4af37] transition-colors duration-200"
+                      className="absolute inset-y-0 right-0 pr-3 flex items-center text-gray-400 hover:text-[#52C755] transition-colors duration-200"
                     >
                       {showPassword ? (
                         <EyeOff className="h-5 w-5" />
@@ -161,7 +161,7 @@ const LoginPage = () => {
                       type="checkbox"
                       checked={formData.rememberMe}
                       onChange={handleInputChange}
-                      className="h-4 w-4 text-[#d4af37] focus:ring-[#d4af37] border-gray-300 rounded"
+                      className="h-4 w-4 text-[#52C755] focus:ring-[#d4af37] border-gray-300 rounded"
                     />
                     <label
                       htmlFor="rememberMe"
@@ -172,7 +172,7 @@ const LoginPage = () => {
                   </div>
                   <Link
                     href="/forgot-password"
-                    className="text-sm text-[#d4af37] hover:text-[#8b6914] transition-colors duration-200"
+                    className="text-sm text-[#52C755] hover:text-[#056608] transition-colors duration-200"
                   >
                     পাসওয়ার্ড ভুলে গেছেন?
                   </Link>
@@ -181,7 +181,7 @@ const LoginPage = () => {
                 {/* Login Button */}
                 <button
                   type="submit"
-                  className="w-full bg-gradient-to-r from-[#d4af37] to-[#f4d03f] text-white font-semibold py-3 px-6 rounded-lg hover:shadow-lg transform hover:scale-105 transition-all duration-300 flex items-center justify-center gap-2 group"
+                  className="w-full bg-gradient-to-r from-[#056608] to-[#52C755] text-white font-semibold py-3 px-6 rounded-lg hover:shadow-lg transform hover:scale-105 transition-all duration-300 flex items-center justify-center gap-2 group"
                 >
                   লগইন করুন
                   <ArrowRight className="h-4 w-4 transform group-hover:translate-x-1 transition-transform duration-200" />
@@ -203,7 +203,7 @@ const LoginPage = () => {
                     নতুন অ্যাকাউন্ট তৈরি করতে চান?{" "}
                     <Link
                       href="/signup"
-                      className="font-medium text-[#d4af37] hover:text-[#8b6914] transition-colors duration-200"
+                      className="font-medium text-[#52C755] hover:text-[#056608] transition-colors duration-200"
                     >
                       নিবন্ধন করুন
                     </Link>
@@ -217,7 +217,7 @@ const LoginPage = () => {
           <div className="text-center mt-8">
             <Link
               href="/"
-              className="inline-flex items-center text-gray-600 hover:text-[#d4af37] transition-colors duration-200"
+              className="inline-flex items-center text-gray-600 hover:text-[#056608] transition-colors duration-200"
             >
               ← মূল পাতায় ফিরে যান
             </Link>
