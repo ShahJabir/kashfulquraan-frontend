@@ -120,3 +120,52 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* Glowing effect for cards */
+.course-card {
+  position: relative;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.course-card::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: width 0.3s ease, height 0.3s ease;
+}
+
+.course-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+.course-card:hover::before {
+  width: 180px;
+  height: 180px;
+}
+
+.course-card:hover .group-hover\:border-blue-500 {
+  border-color: rgba(255, 255, 255, 0.8);
+}
+
+/* Optional: Add a smooth glowing effect */
+.course-card:hover {
+  animation: glow-animation 1s infinite alternate;
+}
+
+@keyframes glow-animation {
+  0% {
+    box-shadow: 0 0 5px rgba(0, 255, 0, 0.5);
+  }
+  100% {
+    box-shadow: 0 0 20px rgba(0, 255, 0, 1);
+  }
+}

@@ -1,0 +1,12 @@
+export interface CommitteeMember {
+  id: string;
+  name: string;
+  role: string;
+  department: string;
+  experience: string;
+  photo: string;
+  contact?: {
+    phone?: string;
+    email?: string;
+  };
+}

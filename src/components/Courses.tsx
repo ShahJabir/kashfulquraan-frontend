@@ -1,135 +1,142 @@
-"use client";
-
-import { GraduationCap, ArrowRight } from "lucide-react";
-
-interface Course {
-  id: string;
-  title: string;
-  categories: string[];
-  isAdmissionOpen: boolean;
-  description?: string;
-}
+import { Course } from "@/types/courses";
+import MaskedDiv from "./ui/masked-div";
+import { ArrowUpRight } from "lucide-react";
 
 const coursesData: Course[] = [
   {
     id: "1",
-    title: "দাখিল",
+    title: "হিফয বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: false,
     description: "মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
+    image:
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop&crop=center",
   },
   {
     id: "2",
-    title: "আলিম",
+    title: "নূরাণী মক্তব বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: false,
     description: "উচ্চ মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
+    image:
+      "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=500&h=600&fit=crop&crop=center",
   },
   {
     id: "3",
-    title: "কামিল",
+    title: "নাজরানা বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: true,
     description: "স্নাতক স্তরের ইসলামী শিক্ষা কোর্স",
+    image:
+      "https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=500&h=600&fit=crop&crop=center",
   },
   {
     id: "4",
-    title: "আলিম",
+    title: "শুনানি বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: false,
     description: "উচ্চ মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
+    image:
+      "https://images.unsplash.com/photo-1585009146921-ad1da11d15c4?w=500&h=600&fit=crop&crop=center",
   },
   {
     id: "5",
-    title: "হিফজুল বিভাগ",
+    title: "কিতাব বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: false,
     description: "পবিত্র কুরআন হিফজ কোর্স",
+    image:
+      "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?w=500&h=600&fit=crop&crop=center",
   },
   {
     id: "6",
-    title: "ইবতেদায়ী",
+    title: "সাংস্কৃতিক বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
     isAdmissionOpen: false,
     description: "প্রাথমিক স্তরের ইসলামী শিক্ষা কোর্স",
+    image:
+      "https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?w=500&h=600&fit=crop&crop=center",
   },
 ];
 
 export default function Courses() {
   return (
-    <section className="py-16 px-6 md:px-16 bg-gray-50">
-      <div className="max-w-7xl mx-auto">
+    <section className="py-16 px-6 md:px-16 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden">
+      {/* Background Pattern */}
+      <div className="absolute inset-0 opacity-5">
+        <div
+          className="w-full h-full"
+          style={{
+            backgroundImage: `
+              radial-gradient(circle at 25% 25%, rgba(212, 175, 55, 0.1) 0%, transparent 50%),
+              radial-gradient(circle at 75% 75%, rgba(244, 208, 63, 0.1) 0%, transparent 50%)
+            `,
+          }}
+        />
+      </div>
+
+      <div className="max-w-7xl mx-auto relative z-10">
         {/* Section Header */}
         <div className="text-center mb-12">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4 font-serif">
-            Cources
-          </h2>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+          <div className="inline-block">
+            <h2 className="text-2xl md:text-5xl font-bold mb-1 pt-3 font-serif bg-gradient-to-r from-[#62ad25] to-[#15b300] bg-clip-text text-transparent">
+              বিভাগ
+            </h2>
+            <div className="h-1 bg-gradient-to-r from-[#62ad25] to-[#15b300] rounded-full mx-auto w-20"></div>
+          </div>
+          <p className="text-lg text-gray-600 max-w-2xl mx-auto mt-6 leading-relaxed">
             আমাদের প্রতিষ্ঠানে বিভিন্ন স্তরের ইসলামী শিক্ষার কোর্স সমূহ
           </p>
         </div>
 
         {/* Courses Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
           {coursesData.map((course) => (
-            <div
-              key={course.id}
-              className="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 relative overflow-hidden"
-            >
-              {/* Admission Status Badge */}
-              {course.isAdmissionOpen && (
-                <div className="absolute top-4 right-4">
-                  <div className="bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full flex items-center gap-1">
-                    <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
-                    Admission Going On!
+            <div key={course.id} className="relative group cursor-pointer">
+              {/* Circular Arrow Button - Top Right */}
+              <button className="absolute top-2 right-2 z-20 w-22 h-22 bg-white/90 backdrop-blur-sm border border-[#62ad25]/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] hover:text-white hover:scale-110 shadow-lg group/btn">
+                <ArrowUpRight className="w-15 h-15 text-[#69d35b] group-hover/btn:text-white transition-colors duration-300" />
+              </button>
+
+              {/* MaskedDiv with Course Image */}
+              <div className="relative overflow-hidden">
+                <MaskedDiv
+                  maskType="type-1"
+                  className="transition-all duration-500"
+                  backgroundColor="linear-gradient(135deg, rgba(212, 175, 55, 0.15), rgba(244, 208, 63, 0.1))"
+                  size={1}
+                >
+                  <img
+                    src={"/placeholder.svg"}
+                    alt={course.title}
+                    className="w-full h-full object-cover transition-all duration-500 group-hover:brightness-110"
+                  />
+                </MaskedDiv>
+              </div>
+
+              {/* Course Content */}
+              <div className="absolute bottom-4 left-4 right-4 z-10">
+                <div className="p-4 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                  <h3 className="text-lg font-bold text-green-400 mb-2 line-clamp-1">
+                    {course.title}
+                  </h3>
+                  <p className="text-sm text-slate-600 mb-3 line-clamp-2">
+                    {course.description}
+                  </p>
+
+                  {/* Admission Status & Action */}
+                  <div className="flex items-center justify-between">
+                    <span
+                      className={`px-3 py-1 rounded-full text-xs font-medium ${
+                        course.isAdmissionOpen
+                          ? "bg-green-500 text-white"
+                          : "bg-red-500 text-white"
+                      }`}
+                    >
+                      {course.isAdmissionOpen ? "ভর্তি চালু" : "ভর্তি বন্ধ"}
+                    </span>
                   </div>
                 </div>
-              )}
-
-              {/* Course Icon */}
-              <div className="mb-6">
-                <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center">
-                  <GraduationCap className="w-8 h-8 text-orange-600" />
-                </div>
-              </div>
-
-              {/* Course Title */}
-              <h3 className="text-2xl font-bold text-gray-900 mb-4 font-serif">
-                {course.title}
-              </h3>
-
-              {/* Course Categories */}
-              <div className="flex flex-wrap gap-2 mb-6">
-                {course.categories.map((category, index) => (
-                  <span
-                    key={index}
-                    className="px-3 py-1 bg-orange-100 text-orange-700 text-sm font-medium rounded-full"
-                  >
-                    {category}
-                  </span>
-                ))}
-              </div>
-
-              {/* Course Description */}
-              {course.description && (
-                <p className="text-gray-600 text-sm mb-6 leading-relaxed">
-                  {course.description}
-                </p>
-              )}
-
-              {/* Action Button */}
-              <div className="mt-auto">
-                {course.isAdmissionOpen ? (
-                  <button className="w-full bg-green-500 hover:bg-green-600 text-white font-medium py-3 px-6 rounded-full transition-colors duration-300 flex items-center justify-center gap-2">
-                    Apply Now
-                    <ArrowRight className="w-4 h-4" />
-                  </button>
-                ) : (
-                  <button className="w-full border border-green-500 text-green-500 hover:bg-green-50 font-medium py-3 px-6 rounded-full transition-colors duration-300 flex items-center justify-center gap-2">
-                    Learn More
-                    <ArrowRight className="w-4 h-4" />
-                  </button>
-                )}
               </div>
             </div>
           ))}

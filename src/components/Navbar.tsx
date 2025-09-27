@@ -3,17 +3,24 @@ import React from "react";
 import { Button } from "./ui/button";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 
 const Navbar = () => {
   return (
-    <div className="mx-auto w-full max-w-full px-4 py-8 md:py-12 bg-gray-100">
+    <div className="mx-auto w-full max-w-full px-4 py-2 md:py-3 bg-gray-100">
       {/* Top Section */}
       <div className="mb-3 md:px-35 text-black flex justify-between items-center">
         <div>
           <h1 className=" text-xl md:text-2xl font-bold">Kashful Quraan</h1>
         </div>
-        <div className="hidden md:absolute md:top-2 md:left-1/2 md:-translate-x-1/2 md:flex md:items-center md:gap-2 text-2xl font-bold">
-          logo
+        {/* Logo Section */}
+        <div className="">
+          <Image
+            src="/Kashful_Logo_New.svg"
+            alt="Kashful Quraan Logo"
+            width={200}
+            height={200}
+          />
         </div>
         <div className="flex gap-2 md:gap-8 items-center">
           <Link href="/login">লগইন</Link>
@@ -108,53 +115,106 @@ const Navbar = () => {
           </Link>
           <div className="absolute left-0 top-full w-56 bg-white shadow-lg border rounded-md z-50 hidden group-hover:block">
             <ul className="flex flex-col text-sm">
-              <li>
+              {/* First Item in the Dropdown: হিফয বিভাগ */}
+              <li className="relative group/hifz">
                 <Link
-                  href="/division/curriculum"
+                  href="/division/hifz"
                   className="block px-4 py-2 hover:bg-orange-100"
                 >
-                  আমাদের পাঠ্যক্রম
+                  হিফয বিভাগ
                 </Link>
+                {/* Nested dropdown for হিফয বিভাগ */}
+                <div className="absolute left-full top-0 w-56 bg-white shadow-lg border rounded-md z-50 hidden group-hover/hifz:block">
+                  <ul className="flex flex-col text-sm">
+                    <li>
+                      <Link
+                        href="/division/hifz/nurani"
+                        className="block px-4 py-2 hover:bg-orange-100"
+                      >
+                        নূরাণী মক্তব বিভাগ
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        href="/division/hifz/nazrana"
+                        className="block px-4 py-2 hover:bg-orange-100"
+                      >
+                        নাজরানা বিভাগ
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        href="/division/hifz/shunani"
+                        className="block px-4 py-2 hover:bg-orange-100"
+                      >
+                        শুনানি বিভাগ
+                      </Link>
+                    </li>
+                  </ul>
+                </div>
               </li>
-              <li>
+
+              {/* Second Item in the Dropdown: কিতাব বিভাগ */}
+              <li className="relative group/kitab">
                 <Link
-                  href="/division/rules"
+                  href="/division/kitab"
                   className="block px-4 py-2 hover:bg-orange-100"
                 >
-                  নিয়মাবলী
+                  কিতাব বিভাগ
                 </Link>
-              </li>
-              <li>
-                <Link
-                  href="/division/class-teachers"
-                  className="block px-4 py-2 hover:bg-orange-100"
-                >
-                  শ্রেণী শিক্ষকের তালিকা
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/division/class-routine"
-                  className="block px-4 py-2 hover:bg-orange-100"
-                >
-                  ক্লাস রুটিন
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/division/exams"
-                  className="block px-4 py-2 hover:bg-orange-100"
-                >
-                  পরিক্ষা
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/division/holidays"
-                  className="block px-4 py-2 hover:bg-orange-100"
-                >
-                  ছুটির তালিকা
-                </Link>
+                {/* Nested dropdown for কিতাব বিভাগ */}
+                <div className="absolute left-full top-0 w-56 bg-white shadow-lg border rounded-md z-50 hidden group-hover/kitab:block">
+                  <ul className="flex flex-col text-sm">
+                    <li>
+                      <Link
+                        href="/division/kitab/curriculum"
+                        className="block px-4 py-2 hover:bg-orange-100"
+                      >
+                        আমাদের পাঠ্যক্রম
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        href="/division/kitab/rules"
+                        className="block px-4 py-2 hover:bg-orange-100"
+                      >
+                        নিয়মাবলী
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        href="/division/kitab/class-teachers"
+                        className="block px-4 py-2 hover:bg-orange-100"
+                      >
+                        শ্রেণী শিক্ষকের তালিকা
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        href="/division/kitab/class-routine"
+                        className="block px-4 py-2 hover:bg-orange-100"
+                      >
+                        ক্লাস রুটিন
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        href="/division/kitab/exams"
+                        className="block px-4 py-2 hover:bg-orange-100"
+                      >
+                        পরিক্ষা
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        href="/division/kitab/holidays"
+                        className="block px-4 py-2 hover:bg-orange-100"
+                      >
+                        ছুটির তালিকা
+                      </Link>
+                    </li>
+                  </ul>
+                </div>
               </li>
             </ul>
           </div>
@@ -166,7 +226,7 @@ const Navbar = () => {
         <Link href="/address" className="hover:text-orange-500">
           আবাসন
         </Link>
-        <Link href="/speciality" className="hover:text-orange-500">
+        <Link href="/about/features" className="hover:text-orange-500">
           বৈশিষ্ট্য
         </Link>
         <Link href="/media" className="hover:text-orange-500">
