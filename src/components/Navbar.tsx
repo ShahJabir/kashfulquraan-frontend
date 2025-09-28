@@ -12,7 +12,7 @@ const Navbar = () => {
       {/* Top Section */}
       <div className="mb-3 md:px-35 text-black flex justify-between items-center">
         <div>
-          <h1 className=" text-xl md:text-2xl font-bold">Kashful Quraan</h1>
+          <h1 className=" text-xl md:text-2xl font-bold">কাশফুল কুরআন ইনস্টিটিউট</h1>
         </div>
         {/* Logo Section */}
         <Logo />

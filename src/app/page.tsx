@@ -4,6 +4,7 @@ import MessageSection from "@/components/MessageSection";
 import Calendar from "@/components/Calendar";
 import Courses from "@/components/Courses";
 import Committee from "@/components/Committee";
+import Articles from "@/components/Articles";
 
 export default function Home() {
   return (
@@ -12,7 +13,7 @@ export default function Home() {
       <Features />
       <MessageSection />
       <Courses />
-      <div className="text-center mb-6">
+      <div className="text-center bg-gray-50">
           <div className="inline-block">
             <h2 className="text-4xl md:text-5xl font-bold mb-2
             pt-3 font-serif bg-gradient-to-r from-[#62ad25] to-[#15b300] bg-clip-text text-transparent">
@@ -26,6 +27,7 @@ export default function Home() {
         </div>
       <Committee />
       <Calendar />
+      <Articles />
     </>
   );
 }
