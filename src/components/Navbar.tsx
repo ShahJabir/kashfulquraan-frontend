@@ -28,7 +28,7 @@ const Navbar = () => {
       </div>
 
       {/* Nav Links */}
-      <div className="mt-1 md:px-80 flex gap-1 md:gap-1 text-sm md:text-lg font-bold text-gray-600 justify-around">
+      <div className="mt-1 md:px-69 flex gap-1 md:gap-1 text-sm md:text-lg font-bold text-gray-600 justify-around">
         <Link href="/" className="hover:text-green-700">
           হোম
         </Link>
