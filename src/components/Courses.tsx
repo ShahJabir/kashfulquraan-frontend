@@ -11,7 +11,7 @@ const coursesData: Course[] = [
     isAdmissionOpen: false,
     description: "মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
     image:
-      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop&cop=center",
   },
   {
     id: "2",
@@ -96,9 +96,7 @@ export default function Courses() {
             <div key={course.id} className="relative group cursor-pointer">
               {/* Circular Arrow Button - Position alternates based on rotation */}
               <button
-                className={`absolute z-20 w-20 h-20 bg-white/90 backdrop-blur-sm border border-[#62ad25]/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] hover:text-white hover:scale-130 shadow-lg group/btn ${
-                  index % 2 === 1 ? "bottom-2 left-2 " : "top-2 right-2"
-                }`}
+                className='absolute right-4 z-20 w-18 h-18 bg-white/90 backdrop-blur-sm border border-[#62ad25]/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] hover:text-white hover:scale-130 shadow-lg group/btn'
               >
                 <ArrowUpRight className="w-15 h-15 text-[#69d35b] group-hover/btn:text-white transition-colors duration-300" />
               </button>
@@ -107,9 +105,7 @@ export default function Courses() {
               <div className="relative overflow-hidden">
                 <MaskedDiv
                   maskType="type-1"
-                  className={`transition-all duration-500 ${
-                    index % 2 === 1 ? "rotate-180" : ""
-                  }`}
+                  className='transition-all duration-500'
                   backgroundColor="linear-gradient(135deg, rgba(212, 175, 55, 0.15), rgba(244, 208, 63, 0.1))"
                   size={1}
                 >
@@ -118,15 +114,13 @@ export default function Courses() {
                     height={300}
                     width={300}
                     alt={course.title}
-                    className={`w-full h-full object-cover transition-all duration-500 group-hover:brightness-110 ${
-                      index % 2 === 1 ? "rotate-180" : ""
-                    }`}
+                    className='w-full h-full object-cover transition-all duration-500 group-hover:brightness-110'
                   />
                 </MaskedDiv>
               </div>
 
               {/* Course Content */}
-              <div className={`absolute bottom-4 right-4 z-10 ${index % 2 !== 1 ? "left-4" : ""}`}>
+              <div className='absolute bottom-4 z-10'>
                 <div className="p-4 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
                   <h3 className="text-lg font-bold text-green-400 mb-2 line-clamp-1">
                     {course.title}

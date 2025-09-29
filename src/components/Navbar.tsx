@@ -12,7 +12,7 @@ const Navbar = () => {
       {/* Top Section */}
       <div className="mb-3 md:px-35 text-black flex justify-between items-center">
         <div>
-          <h1 className=" text-xl md:text-2xl font-bold">Kashful Quraan</h1>
+          <h1 className=" text-xl md:text-2xl font-bold">কাশফুল কুরআন ইনস্টিটিউট</h1>
         </div>
         {/* Logo Section */}
         <Logo />
@@ -28,7 +28,7 @@ const Navbar = () => {
       </div>
 
       {/* Nav Links */}
-      <div className="mt-1 md:px-80 flex gap-1 md:gap-1 text-sm md:text-lg font-bold text-gray-600 justify-around">
+      <div className="mt-1 md:px-69 flex gap-1 md:gap-1 text-sm md:text-lg font-bold text-gray-600 justify-around">
         <Link href="/" className="hover:text-green-700">
           হোম
         </Link>

@@ -56,7 +56,7 @@ export default function ContactUs() {
   };
 
   return (
-    <footer className="bg-gray-50 py-16 px-6 md:px-16">
+    <footer className=" py-16 px-6 md:px-16">
       <div className="max-w-7xl mx-auto">
         <h3 className="text-2xl font-bold text-gray-900 mb-6 font-serif">
           Contact us
