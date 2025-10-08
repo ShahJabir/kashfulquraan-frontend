@@ -1,8 +1,4 @@
-// components/Features.tsx
-"use client"
-
 import { BadgeCheck, BookOpen, GraduationCap, Users, Megaphone } from "lucide-react"
-import * as React from "react"
 
 type FeatureItem = {
   label: string
@@ -44,21 +40,21 @@ const defaultItems: FeatureItem[] = [
 export default function Features({ items = defaultItems }: FeaturesProps) {
   return (
     <section className="mx-auto w-full max-w-6xl px-4 pb-10">
-      <div className="rounded-2xl bg-white p-4 shadow-sm">
-        <div className="flex items-center gap-4">
+      <div className="rounded-2xl bg-white p-4 sm:p-6 shadow-sm">
+        <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
           {/* Left horn icon */}
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gray-100 text-gray-700 ring-1 ring-gray-200 dark:bg-gray-800 dark:text-gray-200 dark:ring-gray-700">
+          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gray-100 text-gray-700 ring-1 ring-gray-200 dark:bg-gray-800 dark:text-gray-200 dark:ring-gray-700 mx-auto sm:mx-0">
             <Megaphone className="h-5 w-5" />
           </div>
 
-          {/* Pills row */}
-          <div className="grid flex-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {/* Pills container */}
+          <div className="w-full grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {items.map((p, i) => (
               <div
                 key={i}
                 className={`flex items-center gap-2 rounded-xl px-3 py-2 text-sm ${p.className}`}
               >
-                <span className="inline-flex h-5 w-5 items-center justify-center rounded-md bg-white/70 ring-1 ring-black/5 dark:bg-white/10">
+                <span className="inline-flex h-5 w-5 items-center justify-center rounded-md bg-white/70 ring-1 ring-black/5 dark:bg-white/10 shrink-0">
                   {p.icon}
                 </span>
                 <span className="leading-none">{p.label}</span>

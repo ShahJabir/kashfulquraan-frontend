@@ -1,3 +1,4 @@
+import CommingSoon from '@/components/CommingSoon';
 import { Breadcrumb } from '@/components/ui/breadcrumb';
 import React from 'react'
 
@@ -10,6 +11,7 @@ const MediaPage = () => {
     <div>
       <Breadcrumb items={breadcrumbItems} />
       <h1>MediaPage</h1>
+      <CommingSoon /> 
     </div>
   )
 }

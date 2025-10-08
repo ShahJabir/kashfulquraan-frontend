@@ -25,16 +25,6 @@ export default function ContactUs() {
       ],
     },
     {
-      category: "Home",
-      links: [
-        { label: "Home", href: "/" },
-        { label: "About", href: "/about" },
-        { label: "Other", href: "/other" },
-        { label: "Information", href: "/information" },
-        { label: "Legal", href: "/legal" },
-      ],
-    },
-    {
       category: "বাংলাদেশ মাদ্রাসা শিক্ষা বোর্ড",
       links: [
         { label: "বাংলাদেশ শিক্ষাবোর্ড", href: "#" },
@@ -56,16 +46,18 @@ export default function ContactUs() {
   };
 
   return (
-    <footer className=" py-16 px-6 md:px-16">
+    <footer className="py-10 px-5 md:px-16 bg-gray-50">
       <div className="max-w-7xl mx-auto">
-        <h3 className="text-2xl font-bold text-gray-900 mb-6 font-serif">
-          Contact us
+        {/* Heading */}
+        <h3 className="text-2xl font-bold text-gray-900 mb-8 text-center md:text-left font-serif">
+          যোগাযোগ করুন
         </h3>
+
         {/* Main Contact Section */}
-        <div className="flex justify-between gap-8 mb-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Contact Information */}
-          <div className="lg:col-span-1">
-            {/* Phone Numbers */}
+          <div>
+            {/* Phones */}
             <div className="space-y-3 mb-6">
               {contactInfo.phones.map((phone, index) => (
                 <div key={index} className="flex items-center gap-3">
@@ -94,44 +86,32 @@ export default function ContactUs() {
             {/* Address */}
             <div className="flex items-start gap-3 mb-6">
               <MapPin className="w-5 h-5 text-green-600 flex-shrink-0 mt-1" />
-              <div className="text-gray-700">
+              <div className="text-gray-700 text-sm md:text-base">
                 <p>{contactInfo.address.line1}</p>
                 <p>{contactInfo.address.line2}</p>
               </div>
             </div>
 
-            {/* Social Media Links */}
-            <div className="flex gap-3 mb-6">
-              <a
-                href="#"
-                className="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center hover:bg-green-200 transition-colors"
-              >
-                <Instagram className="w-5 h-5 text-green-600" />
-              </a>
-              <a
-                href="#"
-                className="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center hover:bg-green-200 transition-colors"
-              >
-                <Facebook className="w-5 h-5 text-green-600" />
-              </a>
-              <a
-                href="#"
-                className="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center hover:bg-green-200 transition-colors"
-              >
-                <Twitter className="w-5 h-5 text-green-600" />
-              </a>
+            {/* Socials */}
+            <div className="flex gap-3 flex-wrap">
+              {[Instagram, Facebook, Twitter].map((Icon, i) => (
+                <a
+                  key={i}
+                  href="#"
+                  className="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center hover:bg-green-200 transition-colors"
+                >
+                  <Icon className="w-5 h-5 text-green-600" />
+                </a>
+              ))}
             </div>
           </div>
 
           {/* Navigation Links */}
-          {navigationLinks.map((section, sectionIndex) => (
-            <div key={sectionIndex} className="lg:col-span-1">
-              <h4 className="text-lg font-semibold text-gray-900 mb-4">
-                {section.category}
-              </h4>
-              <ul className="space-y-2">
-                {section.links.map((link, linkIndex) => (
-                  <li key={linkIndex}>
+          {navigationLinks.map((section, i) => (
+            <div key={i}>
+              <ul className="space-y-2 text-center sm:text-left">
+                {section.links.map((link, j) => (
+                  <li key={j}>
                     <a
                       href={link.href}
                       className="text-gray-600 hover:text-green-600 transition-colors block py-1"
@@ -144,19 +124,18 @@ export default function ContactUs() {
             </div>
           ))}
 
-          {/* Map Placeholder */}
-          <div className="lg:col-span-1">
-            <div className="bg-gray-200 rounded-lg h-48 flex items-center justify-center relative overflow-hidden">
-              {/* Map Placeholder */}
+          {/* Map Section */}
+          <div>
+            <div className="bg-gray-200 rounded-lg h-56 flex flex-col items-center justify-center relative overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-br from-green-100 to-green-200 opacity-50"></div>
               <div className="relative z-10 text-center">
-                <MapPin className="w-12 h-12 text-green-600 mx-auto mb-2" />
+                <MapPin className="w-10 h-10 text-green-600 mx-auto mb-2" />
                 <p className="text-gray-600 text-sm mb-3">আমাদের অবস্থান</p>
                 <button
                   onClick={handleGetDirections}
                   className="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-full text-sm font-medium transition-colors flex items-center gap-2 mx-auto"
                 >
-                  get direction
+                  Get Directions
                   <ExternalLink className="w-4 h-4" />
                 </button>
               </div>
@@ -165,38 +144,30 @@ export default function ContactUs() {
         </div>
 
         {/* Bottom Section */}
-        <div className="border-t border-gray-200 pt-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-            {/* Copyright */}
-            <div className="text-center md:text-left">
-              <p className="text-gray-600 text-sm">
-                © 2025 কাশফুল কুরআন মাদ্রাসা। সকল অধিকার সংরক্ষিত।
-              </p>
-            </div>
+        <div className="border-t border-gray-200 pt-6 flex flex-col md:flex-row items-center justify-between text-center gap-4">
+          <p className="text-gray-600 text-sm">
+            © 2025 কাশফুল কুরআন মাদ্রাসা। সকল অধিকার সংরক্ষিত।
+          </p>
 
-            {/* Additional Links */}
-            <div className="text-center md:text-right">
-              <div className="flex flex-wrap justify-center md:justify-end gap-4 text-sm">
-                <a
-                  href="/privacy"
-                  className="text-gray-600 hover:text-green-600 transition-colors"
-                >
-                  গোপনীয়তা নীতি
-                </a>
-                <a
-                  href="/terms"
-                  className="text-gray-600 hover:text-green-600 transition-colors"
-                >
-                  শর্তাবলী
-                </a>
-                <a
-                  href="/sitemap"
-                  className="text-gray-600 hover:text-green-600 transition-colors"
-                >
-                  সাইট ম্যাপ
-                </a>
-              </div>
-            </div>
+          <div className="flex flex-wrap justify-center gap-4 text-sm">
+            <a
+              href="/privacy"
+              className="text-gray-600 hover:text-green-600 transition-colors"
+            >
+              গোপনীয়তা নীতি
+            </a>
+            <a
+              href="/terms"
+              className="text-gray-600 hover:text-green-600 transition-colors"
+            >
+              শর্তাবলী
+            </a>
+            <a
+              href="/sitemap"
+              className="text-gray-600 hover:text-green-600 transition-colors"
+            >
+              সাইট ম্যাপ
+            </a>
           </div>
         </div>
       </div>
