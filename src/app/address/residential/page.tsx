@@ -216,7 +216,7 @@ const ResidentialPage = () => {
                     বিস্তারিত নিয়মাবলী
                   </h3>
                 </div>
-                <div className="space-y-1">
+                <div className="space-y-1 ">
                   {residentialRules.map((rule, index) => (
                     <div
                       key={index}

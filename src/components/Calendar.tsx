@@ -354,7 +354,7 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                 )}
 
                 {/* Events List with Fixed Height */}
-                <div className="h-115 overflow-y-auto space-y-3 pr-2">
+                {/* <div className="h-115 overflow-y-auto space-y-3 pr-2">
                   {filteredEvents.length > 0 ? (
                     filteredEvents.map((event) => (
                       <div
@@ -409,6 +409,27 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                       No events found for the selected filter.
                     </p>
                   )}
+                </div> */}
+                {/* Events List with Fixed Height with skeleton */}
+                <div className="h-115 overflow-y-auto space-y-3 pr-2">
+                  {/* Always show skeletons */}
+                  {Array.from({ length: 6 }).map((_, i) => (
+                    <div
+                      key={i}
+                      className="p-3 rounded-lg border-l-4 border-gray-200 bg-gray-100 animate-pulse"
+                    >
+                      <div className="flex items-start gap-3">
+                        {/* Circle skeleton for icon */}
+                        <div className="w-6 h-6 rounded-full bg-gray-300"></div>
+
+                        {/* Text skeletons */}
+                        <div className="flex-1 space-y-2">
+                          <div className="h-4 bg-gray-300 rounded w-3/4"></div>
+                          <div className="h-3 bg-gray-200 rounded w-1/2"></div>
+                        </div>
+                      </div>
+                    </div>
+                  ))}
                 </div>
               </div>
             </div>

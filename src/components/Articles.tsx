@@ -72,15 +72,16 @@ function Articles() {
   };
 
   return (
-    <section className="py-4 px-6 md:px-16 relative overflow-hidden" 
-    style={{
+    <section
+      className="py-4 px-6 md:px-16 relative overflow-hidden"
+      style={{
         backgroundImage: `url('/islamic-pattern.svg')`,
-        backgroundRepeat: 'repeat',
-        backgroundSize: '100px 100px',
-        backgroundColor: '#e8dcc0'
+        backgroundRepeat: "repeat",
+        backgroundSize: "100px 100px",
+        backgroundColor: "#e8dcc0",
       }}
-      >
-        {/* Overlay for better text readability */}
+    >
+      {/* Overlay for better text readability */}
       <div className="absolute inset-0 bg-gradient-to-r from-[#e8dcc0]/90 to-[#f2e9d3]/90"></div>
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
@@ -126,14 +127,14 @@ function Articles() {
                   {/* Article Image */}
                   <div className="w-20 h-20 flex-shrink-0">
                     <img
-                      src='/placeholder.jpg'
+                      src="/placeholder.jpg"
                       alt={article.title}
                       className="w-full h-full object-cover rounded-xl group-hover:brightness-110 transition-all duration-300"
                     />
                   </div>
 
                   {/* Article Content */}
-                  <div className="flex-1 min-w-0">
+                  {/* <div className="flex-1 min-w-0">
                     <h3
                       className={`text-sm font-bold mb-2 line-clamp-3 transition-colors duration-300 ${
                         selectedArticle.id === article.id
@@ -153,6 +154,24 @@ function Articles() {
                       <Clock className="w-3 h-3" />
                       <span>{article.date}</span>
                     </div>
+                  </div> */}
+                  {/* Skeleton Text Section */}
+                  <div className="flex-1 min-w-0 space-y-2 animate-pulse">
+                    {/* Title Lines */}
+                    <div className="h-4 bg-gray-300 rounded w-3/4"></div>
+                    <div className="h-4 bg-gray-200 rounded w-2/3"></div>
+
+                    {/* Author Row */}
+                    <div className="flex items-center gap-2 mt-3">
+                      <div className="w-3 h-3 bg-gray-300 rounded-full"></div>
+                      <div className="h-3 bg-gray-300 rounded w-1/3"></div>
+                    </div>
+
+                    {/* Date Row */}
+                    <div className="flex items-center gap-2">
+                      <div className="w-3 h-3 bg-gray-300 rounded-full"></div>
+                      <div className="h-3 bg-gray-300 rounded w-1/4"></div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -170,7 +189,7 @@ function Articles() {
             <div className="relative max-h-142 h-80 lg:h-full rounded-2xl overflow-hidden group cursor-pointer">
               {/* Background Image */}
               <img
-                src='placeholder.jpg'
+                src="placeholder.jpg"
                 alt={selectedArticle.title}
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 key={selectedArticle.id} // Force re-render when article changes
@@ -191,7 +210,7 @@ function Articles() {
               </button>
 
               {/* Content */}
-              <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
+              {/* <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
                 <h2 className="text-xl md:text-2xl font-bold mb-3 leading-tight">
                   {selectedArticle.title}
                 </h2>
@@ -203,6 +222,18 @@ function Articles() {
                     {selectedArticle.content}
                   </p>
                 )}
+              </div> */}
+              {/* Skeleton Content (text only) */}
+              <div className="absolute bottom-0 left-0 right-0 p-6 text-white animate-pulse">
+                {/* Title Skeleton */}
+                <div className="h-5 bg-white/40 rounded w-3/4 mb-3"></div>
+
+                {/* Description Skeleton (2 lines) */}
+                <div className="h-3 bg-white/30 rounded w-full mb-2"></div>
+                <div className="h-3 bg-white/30 rounded w-5/6 mb-4"></div>
+
+                {/* Content Skeleton (optional small line) */}
+                <div className="h-2.5 bg-white/20 rounded w-1/2"></div>
               </div>
             </div>
           </div>

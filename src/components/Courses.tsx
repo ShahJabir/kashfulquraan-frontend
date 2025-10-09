@@ -100,7 +100,7 @@ export default function Courses() {
             <div className="h-1 bg-gradient-to-r from-[#62ad25] to-[#15b300] rounded-full mx-auto w-20"></div>
           </div>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto mt-6 leading-relaxed">
-            আমাদের প্রতিষ্ঠানে বিভিন্ন স্তরের ইসলামী শিক্ষার কোর্স সমূহ
+            আমাদের প্রতিষ্ঠানে বিভিন্ন স্তরের ইসলামী শিক্ষার বিভাগসমূহ
           </p>
         </div>
 
@@ -144,7 +144,7 @@ export default function Courses() {
                     {course.description}
                   </p>
 
-                  {/* Admission Status & Action */}
+                  {/* Admission Status & Action
                   <div className="flex items-center justify-between">
                     <span
                       className={` px-3 py-1 rounded-full text-xs font-medium ${
@@ -155,7 +155,7 @@ export default function Courses() {
                     >
                       {course.isAdmissionOpen ? "ভর্তি চালু" : "ভর্তি বন্ধ"}
                     </span>
-                  </div>
+                  </div> */}
                 </div>
               </div>
             </div>

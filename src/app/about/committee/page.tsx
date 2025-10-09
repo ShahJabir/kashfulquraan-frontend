@@ -1,0 +1,77 @@
+import Committee from '@/components/Committee'
+import { FeatureCardsGrid } from '@/components/sections/FeatureCardsGrid'
+import { Breadcrumb } from '@/components/ui/breadcrumb'
+
+import React from 'react'
+
+const CommitteePage = () => {
+  const breadcrumbItems = [
+    { label: 'হোম', href: '/' },
+    { label: 'শিক্ষক মন্ডলীর তথ্য', isActive: true },
+  ];
+
+  const featureCards = [ 
+    {
+      id: 1,
+      title: 'Learn about our history',
+      image: {
+        src: '/placeholder.jpg',
+        alt: 'Historical Islamic architecture with arched corridors'
+      },
+      cta: {
+        text: 'Learn more',
+        href: '/history'
+      },
+      bgColor: 'bg-blue-50'
+    },
+    {
+      id: 2,
+      title: 'Our Mission and Vision',
+      image: {
+        src: '/placeholder.jpg',
+        alt: 'Beautiful white mosque with blue sky background'
+      },
+      cta: {
+        text: 'Learn more',
+        href: '/mission-vision'
+      },
+      bgColor: 'bg-blue-50'
+    },
+    {
+      id: 3,
+      title: 'See what we offer at a glance',
+      image: {
+        src: '/placeholder.jpg',
+        alt: 'Students in traditional dress reading books'
+      },
+      cta: {
+        text: 'Learn more',
+        href: '/offerings'
+      },
+      bgColor: 'bg-purple-50'
+    }
+  ]
+  return (
+    <div>
+      <Breadcrumb items={breadcrumbItems} />
+      <div className="text-center mb-6">
+          <div className="inline-block">
+            <h2 className="text-4xl md:text-5xl font-bold mb-2
+            pt-3 font-serif bg-gradient-to-r from-[#62ad25] to-[#15b300] bg-clip-text text-transparent">
+              কমিটির তথ্য
+            </h2>
+            <div className="h-1 bg-gradient-to-r from-[#62ad25] to-[#15b300] rounded-full mx-auto w-20"></div>
+          </div>
+          <p className="text-lg text-gray-600 max-w-2xl mx-auto mt-6 leading-relaxed">
+            আমাদের অভিজ্ঞ ও দক্ষ কমিটির সাথে পরিচিত হন
+          </p>
+        </div>
+        <Committee />
+        <div className="my-16 px-4 md:px-8 lg:px-16">
+        <FeatureCardsGrid cards={featureCards} />
+        </div>
+    </div>
+  )
+}
+
+export default CommitteePage

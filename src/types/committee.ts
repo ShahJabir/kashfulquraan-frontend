@@ -9,4 +9,5 @@ export interface CommitteeMember {
     phone?: string;
     email?: string;
   };
+  designation?: string;
 }
