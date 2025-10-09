@@ -129,7 +129,7 @@
 }
 
 .course-card::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 50%;
   left: 50%;
@@ -168,4 +168,22 @@
   100% {
     box-shadow: 0 0 20px rgba(0, 255, 0, 1);
   }
+}
+
+/* Infinite scroll animation for pills carousel */
+@keyframes infinite-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.infinite-scroll {
+  animation: infinite-scroll 20s linear infinite;
+}
+
+.infinite-scroll:hover {
+  animation-play-state: paused;
 }

@@ -24,7 +24,9 @@ const Navbar = () => {
           {/* Center - Title */}
           <div className="text-center flex-1">
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-purple-900">
-              কাশফুল কুরআন ইনস্টিটিউট
+              কাশফুল কুরআন 
+              <br />
+              শহীদিয়া বালিকা মাদরাসা
             </h1>
             <p className="text-sm md:text-base text-gray-600 mt-1">
               Kashful Quran Institute
@@ -102,14 +104,14 @@ const Navbar = () => {
                       চেয়ারম্যানের বাণী
                     </Link>
                   </li>
-                  <li>
+                  {/* <li>
                     <Link
                       href="/about/mission"
                       className="block px-4 py-2 hover:bg-green-100"
                     >
                       লক্ষ্য ও উদ্দেশ্য
                     </Link>
-                  </li>
+                  </li> */}
                   <li>
                     <Link
                       href="/about/features"
@@ -118,12 +120,20 @@ const Navbar = () => {
                       বৈশিষ্ট্য
                     </Link>
                   </li>
-                  <li>
+                  {/* <li>
                     <Link
                       href="/about/plan"
                       className="block px-4 py-2 hover:bg-green-100"
                     >
                       প্রতিষ্ঠার পরিকল্পনা
+                    </Link>
+                  </li> */}
+                  <li>
+                    <Link
+                      href="/about/committee"
+                      className="block px-4 py-2 hover:bg-green-100"
+                    >
+                      কমিটির তথ্য
                     </Link>
                   </li>
                   <li>
@@ -327,12 +337,6 @@ const Navbar = () => {
             </div>
 
             <Link
-              href="/about/features"
-              className="hover:text-green-700 transition-colors"
-            >
-              বৈশিষ্ট্য
-            </Link>
-            <Link
               href="/media"
               className="hover:text-green-700 transition-colors"
             >
@@ -371,23 +375,29 @@ const Navbar = () => {
                     >
                       চেয়ারম্যানের বাণী
                     </Link>
-                    <Link
+                    {/* <Link
                       href="/about/mission"
                       className="px-4 py-2 hover:bg-gray-100 rounded"
                     >
                       লক্ষ্য ও উদ্দেশ্য
-                    </Link>
+                    </Link> */}
                     <Link
                       href="/about/features"
                       className="px-4 py-2 hover:bg-gray-100 rounded"
                     >
                       বৈশিষ্ট্য
                     </Link>
-                    <Link
+                    {/* <Link
                       href="/about/plan"
                       className="px-4 py-2 hover:bg-gray-100 rounded"
                     >
                       প্রতিষ্ঠার পরিকল্পনা
+                    </Link> */}
+                    <Link
+                      href="/about/committee"
+                      className="px-4 py-2 hover:bg-gray-100 rounded"
+                    >
+                      কমিটির তথ্য
                     </Link>
                     <Link
                       href="/about/teachers"
@@ -528,12 +538,6 @@ const Navbar = () => {
                   </div>
                 </details>
 
-                <Link
-                  href="/about/features"
-                  className="px-4 py-2 hover:bg-gray-100 rounded"
-                >
-                  বৈশিষ্ট্য
-                </Link>
                 <Link
                   href="/media"
                   className="px-4 py-2 hover:bg-gray-100 rounded"

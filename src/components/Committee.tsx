@@ -10,6 +10,8 @@ const committeeMembers: CommitteeMember[] = [
     department: "অভিজ্ঞতা: ৭ বছর",
     experience: "৭ বছর",
     photo: "/male-placeholder.jpg",
+    designation: "অধ্যক্ষ",
+    contact: { phone: "01712345678", email: "abdul@example.com" }
   },
   {
     id: "2",
@@ -18,6 +20,8 @@ const committeeMembers: CommitteeMember[] = [
     department: "অভিজ্ঞতা: ৩ বছর",
     experience: "৩ বছর",
     photo: "/male-placeholder.jpg",
+    designation: "অধ্যক্ষ",
+    contact: { phone: "01712345678", email: "abdul@example.com" }
   },
   {
     id: "3",
@@ -26,6 +30,8 @@ const committeeMembers: CommitteeMember[] = [
     department: "অভিজ্ঞতা: ২০ বছর",
     experience: "২০ বছর",
     photo: "/male-placeholder.jpg",
+    designation: "অধ্যক্ষ",
+    contact: { phone: "01712345678", email: "abdul@example.com" }
   },
   {
     id: "4",
@@ -34,6 +40,8 @@ const committeeMembers: CommitteeMember[] = [
     department: "অভিজ্ঞতা: ৩ বছর",
     experience: "৩ বছর",
     photo: "/male-placeholder.jpg",
+    designation: "অধ্যক্ষ",
+    contact: { phone: "01712345678", email: "abdul@example.com" }
   },
   {
     id: "5",
@@ -42,6 +50,8 @@ const committeeMembers: CommitteeMember[] = [
     department: "অভিজ্ঞতা: ৩ বছর",
     experience: "৩ বছর",
     photo: "/male-placeholder.jpg",
+    designation: "অধ্যক্ষ",
+    contact: { phone: "01712345678", email: "abdul@example.com" }
   },
 ];
 

@@ -34,11 +34,18 @@ export function CommitteeCard({ member }: CommitteeCardProps) {
           {member.name}
         </h3>
 
-        {/* Role/Subject */}
+        {/* Role/Subject
         <div className="flex items-center gap-2 mb-2">
           <div className="w-4 h-4 bg-gradient-to-r from-[#d4af37] to-[#f4d03f] rounded-sm flex-shrink-0 shadow-sm group-hover:shadow-md transition-shadow duration-300"></div>
           <p className="text-sm text-gray-700 font-medium group-hover:text-[#8b6914] transition-colors duration-300">
             {member.role}
+          </p>
+        </div> */}
+
+        <div className="flex items-center gap-2 mb-2">
+          <div className="w-4 h-4 bg-gradient-to-r from-[#d4af37] to-[#f4d03f] rounded-sm flex-shrink-0 shadow-sm group-hover:shadow-md transition-shadow duration-300"></div>
+          <p className="text-sm text-gray-700 font-medium group-hover:text-[#8b6914] transition-colors duration-300">
+            {member.designation}
           </p>
         </div>
 
@@ -61,14 +68,14 @@ export function CommitteeCard({ member }: CommitteeCardProps) {
                 </span>
               </div>
             )}
-            {member.contact.email && (
+            {/* {member.contact.email && (
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-gray-400 group-hover:text-[#d4af37] transition-colors duration-300" />
                 <span className="text-sm text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
                   {member.contact.email}
                 </span>
               </div>
-            )}
+            )} */}
           </div>
         )}
 
