@@ -5,4 +5,5 @@ export interface Course {
   isAdmissionOpen: boolean;
   description?: string;
   image?: string;
+  slug: string;
 }

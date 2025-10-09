@@ -1,6 +1,8 @@
+'use client';
 import { Course } from "@/types/courses";
 import MaskedDiv from "./ui/masked-div";
 import { ArrowUpRight } from "lucide-react";
+import { useRouter } from "next/navigation";
 import Image from "next/image";
 
 const coursesData: Course[] = [
@@ -12,6 +14,7 @@ const coursesData: Course[] = [
     description: "মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
     image:
       "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop&cop=center",
+    slug: "hifz",
   },
   {
     id: "2",
@@ -21,6 +24,7 @@ const coursesData: Course[] = [
     description: "উচ্চ মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
     image:
       "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=500&h=600&fit=crop&crop=center",
+    slug: "hifz/nurani",
   },
   {
     id: "3",
@@ -30,6 +34,7 @@ const coursesData: Course[] = [
     description: "স্নাতক স্তরের ইসলামী শিক্ষা কোর্স",
     image:
       "https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=500&h=600&fit=crop&crop=center",
+    slug: "hifz/nazrana",
   },
   {
     id: "4",
@@ -39,6 +44,7 @@ const coursesData: Course[] = [
     description: "উচ্চ মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
     image:
       "https://images.unsplash.com/photo-1585009146921-ad1da11d15c4?w=500&h=600&fit=crop&crop=center",
+    slug: "hifz/shunani",
   },
   {
     id: "5",
@@ -48,6 +54,7 @@ const coursesData: Course[] = [
     description: "পবিত্র কুরআন হিফজ কোর্স",
     image:
       "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?w=500&h=600&fit=crop&crop=center",
+    slug: "kitab",
   },
   {
     id: "6",
@@ -57,10 +64,17 @@ const coursesData: Course[] = [
     description: "প্রাথমিক স্তরের ইসলামী শিক্ষা কোর্স",
     image:
       "https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?w=500&h=600&fit=crop&crop=center",
+    slug: "sangskritik",
   },
 ];
 
 export default function Courses() {
+  const router = useRouter();
+
+  const handleCourseClick = (courseSlug: string) => {
+    router.push(`/division/${courseSlug}`);
+  };
+
   return (
     <section className="py-16 px-6 md:px-16 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden">
       {/* Background Pattern */}
@@ -97,6 +111,7 @@ export default function Courses() {
               {/* Circular Arrow Button - Position alternates based on rotation */}
               <button
                 className='absolute right-4 z-20 w-18 h-18 bg-white/90 backdrop-blur-sm border border-[#62ad25]/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] hover:text-white hover:scale-130 shadow-lg group/btn'
+                onClick={() => handleCourseClick(course.slug)}
               >
                 <ArrowUpRight className="w-15 h-15 text-[#69d35b] group-hover/btn:text-white transition-colors duration-300" />
               </button>

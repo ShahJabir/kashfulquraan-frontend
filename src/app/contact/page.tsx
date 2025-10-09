@@ -19,7 +19,7 @@ const ContactPage = () => {
             </h2>
             <div className="h-1 bg-gradient-to-r from-[#62ad25] to-[#15b300] rounded-full mx-auto w-20"></div>
           </div>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto mt-6 leading-relaxed">
+          <p className="text-lg text-gray-600 max-w-2xl mx-auto mt-2 leading-relaxed">
             আমাদের সাথে যোগাযোগ করুন
           </p>
         </div>
