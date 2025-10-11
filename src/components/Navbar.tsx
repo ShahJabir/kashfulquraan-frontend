@@ -240,10 +240,10 @@ const Navbar = () => {
                         </li>
                         <li>
                           <Link
-                            href="/division/kitab/class-routine"
+                            href="/division/kitab/classification"
                             className="block px-4 py-2 hover:bg-green-100"
                           >
-                            ক্লাস রুটিন
+                            শ্রেণীবিন্যাস ও তথ্য 
                           </Link>
                         </li>
                         <li>
@@ -469,10 +469,10 @@ const Navbar = () => {
                           শ্রেণী শিক্ষকের তালিকা
                         </Link>
                         <Link
-                          href="/division/kitab/class-routine"
+                          href="/division/kitab/classification"
                           className="px-4 py-2 hover:bg-gray-100 rounded"
                         >
-                          ক্লাস রুটিন
+                          শ্রেণীবিন্যাস ও তথ্য 
                         </Link>
                         <Link
                           href="/division/kitab/exams"

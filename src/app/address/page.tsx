@@ -1,12 +1,48 @@
+'use client';
 import MagicBento from "@/components/MagicBento";
 import { Breadcrumb } from "@/components/ui/breadcrumb";
+import MaskedDiv from "@/components/ui/masked-div";
+import { ArrowUpRight } from "lucide-react";
+import Image from "next/image";
+import { useRouter } from "next/navigation";
 import React from "react";
+
+const addressData = [
+    {
+      id: 1,
+      title: "আবাসিক",
+      description: "আবাসিক শিক্ষাব্যবস্থা শিক্ষার্থীদের শৃঙ্খলা, নৈতিকতা ও সামগ্রিক উন্নয়নে সহায়ক।",
+      image: "/placeholder.jpg",
+      slug: "residential",
+    },
+    {
+      id: 2,
+      title: "অনাবাসিক",
+      description: "অনাবাসিক শিক্ষাব্যবস্থা শিক্ষার্থীদের সময়নিষ্ঠা, দায়িত্ববোধ ও আত্মনিয়ন্ত্রণে গড়ে তুলতে সহায়তা করে।",
+      image: "/placeholder.jpg",
+      slug: "non-residential",
+    },
+    {
+      id: 3,
+      title: "ডে-কেয়ার",
+      description: "ডে-কেয়ার শিক্ষার্থীদের সার্বিক বিকাশে সহায়তা করে, যেখানে যত্নসহকারে পাঠদান, পুষ্টিকর খাবার ও সুশৃঙ্খল পরিবেশ নিশ্চিত করা হয়।",
+      image: "/placeholder.jpg",
+      slug: "daycare",
+    },
+  ];
 
 const AddressPage = () => {
   const breadcrumbItems = [
     { label: "হোম", href: "/" },
     { label: "আবাসন", isActive: true },
   ];
+  
+  const router = useRouter();
+
+  const handleAddressClick = (addressSlug: string) => {
+    router.push(`/address/${addressSlug}`);
+  };
+
   return (
     <div>
       <Breadcrumb items={breadcrumbItems} />
@@ -24,7 +60,7 @@ const AddressPage = () => {
           আমাদের আবাসন সাথে পরিচিত হন
         </p>
       </div>
-      <div className="flex flex-row items-center justify-center gap-6 mb-12">
+      <div className="md:flex flex-row items-center justify-center gap-6 mb-12">
         <MagicBento
           textAutoHide={true}
           enableStars={true}
@@ -37,7 +73,7 @@ const AddressPage = () => {
           particleCount={12}
           glowColor="144, 238, 144"
         />
-        <p className="max-w-2xl text-gray-700 leading-relaxed">
+        <p className="p-6 max-w-2xl text-gray-700 leading-relaxed">
           Lorem ipsum dolor sit amet consectetur adipisicing elit.
           Necessitatibus beatae nam, delectus odio fugiat excepturi voluptatem.
           Adipisci voluptates assumenda eius. Iste non quaerat modi tempora,
@@ -52,6 +88,64 @@ const AddressPage = () => {
           reiciendis eveniet impedit vel sequi saepe.
         </p>
       </div>
+      <div className="py-6 px-6 md:px-60 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden"> 
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+          {addressData.map((address, index) => (
+            <div key={address.id} className="relative group cursor-pointer">
+              {/* Circular Arrow Button - Position alternates based on rotation */}
+              <button
+                className='absolute right-4 z-20 w-18 h-18 bg-white/90 backdrop-blur-sm border border-[#62ad25]/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] hover:text-white hover:scale-130 shadow-lg group/btn'
+                onClick={() => handleAddressClick(address.slug)}
+              >
+                <ArrowUpRight className="w-15 h-15 text-[#69d35b] group-hover/btn:text-white transition-colors duration-300" />
+              </button>
+
+              {/* MaskedDiv with Course Image */}
+              <div className="relative overflow-hidden">
+                <MaskedDiv
+                  maskType="type-1"
+                  className='transition-all duration-500'
+                  backgroundColor="linear-gradient(135deg, rgba(212, 175, 55, 0.15), rgba(244, 208, 63, 0.1))"
+                  size={1}
+                >
+                  <Image
+                    src={"/placeholder.jpg"}
+                    height={300}
+                    width={300}
+                    alt={address.title}
+                    className='w-full h-full object-cover transition-all duration-500 group-hover:brightness-110'
+                  />
+                </MaskedDiv>
+              </div>
+
+              {/* Course Content */}
+              <div className='absolute bottom-4 z-10'>
+                <div className="p-4 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                  <h3 className="text-lg font-bold text-green-400 mb-2 line-clamp-1">
+                    {address.title}
+                  </h3>
+                  <p className="text-sm text-slate-600 mb-3 line-clamp-2">
+                    {address.description}
+                  </p>
+
+                  {/* Admission Status & Action
+                  <div className="flex items-center justify-between">
+                    <span
+                      className={` px-3 py-1 rounded-full text-xs font-medium ${
+                        course.isAdmissionOpen
+                          ? "bg-green-500 text-white"
+                          : "bg-red-500 text-white"
+                      }`}
+                    >
+                      {course.isAdmissionOpen ? "ভর্তি চালু" : "ভর্তি বন্ধ"}
+                    </span>
+                  </div> */}
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+        </div>
     </div>
   );
 };

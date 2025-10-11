@@ -225,7 +225,7 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                         </span>
 
                         {/* Event Indicators */}
-                        <div className="absolute bottom-1 left-1 right-1 flex flex-wrap gap-1">
+                        {/* <div className="absolute bottom-1 left-1 right-1 flex flex-wrap gap-1">
                           {dayEvents.slice(0, 3).map((event) => (
                             <div
                               key={event.id}
@@ -240,7 +240,7 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                           {dayEvents.length > 3 && (
                             <div className="w-2 h-2 rounded-full bg-gray-400" />
                           )}
-                        </div>
+                        </div> */}
                       </div>
                     );
                   })}
