@@ -30,7 +30,7 @@ export function CommitteeCard({ member }: CommitteeCardProps) {
       {/* Member Info */}
       <div className="p-6">
         {/* Name */}
-        <h3 className="text-lg font-bold text-gray-900 mb-2 font-serif group-hover:text-[#8b6914] transition-colors duration-300">
+        <h3 className="text-lg font-bold text-gray-900 mb-2 font-serif group-hover:text-[#288b14] transition-colors duration-300">
           {member.name}
         </h3>
 
@@ -43,15 +43,15 @@ export function CommitteeCard({ member }: CommitteeCardProps) {
         </div> */}
 
         <div className="flex items-center gap-2 mb-2">
-          <div className="w-4 h-4 bg-gradient-to-r from-[#d4af37] to-[#f4d03f] rounded-sm flex-shrink-0 shadow-sm group-hover:shadow-md transition-shadow duration-300"></div>
-          <p className="text-sm text-gray-700 font-medium group-hover:text-[#8b6914] transition-colors duration-300">
+          {/* <div className="w-4 h-4 bg-gradient-to-r from-[#d4af37] to-[#f4d03f] rounded-sm flex-shrink-0 shadow-sm group-hover:shadow-md transition-shadow duration-300"></div> */}
+          <p className="text-sm text-gray-700 font-medium group-hover:text-[#288b14] transition-colors duration-300">
             {member.designation}
           </p>
         </div>
 
         {/* Experience */}
         <div className="flex items-center gap-2 mb-4">
-          <div className="w-4 h-4 bg-gradient-to-r from-blue-400 to-blue-600 rounded-sm flex-shrink-0 shadow-sm group-hover:shadow-md transition-shadow duration-300"></div>
+          {/* <div className="w-4 h-4 bg-gradient-to-r from-blue-400 to-blue-600 rounded-sm flex-shrink-0 shadow-sm group-hover:shadow-md transition-shadow duration-300"></div> */}
           <p className="text-sm text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
             {member.department}
           </p>
@@ -59,10 +59,10 @@ export function CommitteeCard({ member }: CommitteeCardProps) {
 
         {/* Contact Info (if available) */}
         {member.contact && (
-          <div className="space-y-2 pt-4 border-t border-gray-100 group-hover:border-[#d4af37]/30 transition-colors duration-300">
+          <div className="space-y-2 pt-4 border-t border-gray-100 group-hover:border-[#288b14]/30 transition-colors duration-300">
             {member.contact.phone && (
               <div className="flex items-center gap-2">
-                <Phone className="w-4 h-4 text-gray-400 group-hover:text-[#d4af37] transition-colors duration-300" />
+                <Phone className="w-4 h-4 text-gray-400 group-hover:text-[#288b14] transition-colors duration-300" />
                 <span className="text-sm text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
                   {member.contact.phone}
                 </span>

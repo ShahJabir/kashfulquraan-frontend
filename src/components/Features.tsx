@@ -79,7 +79,9 @@ export default function Features({ items = defaultItems }: FeaturesProps) {
                   <span className="inline-flex h-5 w-5 items-center justify-center rounded-md bg-white/70 ring-1 ring-black/5 dark:bg-white/10 shrink-0">
                     {p.icon}
                   </span>
-                  <span className="leading-none">{p.label}</span>
+                  {/* <span className="leading-none">{p.label}</span> */}
+                  {/* Skeleton text placeholder */}
+                  <span className="h-3 bg-gray-300/70 rounded w-20 animate-pulse"></span>
                 </div>
               ))}
             </div>

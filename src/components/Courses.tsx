@@ -10,7 +10,7 @@ const coursesData: Course[] = [
     id: "1",
     title: "হিফয বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
-    isAdmissionOpen: false,
+
     description: "মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
     image:
       "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop&cop=center",
@@ -20,7 +20,7 @@ const coursesData: Course[] = [
     id: "2",
     title: "নূরাণী মক্তব বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
-    isAdmissionOpen: false,
+
     description: "উচ্চ মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
     image:
       "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=500&h=600&fit=crop&crop=center",
@@ -30,7 +30,7 @@ const coursesData: Course[] = [
     id: "3",
     title: "নাজরানা বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
-    isAdmissionOpen: true,
+    
     description: "স্নাতক স্তরের ইসলামী শিক্ষা কোর্স",
     image:
       "https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=500&h=600&fit=crop&crop=center",
@@ -40,7 +40,7 @@ const coursesData: Course[] = [
     id: "4",
     title: "শুনানি বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
-    isAdmissionOpen: false,
+    
     description: "উচ্চ মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
     image:
       "https://images.unsplash.com/photo-1585009146921-ad1da11d15c4?w=500&h=600&fit=crop&crop=center",
@@ -50,7 +50,7 @@ const coursesData: Course[] = [
     id: "5",
     title: "কিতাব বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
-    isAdmissionOpen: false,
+    
     description: "পবিত্র কুরআন হিফজ কোর্স",
     image:
       "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?w=500&h=600&fit=crop&crop=center",
@@ -60,7 +60,7 @@ const coursesData: Course[] = [
     id: "6",
     title: "সাংস্কৃতিক বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
-    isAdmissionOpen: false,
+    
     description: "প্রাথমিক স্তরের ইসলামী শিক্ষা কোর্স",
     image:
       "https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?w=500&h=600&fit=crop&crop=center",
@@ -76,7 +76,7 @@ export default function Courses() {
   };
 
   return (
-    <section className="py-16 px-6 md:px-16 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden">
+    <section className="py-6 px-6 md:px-16 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div
