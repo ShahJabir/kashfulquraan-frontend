@@ -25,6 +25,7 @@ const courseIcons = [
     color: "#62ad25",
     slug: "shunani",
     image: "/placeholder.jpg",
+    bgGradient: "linear-gradient(135deg, #62ad25, #15b300)",
     features: [
       "সম্পূর্ণ কুরআন মুখস্থকরণ",
       "তারতীল ও তাজভীদসহ তিলাওয়াত",
@@ -39,6 +40,7 @@ const courseIcons = [
     color: "#62ad25",
     slug: "nurani",
     image: "/placeholder.jpg",
+    bgGradient: "linear-gradient(135deg, #62ad25, #15b300)",
     features: [
       "আরবী অক্ষর পরিচয়",
       "কুরআন শুদ্ধ উচ্চারণ",
@@ -53,6 +55,7 @@ const courseIcons = [
     slug: "nazrana",
     color: "#62ad25",
     image: "/placeholder.jpg",
+    bgGradient: "linear-gradient(135deg, #62ad25, #15b300)",
     features: [
       "কুরআন তিলাওয়াত শিক্ষা",
       "তাজভীদের নিয়মকানুন",
@@ -125,7 +128,7 @@ const HifzPage = () => {
                 <div key={dept.id} className="relative group cursor-pointer">
                   {/* Circular Arrow Button */}
                   <button
-                    className="absolute right-4 z-20 w-18 h-18 bg-white/90 backdrop-blur-sm border border-[#62ad25]/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] hover:text-white hover:scale-130 shadow-lg group/btn"
+                    className="absolute right-4 z-20 w-25 h-25 bg-white/90 backdrop-blur-sm border border-[#62ad25]/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] hover:text-white hover:scale-130 shadow-lg group/btn"
                     onClick={() => handleDepartmentClick(dept.slug)}
                     aria-label={`View ${dept.title}`}
                   >
