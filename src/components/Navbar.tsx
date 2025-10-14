@@ -23,33 +23,28 @@ const Navbar = () => {
 
           {/* Center - Title */}
           <div className="text-center flex-1">
-            <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-purple-900">
-              কাশফুল কুরআন 
+            <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-green-700">
+              কাশফুল কুরআন
               <br />
               শহীদিয়া বালিকা মাদরাসা
             </h1>
-            <p className="text-sm md:text-base text-gray-600 mt-1">
-              Kashful Quran Institute
-            </p>
-            <p className="text-xs md:text-sm text-gray-500 mt-1">
-              ঠিকানা | যোগাযোগ:
-            </p>
           </div>
 
           {/* Right - Buttons */}
-          <div className="flex gap-3 items-center flex-shrink-0">
-            <Link
-              href="/login"
-              className=" md:block text-gray-700 hover:text-green-700"
-            >
-              লগইন
-            </Link>
-            <Button className="bg-green-600 text-white hover:bg-green-700 px-4 py-2 md:px-6 md:py-3 rounded-full text-sm md:text-base">
+          <div className="flex flex-col items-center gap-4 flex-shrink-0">
+            
+            <Button className="bg-green-600 text-white hover:bg-green-700 px-3 py-2 rounded-full text-sm md:text-base flex items-center">
               এডমিশন
-              <span className="bg-white rounded-full p-1 ml-1">
+              <span className="bg-white rounded-full p-1 ml-2">
                 <ArrowUpRight className="h-3 w-3 md:h-4 md:w-4 text-green-600" />
               </span>
             </Button>
+            <Link
+              href="/"
+              className="text-gray-700 hover:text-green-700 text-sm md:text-base"
+            >
+              লগইন
+            </Link>
           </div>
         </div>
       </div>
@@ -81,7 +76,7 @@ const Navbar = () => {
             {/* পরিচিতি Dropdown */}
             <div className="relative group">
               <Link
-                href="/about"
+                href="/about/overview"
                 className="hover:text-green-700 transition-colors"
               >
                 পরিচিতি
@@ -216,14 +211,6 @@ const Navbar = () => {
                       <ul className="flex flex-col text-sm">
                         <li>
                           <Link
-                            href="/division/kitab/curriculum"
-                            className="block px-4 py-2 hover:bg-green-100"
-                          >
-                            আমাদের পাঠ্যক্রম
-                          </Link>
-                        </li>
-                        <li>
-                          <Link
                             href="/division/kitab/rules"
                             className="block px-4 py-2 hover:bg-green-100"
                           >
@@ -243,7 +230,7 @@ const Navbar = () => {
                             href="/division/kitab/classification"
                             className="block px-4 py-2 hover:bg-green-100"
                           >
-                            শ্রেণীবিন্যাস ও তথ্য 
+                            শ্রেণীবিন্যাস ও তথ্য
                           </Link>
                         </li>
                         <li>
@@ -451,12 +438,6 @@ const Navbar = () => {
                       </summary>
                       <div className="ml-4 mt-1 flex flex-col gap-1">
                         <Link
-                          href="/division/kitab/curriculum"
-                          className="px-4 py-2 hover:bg-gray-100 rounded"
-                        >
-                          আমাদের পাঠ্যক্রম
-                        </Link>
-                        <Link
                           href="/division/kitab/rules"
                           className="px-4 py-2 hover:bg-gray-100 rounded"
                         >
@@ -472,7 +453,7 @@ const Navbar = () => {
                           href="/division/kitab/classification"
                           className="px-4 py-2 hover:bg-gray-100 rounded"
                         >
-                          শ্রেণীবিন্যাস ও তথ্য 
+                          শ্রেণীবিন্যাস ও তথ্য
                         </Link>
                         <Link
                           href="/division/kitab/exams"

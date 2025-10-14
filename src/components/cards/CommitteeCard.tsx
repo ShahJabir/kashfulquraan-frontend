@@ -18,7 +18,7 @@ export function CommitteeCard({ member }: CommitteeCardProps) {
           <div className="absolute inset-0 bg-gradient-to-br from-[#d4af37]/10 to-[#f4d03f]/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
           {/* Placeholder for member photo */}
-           <Image
+          <Image
             src={member.photo}
             alt={member.name}
             fill
@@ -30,9 +30,7 @@ export function CommitteeCard({ member }: CommitteeCardProps) {
       {/* Member Info */}
       <div className="p-6">
         {/* Name */}
-        <h3 className="text-lg font-bold text-gray-900 mb-2 font-serif group-hover:text-[#288b14] transition-colors duration-300">
-          {member.name}
-        </h3>
+        <div className="h-6 bg-gray-200 rounded animate-pulse mb-2"></div>
 
         {/* Role/Subject
         <div className="flex items-center gap-2 mb-2">
@@ -44,22 +42,22 @@ export function CommitteeCard({ member }: CommitteeCardProps) {
 
         <div className="flex items-center gap-2 mb-2">
           {/* <div className="w-4 h-4 bg-gradient-to-r from-[#d4af37] to-[#f4d03f] rounded-sm flex-shrink-0 shadow-sm group-hover:shadow-md transition-shadow duration-300"></div> */}
-          <p className="text-sm text-gray-700 font-medium group-hover:text-[#288b14] transition-colors duration-300">
-            {member.designation}
-          </p>
+          <div className="h-4 bg-gray-200 rounded animate-pulse w-24">
+            { /* Placeholder for designation */ }
+          </div>
         </div>
 
         {/* Experience */}
-        <div className="flex items-center gap-2 mb-4">
-          {/* <div className="w-4 h-4 bg-gradient-to-r from-blue-400 to-blue-600 rounded-sm flex-shrink-0 shadow-sm group-hover:shadow-md transition-shadow duration-300"></div> */}
+        {/* <div className="flex items-center gap-2 mb-4">
+          <div className="w-4 h-4 bg-gradient-to-r from-blue-400 to-blue-600 rounded-sm flex-shrink-0 shadow-sm group-hover:shadow-md transition-shadow duration-300"></div>
           <p className="text-sm text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
             {member.department}
           </p>
-        </div>
+        </div> */}
 
         {/* Contact Info (if available) */}
-        {member.contact && (
-          <div className="space-y-2 pt-4 border-t border-gray-100 group-hover:border-[#288b14]/30 transition-colors duration-300">
+        {/* {member.contact && (
+          <div className="space-y-2 pt-4 border-gray-100 group-hover:border-[#288b14]/30 transition-colors duration-300">
             {member.contact.phone && (
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-gray-400 group-hover:text-[#288b14] transition-colors duration-300" />
@@ -68,23 +66,23 @@ export function CommitteeCard({ member }: CommitteeCardProps) {
                 </span>
               </div>
             )}
-            {/* {member.contact.email && (
+            {member.contact.email && (
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-gray-400 group-hover:text-[#d4af37] transition-colors duration-300" />
                 <span className="text-sm text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
                   {member.contact.email}
                 </span>
               </div>
-            )} */}
+            )}
           </div>
-        )}
+        )} */}
 
         {/* Action Button */}
-        <div className="mt-4">
+        {/* <div className="mt-4">
           <button className="w-full bg-gradient-to-r from-[#37d46b] to-[#0bb831] hover:from-[#3ff47b] hover:to-[#37d466] text-white font-medium py-2 px-4 rounded-lg transition-all duration-300 text-sm transform hover:scale-105 shadow-md hover:shadow-lg hover:text-black hover:text-semi-bold">
             যোগাযোগ করুন
           </button>
-        </div>
+        </div> */}
       </div>
     </InteractiveCardWrapper>
   );
