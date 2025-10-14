@@ -88,43 +88,7 @@ export default function OverviewPage() {
       <Breadcrumb items={breadcrumbItems} />
 
 
-      {/* Main Content */}
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        {/* Auto-Sliding Main Image Display */}
-        <div className="mb-8">
-          <div className="relative w-full h-150 rounded-lg overflow-hidden shadow-lg">
-            <Image
-              src={currentImage.src}
-              alt={currentImage.alt}
-              fill
-              className="object-cover transition-all duration-1000 ease-in-out"
-              priority
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
-            
-            {/* Image Title */}
-            <div className="absolute bottom-4 left-4 text-white">
-              <h2 className="text-xl font-semibold bg-black/60 px-4 py-2 rounded-lg backdrop-blur-sm">
-                {currentImage.title}
-              </h2>
-            </div>
-
-            {/* Slide Indicators (Small dots) */}
-            <div className="absolute bottom-4 right-4 flex space-x-2">
-              {gridImages.map((_, index) => (
-                <div
-                  key={index}
-                  className={`w-2 h-2 rounded-full transition-all duration-300 ${
-                    index === selectedImageIndex 
-                      ? 'bg-white scale-125' 
-                      : 'bg-white/40'
-                  }`}
-                />
-              ))}
-            </div>
-          </div>
-        </div>
-      </main>
+    
 
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
@@ -312,7 +276,7 @@ export default function OverviewPage() {
                       </p>
                     </div>
                   </InteractiveCardWrapper>
-          <FeatureCardsGrid cards={featureCards} className='p-2'/>
+          {/* <FeatureCardsGrid cards={featureCards} className='p-2'/> */}
       </div>
     </div>
   );

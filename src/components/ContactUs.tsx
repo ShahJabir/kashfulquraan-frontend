@@ -57,6 +57,9 @@ export default function ContactUs() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Contact Information */}
           <div>
+            <h4 className="text-lg font-semibold text-gray-900 mb-4 font-serif">
+              যোগাযোগের তথ্য
+            </h4>
             {/* Phones */}
             <div className="space-y-3 mb-6">
               {contactInfo.phones.map((phone, index) => (
@@ -109,7 +112,10 @@ export default function ContactUs() {
           {/* Navigation Links */}
           {navigationLinks.map((section, i) => (
             <div key={i}>
-              <ul className="space-y-2 text-center sm:text-left">
+              <h4 className="text-lg font-semibold text-gray-900 mb-4 font-serif text-center sm:text-center">
+                {section.category}
+              </h4>
+              <ul className="space-y-2 text-center sm:text-center">
                 {section.links.map((link, j) => (
                   <li key={j}>
                     <a
@@ -125,21 +131,24 @@ export default function ContactUs() {
           ))}
 
           {/* Map Section */}
-          <div>
+          <div className="flex flex-col gap-4">
+            <h4 className="text-lg font-semibold text-gray-900 mb-4 font-serif text-center">
+              অবস্থান
+            </h4>
             <div className="bg-gray-200 rounded-lg h-56 flex flex-col items-center justify-center relative overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-br from-green-100 to-green-200 opacity-50"></div>
               <div className="relative z-10 text-center">
                 <MapPin className="w-10 h-10 text-green-600 mx-auto mb-2" />
                 <p className="text-gray-600 text-sm mb-3">আমাদের অবস্থান</p>
-                <button
-                  onClick={handleGetDirections}
-                  className="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-full text-sm font-medium transition-colors flex items-center gap-2 mx-auto"
-                >
-                  Get Directions
-                  <ExternalLink className="w-4 h-4" />
-                </button>
               </div>
             </div>
+            <button
+              onClick={handleGetDirections}
+              className="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-full text-sm font-medium transition-colors flex items-center gap-2 mx-auto"
+            >
+              Get Directions
+              <ExternalLink className="w-4 h-4" />
+            </button>
           </div>
         </div>
 

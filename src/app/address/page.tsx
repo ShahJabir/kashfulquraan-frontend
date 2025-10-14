@@ -60,7 +60,7 @@ const AddressPage = () => {
           আমাদের আবাসন সাথে পরিচিত হন
         </p>
       </div>
-      <div className="md:flex flex-row items-center justify-center gap-6 mb-12">
+      {/* <div className="md:flex flex-row items-center justify-center gap-6 mb-12">
         <MagicBento
           textAutoHide={true}
           enableStars={true}
@@ -87,7 +87,7 @@ const AddressPage = () => {
           facilis aliquam et molestias rerum praesentium quis quisquam fuga, sit
           reiciendis eveniet impedit vel sequi saepe.
         </p>
-      </div>
+      </div> */}
       <div className="py-6 px-6 md:px-60 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden"> 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
           {addressData.map((address, index) => (
