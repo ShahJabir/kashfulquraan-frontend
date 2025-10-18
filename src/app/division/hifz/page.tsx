@@ -121,14 +121,14 @@ const HifzPage = () => {
           </div>
 
           {/* Department Overview - WITH MASKED DIV */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mb-12">
+          <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-12 mb-12">
             {courseIcons.map((dept) => {
               const Icon = dept.icon;
               return (
                 <div key={dept.id} className="relative group cursor-pointer">
                   {/* Circular Arrow Button */}
                   <button
-                    className="absolute right-4 z-20 w-25 h-25 bg-white/90 backdrop-blur-sm border border-[#62ad25]/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] hover:text-white hover:scale-130 shadow-lg group/btn"
+                    className="absolute right-4 z-20  w-20 h-20 md:w-40 md:h-40 lg:w-25 lg:h-25 bg-white/90 backdrop-blur-sm border border-[#62ad25]/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] hover:text-white hover:scale-130 shadow-lg group/btn"
                     onClick={() => handleDepartmentClick(dept.slug)}
                     aria-label={`View ${dept.title}`}
                   >
@@ -156,7 +156,7 @@ const HifzPage = () => {
 
                   {/* Department Content — Over Image (like course layout) */}
                   <div className="absolute bottom-4 z-10 w-full">
-                    <div className="p-4 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300 mx-4">
+                    <div className="md:p-4 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300 mx-4">
                       {/* Header */}
                       <div className="flex items-center gap-3 mb-3">
                         <div
