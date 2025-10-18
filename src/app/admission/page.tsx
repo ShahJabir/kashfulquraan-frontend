@@ -4,10 +4,6 @@ import { InteractiveCardWrapper } from "@/components/cards/InteractiveCardWrappe
 import { Button } from "@/components/ui/button";
 import {
   BookOpen,
-  Calendar,
-  Phone,
-  Mail,
-  MapPin,
   Clock,
   GraduationCap,
   FileText,
@@ -28,29 +24,29 @@ const AdmissionPage = () => {
   const courses = [
     {
       name: "হিফয বিভাগ",
-      duration: "৩-৫ বছর",
-      eligibility: "বয়স: ৭-১৫ বছর",
-      fees: "মাসিক ১,৫০০ টাকা",
+      duration: "২-৩ বছর",
+      eligibility: "বয়স: ৭-১৩ বছর",
+      fees: "",
       description: "পবিত্র কুরআন মুখস্থ করার কোর্স",
-      seats: "৫০ টি",
+      seats: "",
       admissionOpen: true,
     },
     {
       name: "নূরাণী মক্তব",
-      duration: "১ বছর",
-      eligibility: "বয়স: ৫-১০ বছর",
-      fees: "মাসিক ৮০০ টাকা",
+      duration: "২ মাস",
+      eligibility: "",
+      fees: "",
       description: "কুরআন শিক্ষার প্রাথমিক কোর্স",
-      seats: "১০০ টি",
+      seats: "",
       admissionOpen: true,
     },
     {
       name: "নাজেরা বিভাগ",
-      duration: "২ বছর",
-      eligibility: "বয়স: ১০-১৮ বছর",
-      fees: "মাসিক ১,২০০ টাকা",
+      duration: "৬ মাস",
+      eligibility: "",
+      fees: "",
       description: "কুরআন তেলাওয়াত ও তাজবীদ কোর্স",
-      seats: "৭৫ টি",
+      seats: "",
       admissionOpen: true,
     },
     {
@@ -74,9 +70,9 @@ const AdmissionPage = () => {
 
   const requiredDocuments = [
     "জন্ম নিবন্ধন সনদ (সত্যায়িত কপি)",
-    "শিক্ষাগত যোগ্যতার সনদ",
+    "ছাড়পত্র সনদ",
     "অভিভাবকের জাতীয় পরিচয়পত্র",
-    "সাম্প্রতিক পাসপোর্ট সাইজ ছবি (৪ কপি)",
+    "সাম্প্রতিক শিক্ষার্থী ও অভিভাবকের পাসপোর্ট সাইজ ছবি (৪ কপি)",
     "চিকিৎসা সনদপত্র",
     "চরিত্র সনদপত্র",
   ];
@@ -110,16 +106,16 @@ const AdmissionPage = () => {
               </h2>
             </div>
             <div className="space-y-2 text-slate-700">
-              <p>• ভর্তির আবেদন শুরু: ১ জানুয়ারি, ২০২৬</p>
-              <p>• আবেদনের শেষ তারিখ: ৩১ জানুয়ারি, ২০২৬</p>
-              <p>• ভর্তি পরীক্ষার তারিখ: ১৫ ফেব্রুয়ারি, ২০২৬</p>
-              <p>• ক্লাস শুরু: ১ মার্চ, ২০২৬</p>
+              <p>• ভর্তির আবেদন শুরু: ১ই নভেম্বর, ২০২৬</p>
+              <p>• আবেদনের শেষ তারিখ: ১৫ই জানুয়ারী, ২০২৬</p>
+              <p>• ভর্তি পরীক্ষার তারিখ: ২০ই জানুয়ারী, ২০২৬</p>
+              <p>• ক্লাস শুরু: ২৩ই জানুয়ারী, ২০২৬</p>
             </div>
           </div>
         </InteractiveCardWrapper>
 
         {/* Available Courses */}
-        <section className="mb-12">
+        {/* <section className="mb-12">
           <h2 className="text-3xl font-bold text-slate-800 text-center mb-8">
             উপলব্ধ কোর্স সমূহ
           </h2>
@@ -166,13 +162,13 @@ const AdmissionPage = () => {
               </InteractiveCardWrapper>
             ))}
           </div>
-        </section>
+        </section> */}
 
         {/* Admission Process */}
         <section className="mb-12">
-          <h2 className="text-3xl font-bold text-[#37d43f] text-center mb-8">
+          {/* <h2 className="text-3xl font-bold text-[#37d43f] text-center mb-8">
             ভর্তি প্রক্রিয়া
-          </h2>
+          </h2> */}
           <div className="max-w-4xl mx-auto">
             <InteractiveCardWrapper>
               <div className="bg-white/70 backdrop-blur-sm border border-white/20 rounded-2xl p-8">
@@ -250,10 +246,10 @@ const AdmissionPage = () => {
         </section>
 
         {/* Contact Information */}
-        <ContactCard />
+        {/* <ContactCard /> */}
 
         {/* Office Hours */}
-        <section>
+        {/* <section>
           <InteractiveCardWrapper>
             <div className="bg-gradient-to-r from-blue-50 to-indigo-100 border border-blue-200 rounded-2xl p-8 text-center">
               <Clock className="w-12 h-12 text-green-600 mx-auto mb-4" />
@@ -277,7 +273,7 @@ const AdmissionPage = () => {
               </p>
             </div>
           </InteractiveCardWrapper>
-        </section>
+        </section> */}
       </div>
     </div>
   );

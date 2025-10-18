@@ -1,7 +1,6 @@
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { FeeCard } from "@/components/cards/FeeCard";
 import { NoticeCard } from "@/components/cards/NoticeCard";
-import { div } from "framer-motion/client";
 
 
 const FeesPage = () => {
@@ -13,80 +12,65 @@ const FeesPage = () => {
   // Fee structure data extracted from the images
   const admissionFees = [
     { category: "ভর্তি ফরম / অনলাইন", amount: "২০০/-" },
-    { category: "ভর্তি ফী", amount: "২৫০০/-" },
-    { category: "ক) গর্ল + হিফয", amount: "৩০০০/-" },
-    { category: "খ) জেনারেল+সংস্কৃতি", amount: "৩০০০/-" },
-    { category: "সেশন চার্জ", amount: "৩০০০/-" },
-    { category: "সংস্থাপনিক কার্যক্রম", amount: "১৫০০/-" },
-    { category: "সংস্থাপন ফী", amount: "১৫০০/-" },
+    { category: "ভর্তি ফী \n ক) মক্তব + হিফয \n ক) জেনারেল + সংস্কৃতি", amount: "৬,০০০/-" },
+    { category: "সেশন চার্জ", amount: "৩,০০০/-" },
+    { category: "সহপাঠ্য কার্যক্রম", amount: "১,৫০০/-" },
+    { category: "সংস্থাপন ফী", amount: "১,৫০০/-" },
     { total: "মোট", amount: "১২,২০০/-" },
   ];
 
   const yearlyFees = [
-    { category: "সেশন চার্জ", amount: "৩০০০/-" },
-    { category: "সংস্থাপনিক কার্যক্রম", amount: "১০০০/-" },
-    { category: "সংস্থাপন ফী", amount: "১০০০/-" },
-    { total: "মোট", amount: "৫০০০/-" },
+    { category: "সেশন চার্জ", amount: "৩,০০০/-" },
+    { category: "সহপাঠ্য কার্যক্রম", amount: "১,০০০/-" },
+    { category: "সংস্থাপন ফী", amount: "১,০০০/-" },
+    { total: "মোট", amount: "৫,০০০/-" },
   ];
 
-  const hostelFees = [
-    { category: "ভর্তি ফরম", amount: "২০০/-" },
-    { category: "ভর্তি ফী", amount: "২৫০০/-" },
-    { category: "সংস্থাপন", amount: "১৫০০/-" },
-    { category: "সেশন চার্জ", amount: "১৫০০/-" },
-    { total: "মোট", amount: "৫২০০/-" },
+  const ExtraYearlyFees = [
+    { category: "বার্ষিক ম্যাগাজিন", amount: "৫০০/-" },
+    { category: "হিফয সমাপ্তকারী বার্ষিক অনুষ্ঠান", amount: "৫,০০০/-" },
+    { category: "হিফয সবক গ্রহণকারী বার্ষিক অনুষ্ঠান", amount: "২,০০০/-" },
+    { category: "নাযেরা সবক গ্রহণকারী বার্ষিক অনুষ্ঠান", amount: "১,৫০০/-" },
+    { category: "সাধারণ সকল শিক্ষার্থী বার্ষিক অনুষ্ঠান", amount: "৫০০/-" },
+    { category: "বার্ষিক (ক্লাস পার্টি) (২ বার), \n আনন্দ আয়োজন ও ছোটো ভ্রমণ", amount: "৪০০/-" },
+    { category: "স্ট্যাডি ট্যুর (১ বার), \n আনন্দ আয়োজন ও বড়ো ভ্রমণ", amount: "১,০০০/-" },
+    { category: "অর্ধ-বার্ষিক ও বার্ষিক পরীক্ষা", amount: "৮০০/-" },
+    { category: "মক্তব, নজেরা ও হিফয বিভাগের বছরে ৪টি পরীক্ষা", amount: "৮০০/-" },
+    { total: "মোট", amount: "১২,৫০০/-" },
   ];
 
-  const monthlyPaymentStructure = [
-    { category: "মাসিক টিউশন ফী", amount: "২০০০/-" },
-    { category: "স্কুলিয়েট ও তাফসীর", amount: "৫০০/-" },
-    { category: "সেবা ব্যয়", amount: "৩০০/-" },
-    { category: "কুরআনের মান", amount: "১২০০/-" },
-    { category: "সন্ধ্যা সাহিত্য বিশেষ কোর্সের টিউশন ফী", amount: "১৫০০/-" },
-    { total: "মোট", amount: "৫৫০০/-" },
+  const residential_daycare_monthlyPaymentStructure = [
+    { category: "টিউশন ফী \n ক) মক্তব + হিফয \n খ) জেনারেল + সংস্কৃতি", amount: "৩,৫০০/-" },
+    { category: "সেবা যত্ন ফি", amount: "৫০০/-" },
+    { category: "মিল চার্জ (৫ বার)", amount: "৩,০০০/-" },
+    { category: "আবাসন (সিটভাড়া)", amount: "১,৫০০/-" },
+    { total: "মোট", amount: "৮,৫০০/-" },
   ];
 
-  const monthlyHostelFees = [
+  const GeneralFees = [
     {
-      category: "টিউশন ফী\nক) গর্ল + হিফয\nখ) জেনারেল + সংস্কৃতি",
-      amount: "২০০০/-\n২৫০০/-",
+      category: "মাসিক টিউশন ফী",
+      amount: "২,০০০/-",
     },
-    { category: "সেবা ব্যয় ফী", amount: "৫০০/-" },
-    { total: "মোট", amount: "৮০০/-" },
+    { category: "ক্বিরায়াত ও তাজবীদ", amount: "৫০০/-" },
+    { category: "সেবা যত্ন", amount: "৩০০/-" },
+    { category: "সকাল সন্ধ্যা বিশেষ ক্লাসের টিউটর ফী", amount: "১,৫০০/-" },
+    { total: "মোট", amount: "৪,৩০০/-" },
   ];
 
   const nonResidentMonthlyFees = [
-    { category: "মাসিক টিউশন ফী (এক্সট্রানা) গর্ল + হিফয", amount: "১৫০০/-" },
-    { category: "সেবাময় ফী", amount: "৩০০/-" },
-    { total: "মোট", amount: "১৮০০/-" },
+    { category: "টিউশন ফী \n ক) মক্তব + হিজয \n খ) জেনারেল + সংস্কৃতি", amount: "৩,৫০০/-" },
+    { category: "সেবাযত্ন ফী", amount: "৫০০/-" },
+    { total: "মোট", amount: "৪০০০/-" },
   ];
 
-  const dayCareMonthlyFees = [
+  const afterschoolMonthlyFees = [
     {
-      category: "টিউশন ফী\nক) গর্ল + হিফয\nখ) জেনারেল + সংস্কৃতি",
-      amount: "২০০০/-\n১৫০০/-",
+      category: "মাসিক টিউশন ফী\n (একবেলা) মক্তব + হিফয",
+      amount: "১,৫০০/-",
     },
     { category: "সেবা ব্যয় ফী", amount: "৫০০/-" },
-    { category: "মিল চার্জ (৫ বেলা)", amount: "২২০০/-" },
-    { category: "আবাসন (বিশেষ)", amount: "১২০০/-" },
-    { total: "মোট", amount: "৭৩০০/-" },
-  ];
-
-  const otherFees = [
-    { category: "বার্ষিক ম্যাগাজিন", amount: "৫০০/-" },
-    {
-      category:
-        "বার্ষিক অনুষ্ঠান\nক) হিফয সমাপনীং\nখ) হিফয সমর গ্রহণ অনুষ্ঠানী\nগ) নাল্লা সমর গ্রহণ অনুষ্ঠানী\nঘ) সাধারণ সমর শিক্ষার্থী",
-      amount: "৫০০০/-\n২০০০/-\n১০০০/-\n৫০০/-",
-    },
-    {
-      category: "বার্ষিক (কুল পাত) (২ বার), আলাদা অর্যোনাল ও স্ট্রেট চার্জ",
-      amount: "৮০০/-",
-    },
-    {
-      category: "স্মার্ট গ্রুপ (এইচবার), আলাদা অর্যোনাল ও বয় চার্জ",
-      amount: "২০০০/-",
-    },
+    { total: "মোট", amount: "২,০০০/-" },
   ];
 
   return (
@@ -107,7 +91,6 @@ const FeesPage = () => {
       <div className="absolute inset-0 bg-gradient-to-r from-[#e8dcc0]/90 to-[#f2e9d3]/90"></div>
 
       <div className="container mx-auto px-4 py-8 relative z-10">
-        
 
         {/* Header Section */}
         <div className="text-center mb-12 pt-8">
@@ -127,19 +110,25 @@ const FeesPage = () => {
           <div className="space-y-2">
             <p>
               • প্রতি মাসের ০১-১০ তারিখের মধ্যে চলতি মাসের টিউশন ফী, আবাসন ফী সহ
-              অন্যান্য মাসিক পরিশোধ করতে হবে।
+              অন্যান্য যাবতীয় পাওনাদি রশিদের মধ্যমে করতে হবে।
             </p>
             <p>
-              • কেউ যদি নির্ধারিত দিনের মধ্যে চলতি মাসের ফি পরিশোধ করতে হবে।
-              মৃত্যুর রশিদ তো নগরীচিত্র কম্পেটিটর কড়ে হবে।
+              • যে কোন লেনদেন লিখিত ও রশিদের মাধ্যমে করতে হবে। গৃহীত রশিদ নিজ দ্বায়িত্বে সংরক্ষণ করতে হবে।
             </p>
             <p>
-              • বৈশাখ করার অনুমতির পদে করে রাখেন। দেরি করে/দেরী এ প্রদান করতে
-              পারেন।
+              • কোন কারণে অনলাইন পেমেন্ট করতে চাইলে বিকাশ/নগদ এ প্রদান করতে পারবেন। অথবা মাদরাসার একাউন্টে সেলফীন বা ট্রান্সফারের মাধ্যমে অর্থ পাঠানো যাবে।
             </p>
             <p>
-              • কোন ক্ষেত্রে কোন বাধাগ্রস্ত নদের বা একাউন্টে থেকা প্রদান করা
-              যাবে না।
+              • কোন ক্রমেই কোন ব্যক্তিগত নম্বর বা একাউন্টে টাকা প্রদান করা যাবে না।
+            </p>
+            <p>
+              • কোন শিক্ষার্থী ব্যাক্তিগত অসুবিধার কারণে ছুটিতে থাকলে তাদের কোনো টিউশন, আবাসন, মিলচার্জ ও অন্যান্য ফী মওকুফ করা হবে না।
+            </p>
+            <p>
+              • যদি মাদরাসা কর্তৃপক্ষ বিশেষ কারণে কোনো ছুটি ঘোষণা/প্রদান করতে বাধ্য হয় তাহলে সেই ক্ষেত্রে টিউশন, আবাসন, মিলচার্জ ও অন্যান্য ফী হিসাব করে মাওকুফ করা হবে।
+            </p>
+            <p>
+              • বার্ষিক ছুটির তালিকা অনুযায়ী মাদরাসা বন্ধ থাকলে সেই সময়ের জন্য ছুটির কারণে টিউশন, আবাসন, মিলচার্জ ও অন্যান্য ফী মওকুফ হবে না।
             </p>
           </div>
         </NoticeCard>
@@ -147,15 +136,15 @@ const FeesPage = () => {
         <div className="grid lg:grid-cols-2 gap-8 mb-12">
           {/* Admission Fees */}
           <FeeCard
-            title="ভর্তি সংক্রান্ত তথ্য"
-            description="আবাসিক / অনাবাসিক / ডে-কেয়ার ভর্তিকরণ প্রদেয়"
+            title="আবাসিক / অনাবাসিক / ডে-কেয়ার ভর্তিকালীন প্রদেয়"
+            description=""
             feeData={admissionFees}
             headerColor="green"
           />
 
           {/* Yearly Fees */}
           <FeeCard
-            title="প্রতি বছর জানুয়ারিতে প্রদেয়"
+            title="প্রতি বছর জানুয়ারিতে প্রদেয় (বার্ষিক চার্জ)"
             feeData={yearlyFees}
             headerColor="green"
           />
@@ -164,8 +153,8 @@ const FeesPage = () => {
         {/* Hostel Fees */}
         <div className="mb-12">
           <FeeCard
-            title="আবাসন স্কুল মেস্ত্র (একবেলা) প্রদেয়"
-            feeData={hostelFees}
+            title="প্রত্যেক শিক্ষার্থীকে প্রতিবছর প্রদেয়"
+            feeData={ExtraYearlyFees}
             headerColor="green"
           />
         </div>
@@ -173,15 +162,15 @@ const FeesPage = () => {
         <div className="grid lg:grid-cols-2 gap-8 mb-12">
           {/* Monthly Payment Structure */}
           <FeeCard
-            title="মাসিক প্রদানের কাঠামো"
-            feeData={monthlyPaymentStructure}
+            title="আবাসিক ও ডে-কেয়ার মাসিক প্রদেয়"
+            feeData={residential_daycare_monthlyPaymentStructure}
             headerColor="green"
           />
 
           {/* Monthly Hostel Fees */}
           <FeeCard
-            title="মাসিক আবাসন ফী"
-            feeData={monthlyHostelFees}
+            title="জেনারেল শিক্ষার্থীদের প্রদেয়"
+            feeData={GeneralFees}
             headerColor="green"
           />
         </div>
@@ -196,17 +185,8 @@ const FeesPage = () => {
 
           {/* Day Care Monthly Fees */}
           <FeeCard
-            title="ডে-কেয়ার মাসিক প্রদেয়"
-            feeData={dayCareMonthlyFees}
-            headerColor="green"
-          />
-        </div>
-
-        {/* Other Fees */}
-        <div className="mb-12">
-          <FeeCard
-            title="অন্যান্য প্রদেয়"
-            feeData={otherFees}
+            title="আফটার স্কুল মক্তবদের মাসিক প্রদেয়"
+            feeData={afterschoolMonthlyFees}
             headerColor="green"
           />
         </div>

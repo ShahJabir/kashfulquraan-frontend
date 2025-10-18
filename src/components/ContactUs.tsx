@@ -5,32 +5,33 @@ import { Instagram, Facebook, Twitter } from "lucide-react";
 
 export default function ContactUs() {
   const contactInfo = {
-    phones: ["+8801550-706095", "+8801550-706095", "+8801550-706095"],
-    email: "tamirunmillatdz@gmail.com",
+    phones: ["+8801712-502223", "+8801333-383036", "+8801778-004290", "+8801755-774849"],
+    email: "kashfulquraanofficial@gmail.com",
     address: {
-      line1: "Gazipura, Earshad Nagar, Tongi",
-      line2: "Gazipur-1712, Bangladesh",
+      line1: "১৪১ গাজী ভবন, রাজশাহী বিভাগীয় স্টেডিয়াম এর প্রধান গেট সংলগ্ন,",
+      line2: "তেরখাদিয়া, রাজপাড়া, জিপিও, রাজশাহী",
     },
   };
 
   const navigationLinks = [
     {
-      category: "Home",
+      category: "গুরুত্বপূর্ণ লিংক",
       links: [
-        { label: "Home", href: "/" },
-        { label: "About", href: "/about" },
-        { label: "Other", href: "/other" },
-        { label: "Information", href: "/information" },
-        { label: "Legal", href: "/legal" },
+        { label: "হোম", href: "/" },
+        { label: "সম্পর্ক", href: "/about/overview" },
+        { label: "ভর্তি", href: "/admission" },
+        { label: "ফী", href: "/fees" },
+        { label: "মিডিয়া", href: "/media" },
       ],
     },
     {
-      category: "বাংলাদেশ মাদ্রাসা শিক্ষা বোর্ড",
+      category: "গুরুত্বপূর্ণ সরকারী লিংক",
       links: [
-        { label: "বাংলাদেশ শিক্ষাবোর্ড", href: "#" },
-        { label: "ইসলামী বিশ্ববিদ্যালয়", href: "#" },
-        { label: "ইসলামী আরবি বিশ্ববিদ্যালয়", href: "#" },
-        { label: "মাদ্রাসা শিক্ষা অধিদপ্তর", href: "#" },
+        { label: "শিক্ষামন্ত্রনালয়", href: "https://moedu.gov.bd/" },
+        { label: "মাদ্রাসা শিক্ষা অধিদপ্তর", href: "https://dme.gov.bd/" },
+        { label: "ইসলামিক ফাউন্ডেশন", href: "https://islamicfoundation.gov.bd/" },
+        { label: "হুফফাজুল কুরআন ফাউন্ডেশন", href: "https://huffazulquran.org/" },
+        { label: "নূরানী তা'লীমূল কুরআন বোর্ড", href: "https://www.nooraniboardctg.com/" },
       ],
     },
   ];
@@ -40,7 +41,7 @@ export default function ContactUs() {
       `${contactInfo.address.line1}, ${contactInfo.address.line2}`
     );
     window.open(
-      `https://www.google.com/maps/search/?api=1&query=${address}`,
+      `https://maps.app.goo.gl/WRzjbdDWEniqph357`,
       "_blank"
     );
   };
@@ -57,9 +58,9 @@ export default function ContactUs() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Contact Information */}
           <div>
-            <h4 className="text-lg font-semibold text-gray-900 mb-4 font-serif">
+            {/* <h4 className="text-lg font-semibold text-gray-900 mb-4 font-serif">
               যোগাযোগের তথ্য
-            </h4>
+            </h4> */}
             {/* Phones */}
             <div className="space-y-3 mb-6">
               {contactInfo.phones.map((phone, index) => (
@@ -139,7 +140,7 @@ export default function ContactUs() {
               <div className="absolute inset-0 bg-gradient-to-br from-green-100 to-green-200 opacity-50"></div>
               <div className="relative z-10 text-center">
                 <MapPin className="w-10 h-10 text-green-600 mx-auto mb-2" />
-                <p className="text-gray-600 text-sm mb-3">আমাদের অবস্থান</p>
+                <div className="text-gray-600 text-sm mb-3"><iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d4556.709214783139!2d88.58930199999999!3d24.380913999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjTCsDIyJzUxLjMiTiA4OMKwMzUnMjEuNSJF!5e1!3m2!1sen!2sbd!4v1760821249115!5m2!1sen!2sbd" width="400" height="300" className="border:0;" allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe></div>
               </div>
             </div>
             <button

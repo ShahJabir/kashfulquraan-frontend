@@ -11,7 +11,7 @@ const coursesData: Course[] = [
     title: "হিফয বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
 
-    description: "মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
+    description: "আল-কুরআন হিফয কোর্স",
     image:
       "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop&cop=center",
     slug: "hifz",
@@ -21,7 +21,7 @@ const coursesData: Course[] = [
     title: "নূরাণী মক্তব বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
 
-    description: "উচ্চ মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
+    description: "কায়েদা, তাজবিদ ও আরবি শিক্ষা কোর্স",
     image:
       "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=500&h=600&fit=crop&crop=center",
     slug: "hifz/nurani",
@@ -30,8 +30,8 @@ const coursesData: Course[] = [
     id: "3",
     title: "নাজরানা বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
-    
-    description: "স্নাতক স্তরের ইসলামী শিক্ষা কোর্স",
+
+    description: "সমস্ত কুরআন দেখে দেখে বিশুদ্ধ তেলাওয়াত কোর্স",
     image:
       "https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=500&h=600&fit=crop&crop=center",
     slug: "hifz/nazrana",
@@ -40,18 +40,18 @@ const coursesData: Course[] = [
     id: "4",
     title: "শুনানি বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
-    
-    description: "উচ্চ মাধ্যমিক স্তরের ইসলামী শিক্ষা কোর্স",
+
+    description: "হাফেযে কুরআনদের রিভিশন কোর্স",
     image:
       "https://images.unsplash.com/photo-1585009146921-ad1da11d15c4?w=500&h=600&fit=crop&crop=center",
     slug: "hifz/shunani",
   },
   {
     id: "5",
-    title: "কিতাব বিভাগ",
+    title: "কিতাব ও জেনারেল বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
-    
-    description: "পবিত্র কুরআন হিফজ কোর্স",
+
+    description: "দ্বিতীয় শ্রেণী থেকে অষ্টম শ্রেণি পর্যন্ত আলিয়া ও কওমী সিলেবাস কোর্স",
     image:
       "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?w=500&h=600&fit=crop&crop=center",
     slug: "kitab",
@@ -60,9 +60,9 @@ const coursesData: Course[] = [
     id: "6",
     title: "সাংস্কৃতিক বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
-    
-    description: "প্রাথমিক স্তরের ইসলামী শিক্ষা কোর্স",
-    image:
+
+    description: "ক্বিরায়াত, ইসলামী সংগীত, কবিতা আবৃতি, বিতর্ক, কুইজ ও আমল আখলাক শিক্ষা কোর্স",
+    image: 
       "https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?w=500&h=600&fit=crop&crop=center",
     slug: "sangskritik",
   },

@@ -17,7 +17,7 @@ export default function OverviewPage() {
     { id: 6, src: '/placeholder.jpg', alt: 'Bangladesh Image 6', title: 'Festivals' },
   ];
 
-  const featureCards = [ 
+  const featureCards = [
     {
       id: 1,
       title: 'Learn about our history',
@@ -60,7 +60,7 @@ export default function OverviewPage() {
   ]
 
   const [selectedImageIndex, setSelectedImageIndex] = useState(0);
-  
+
   const breadcrumbItems = [
     { label: 'হোম', href: '/' },
     { label: 'এক নজরে বাংলাদেশ', isActive: true },
@@ -69,7 +69,7 @@ export default function OverviewPage() {
   // Auto-slide effect
   useEffect(() => {
     const interval = setInterval(() => {
-      setSelectedImageIndex((prev) => 
+      setSelectedImageIndex((prev) =>
         prev === gridImages.length - 1 ? 0 : prev + 1
       );
     }, 4000); // Change slide every 4 seconds
@@ -88,7 +88,7 @@ export default function OverviewPage() {
       <Breadcrumb items={breadcrumbItems} />
 
 
-    
+
 
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
@@ -107,7 +107,7 @@ export default function OverviewPage() {
                           }}
                         />
                       </div>
-        
+
                       {/* Decorative Wave Pattern */}
                       <div className="absolute bottom-0 right-0 w-96 h-96 opacity-5">
                         <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
@@ -118,7 +118,7 @@ export default function OverviewPage() {
                           />
                         </svg>
                       </div>
-        
+
                       {/* Decorative Golden Wave at Bottom */}
                       <div className="absolute bottom-0 left-0 right-0 h-24 opacity-10">
                         <svg
@@ -140,13 +140,11 @@ export default function OverviewPage() {
                         </div>
                       </div>
                       <p className="text-lg md:text-xl leading-relaxed text-slate-700 relative z-10">
-                        দেশের সব ও যোগ্য নাগরিক হওয়ার আধুনিক পাশাপাশি আল্লা মুসলমানের
-                        শিক্ষা ও প্রচারের মাধ্যমে আর্থিক স্বচ্ছল, পরকালীন মুক্তি ও
-                        আখেরাত সফল অর্জন ।
+                        দেশের সৎ ও যোগ্য নাগরিক গঠনে আধুনিক পদ্ধতিতে আল কুরআনের শিক্ষা ও প্রচারের মাধ্যমে আর্থিক কল্যাণ, পরকালীন সফলতা ও আল্লাহর সন্তষ্টি অর্জন।
                       </p>
                     </div>
                   </InteractiveCardWrapper>
-        
+
                   {/* আমাদের উদ্দেশ্য Section */}
                   <InteractiveCardWrapper>
                     <div className="bg-white/70 backdrop-blur-sm border border-white/20 rounded-2xl p-8 md:p-12 shadow-xl">
@@ -162,7 +160,7 @@ export default function OverviewPage() {
                           }}
                         />
                       </div>
-        
+
                       {/* Decorative Wave Pattern */}
                       <div className="absolute bottom-0 left-0 w-96 h-96 opacity-5">
                         <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
@@ -173,7 +171,7 @@ export default function OverviewPage() {
                           />
                         </svg>
                       </div>
-        
+
                       {/* Decorative Golden Wave at Bottom */}
                       <div className="absolute bottom-0 left-0 right-0 h-24 opacity-10">
                         <svg
@@ -187,7 +185,7 @@ export default function OverviewPage() {
                           ></path>
                         </svg>
                       </div>
-        
+
                       <div className="mb-6 relative z-10">
                         <div className="inline-block bg-gradient-to-r from-[#62ad25] to-[#15b300] rounded-lg px-6 py-3 mb-4">
                           <h3 className="text-2xl md:text-3xl font-bold text-white">
@@ -199,26 +197,25 @@ export default function OverviewPage() {
                         <li className="flex items-start gap-3">
                           <span className="flex-shrink-0 w-3 h-3 bg-[#d4af37] rounded-full mt-3"></span>
                           <p className="text-lg md:text-xl text-slate-700 leading-relaxed">
-                            ইসলামী আধুনিক শিক্ষার সমন্বয়ে আদর্শ জাতি গঠন ।
+                            ইসলামী আধুনিক শিক্ষার সমন্বয়ে আর্দশ জাতি গঠন।
                           </p>
                         </li>
                         <li className="flex items-start gap-3">
                           <span className="flex-shrink-0 w-3 h-3 bg-[#d4af37] rounded-full mt-3"></span>
                           <p className="text-lg md:text-xl text-slate-700 leading-relaxed">
-                            মহাল্লাবাসী শিক্ষাদান কলে শ্রেষ্ঠ হাফিজা ও আলিমা তৈরী ।
+                            যুগোপযোগী শিক্ষাদান করে শ্রেষ্ঠ হাফিযা ও আলিমা তৈরী।
                           </p>
                         </li>
                         <li className="flex items-start gap-3">
                           <span className="flex-shrink-0 w-3 h-3 bg-[#d4af37] rounded-full mt-3"></span>
                           <p className="text-lg md:text-xl text-slate-700 leading-relaxed">
-                            বছরের সময় পবিত্র আর্থিক উন্নয়ন ও আত্ম-মানসিকত জন্মান
-                            সাধন ।
+                            শরীয়হ সম্মত পন্থায় আর্থিক উন্নয়ন ও আর্ত-মানবতার কল্যাণ সাধন।
                           </p>
                         </li>
                       </ul>
                     </div>
                   </InteractiveCardWrapper>
-        
+
                   {/* নিয়োগ Section */}
                   <InteractiveCardWrapper>
                     <div className="bg-white/70 backdrop-blur-sm border border-white/20 rounded-2xl p-8 md:p-12 shadow-xl relative overflow-hidden">
@@ -234,7 +231,7 @@ export default function OverviewPage() {
                           }}
                         />
                       </div>
-        
+
                       {/* Decorative Wave Pattern */}
                       <div className="absolute bottom-0 right-0 w-96 h-96 opacity-5">
                         <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
@@ -245,7 +242,7 @@ export default function OverviewPage() {
                           />
                         </svg>
                       </div>
-        
+
                       {/* Decorative Golden Wave at Bottom */}
                       <div className="absolute bottom-0 left-0 right-0 h-24 opacity-10">
                         <svg
@@ -259,20 +256,16 @@ export default function OverviewPage() {
                           ></path>
                         </svg>
                       </div>
-        
+
                       <div className="mb-6 relative z-10">
                         <div className="inline-block bg-gradient-to-r from-[#62ad25] to-[#15b300] rounded-lg px-6 py-3 mb-4">
                           <h3 className="text-2xl md:text-3xl font-bold text-white">
-                            নিয়োগ
+                            নিবেদন
                           </h3>
                         </div>
                       </div>
                       <p className="text-lg md:text-xl leading-relaxed relative z-10 text-slate-700">
-                        আপনার মেয়েকে হাফিজের কুরআন ও জালিমা বানানোর জন্য আধুনিক
-                        শিক্ষায় শিক্ষিত করে নেক সজান হিসেবে গণে তুলতে রাখাইয়ের সেবা
-                        শিক্ষা প্রতিষ্ঠান কলসুস্থ কুরআন শফাদিয়া বানিয়া মাদ্রাসা তৈরী
-                        জন্য একদম হতাস আসুন, আপনার কার্যক্রম শ্রেণে, হাফিজার সিবাতে দিন
-                        ।
+                        আপনাদের মেয়েকে হাফিযে কুরআন ও আলিমা বানানোর জন্য আধুনিক শিক্ষায় শিক্ষিত করে নেক সন্তান হিসেবে গড়ে তুলতে রাজশাহীর সেরা শিক্ষা প্রতিষ্ঠান কাশফুল কুরআন শহীদিয়া বালিকা মাদরাসায় ভর্তি জন্য একবার হলেও আসুন, আমাদের কার্যক্রম দেখুন, তারপর সিদ্ধান্ত নিন ।
                       </p>
                     </div>
                   </InteractiveCardWrapper>
