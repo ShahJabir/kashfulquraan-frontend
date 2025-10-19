@@ -7,9 +7,9 @@ export const ContactCard = () => {
         <section className="mb-12">
           <InteractiveCardWrapper>
             <div className="bg-white/70 backdrop-blur-sm border border-white/20 rounded-2xl p-8">
-              <h2 className="text-3xl font-bold text-green-500 text-center mb-8">
+              {/* <h2 className="text-3xl font-bold text-green-500 text-center mb-8">
                 যোগাযোগের তথ্য
-              </h2>
+              </h2> */}
               <div className="grid md:grid-cols-3 gap-8 text-center">
                 <div className="space-y-4">
                   <div className="w-16 h-16 bg-[#d4af37]/10 rounded-full flex items-center justify-center mx-auto">
@@ -19,8 +19,8 @@ export const ContactCard = () => {
                     <h3 className="text-xl font-bold text-slate-800 mb-2">
                       ফোন
                     </h3>
-                    <p className="text-slate-600">+৮৮ ০১৭ ১২৩৪ ৫৬৭৮</p>
-                    <p className="text-slate-600">+৮৮ ০২ ৯৮৭৬ ৫৪৩২</p>
+                    <p className="text-slate-600">+8801712-502223</p>
+                    <p className="text-slate-600">+8801755-774849</p>
                   </div>
                 </div>
 
@@ -33,9 +33,9 @@ export const ContactCard = () => {
                       ইমেইল
                     </h3>
                     <p className="text-slate-600">
-                      admission@kashfulquran.edu.bd
+                      admin@kashfulquran.com
                     </p>
-                    <p className="text-slate-600">info@kashfulquran.edu.bd</p>
+                    <p className="text-slate-600">kashfulquraanofficial@gmail.com</p>
                   </div>
                 </div>
 
@@ -47,8 +47,9 @@ export const ContactCard = () => {
                     <h3 className="text-xl font-bold text-slate-800 mb-2">
                       ঠিকানা
                     </h3>
-                    <p className="text-slate-600">কাশফুল কুরআন মাদরাসা</p>
-                    <p className="text-slate-600">ঢাকা, বাংলাদেশ</p>
+                    <p className="text-slate-600">১৪১ গাজী ভবন, রাজশাহী বিভাগীয় স্টেডিয়াম এর প্রধান গেট সংলগ্ন</p>
+                    <p className="text-slate-600">তেরখাদিয়া, রাজপাড়া, জিপিও, রাজশাহী</p>
+                    <p className="text-slate-600">(বর্ণালী মোড় থেকে পশ্চিমে বন্ধগেট হয়ে উত্তরে স্টেডিয়াম মোড়)</p>
                   </div>
                 </div>
               </div>

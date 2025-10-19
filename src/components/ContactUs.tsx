@@ -1,7 +1,7 @@
 "use client";
 
 import { Phone, Mail, MapPin, ExternalLink, Youtube } from "lucide-react";
-import { Instagram, Facebook, Twitter } from "lucide-react";
+import { Instagram, Facebook } from "lucide-react";
 
 export default function ContactUs() {
   const contactInfo = {
@@ -51,10 +51,11 @@ export default function ContactUs() {
   ];
 
   const handleGetDirections = () => {
+    // eslint-disable-next-line @typescript-eslint/no-unused-vars
     const address = encodeURIComponent(
       `${contactInfo.address.line1}, ${contactInfo.address.line2}`
     );
-    window.open(`https://maps.app.goo.gl/WRzjbdDWEniqph357`, "_blank");
+    window.open(`https://maps.app.goo.gl/km65ZJ2XR9Yf5NpGA`, "_blank");
   };
 
   return (
@@ -174,9 +175,9 @@ export default function ContactUs() {
                 <MapPin className="w-10 h-10 text-green-600 mx-auto mb-2" />
                 <div className="text-gray-600 text-sm mb-3">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d4556.709214783139!2d88.58930199999999!3d24.380913999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjTCsDIyJzUxLjMiTiA4OMKwMzUnMjEuNSJF!5e1!3m2!1sen!2sbd!4v1760821249115!5m2!1sen!2sbd"
-                    width="400"
-                    height="300"
+                    src="https://www.google.com/maps/embed?pb=!1m17!1m11!1m3!1d235.99650157059295!2d88.58759918215826!3d24.378963972953628!2m2!1f42.57622267924509!2f45!3m2!1i1024!2i768!4f35!3m3!1m2!1s0x39fbef9e1b8edd21%3A0x5bba1c4299603612!2sKashful%20Quran%20Institute%20Rajshahi%20Shahidia%20Girls%20Madrasa!5e1!3m2!1sen!2sbd!4v1760886353022!5m2!1sen!2sbd"
+                    width="300"
+                    height="450"
                     className="border:0;"
                     allowFullScreen
                     loading="lazy"

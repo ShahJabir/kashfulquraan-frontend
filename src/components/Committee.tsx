@@ -5,53 +5,53 @@ import ScrollProgressBar from "./ScrollProgressBar";
 const committeeMembers: CommitteeMember[] = [
   {
     id: "1",
-    name: "মোঃ ইমন ও নূর নোমান",
-    role: "বিষয়: গণিত",
+    name: "ড. এইচ এম শহীদুল ইসলাম",
+    role: "প্রতিষ্ঠাতা চেয়ারম্যান",
     department: "অভিজ্ঞতা: ৭ বছর",
     experience: "৭ বছর",
-    photo: "/male-placeholder.jpg",
+    photo: "/chairman.jpg",
     designation: "অধ্যক্ষ",
-    contact: { phone: "01712345678", email: "abdul@example.com" }
+    contact: { phone: "01712502223", email: "" }
   },
   {
     id: "2",
-    name: "আবদুর রহমান ভূইয়া",
-    role: "বিষয়: ইংরেজি",
+    name: "শাহনাজ পারভিন",
+    role: "ভাইস চেয়ারম্যান",
     department: "অভিজ্ঞতা: ৩ বছর",
     experience: "৩ বছর",
-    photo: "/male-placeholder.jpg",
+    photo: "/Female_Placeholder.jpg",
     designation: "অধ্যক্ষ",
-    contact: { phone: "01712345678", email: "abdul@example.com" }
+    contact: { phone: "01778004290", email: "abdul@example.com" }
   },
   {
     id: "3",
-    name: "কাজী হাফিজ",
-    role: "বিষয়: বাংলা",
+    name: "আবদুল হাই",
+    role: "সেক্রেটারি",
     department: "অভিজ্ঞতা: ২০ বছর",
     experience: "২০ বছর",
-    photo: "/male-placeholder.jpg",
+    photo: "/abdul hai.jpg",
     designation: "অধ্যক্ষ",
-    contact: { phone: "01712345678", email: "abdul@example.com" }
+    contact: { phone: "01303157537", email: "abdul@example.com" }
   },
   {
     id: "4",
-    name: "আবদুল আহাদিন",
-    role: "বিষয়: মানবিক বিভাগ",
+    name: "আবদুল ওয়াহাব",
+    role: "সদস্য",
     department: "অভিজ্ঞতা: ৩ বছর",
     experience: "৩ বছর",
-    photo: "/male-placeholder.jpg",
+    photo: "/abdul_ohab.png",
     designation: "অধ্যক্ষ",
-    contact: { phone: "01712345678", email: "abdul@example.com" }
+    contact: { phone: "01300412131", email: "abdul@example.com" }
   },
   {
     id: "5",
-    name: "আবদুল আহাদিন",
-    role: "বিষয়: মানবিক বিভাগ",
+    name: "সানজিদা ফারজানা আতিয়া",
+    role: "সদস্য",
     department: "অভিজ্ঞতা: ৩ বছর",
     experience: "৩ বছর",
-    photo: "/male-placeholder.jpg",
+    photo: "/Female_Placeholder.jpg",
     designation: "অধ্যক্ষ",
-    contact: { phone: "01712345678", email: "abdul@example.com" }
+    contact: { phone: "01720560509", email: "abdul@example.com" }
   },
 ];
 

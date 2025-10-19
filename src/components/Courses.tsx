@@ -13,7 +13,7 @@ const coursesData: Course[] = [
 
     description: "আল-কুরআন হিফয কোর্স",
     image:
-      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop&cop=center",
+      "/hifz.jpg",
     slug: "hifz",
   },
   {
@@ -23,7 +23,7 @@ const coursesData: Course[] = [
 
     description: "কায়েদা, তাজবিদ ও আরবি শিক্ষা কোর্স",
     image:
-      "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=500&h=600&fit=crop&crop=center",
+      "/moktob.jpg",
     slug: "hifz/nurani",
   },
   {
@@ -33,7 +33,7 @@ const coursesData: Course[] = [
 
     description: "সমস্ত কুরআন দেখে দেখে বিশুদ্ধ তেলাওয়াত কোর্স",
     image:
-      "https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=500&h=600&fit=crop&crop=center",
+      "/hifz.jpg",
     slug: "hifz/nazrana",
   },
   {
@@ -43,7 +43,7 @@ const coursesData: Course[] = [
 
     description: "হাফেযে কুরআনদের রিভিশন কোর্স",
     image:
-      "https://images.unsplash.com/photo-1585009146921-ad1da11d15c4?w=500&h=600&fit=crop&crop=center",
+      "/hifz.jpg",
     slug: "hifz/shunani",
   },
   {
@@ -53,7 +53,7 @@ const coursesData: Course[] = [
 
     description: "দ্বিতীয় শ্রেণী থেকে অষ্টম শ্রেণি পর্যন্ত আলিয়া ও কওমী সিলেবাস কোর্স",
     image:
-      "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?w=500&h=600&fit=crop&crop=center",
+      "/general cls.jpg",
     slug: "kitab",
   },
   {
@@ -62,8 +62,8 @@ const coursesData: Course[] = [
     categories: ["Science", "Arts", "Commerce"],
 
     description: "ক্বিরায়াত, ইসলামী সংগীত, কবিতা আবৃতি, বিতর্ক, কুইজ ও আমল আখলাক শিক্ষা কোর্স",
-    image: 
-      "https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?w=500&h=600&fit=crop&crop=center",
+    image:
+      "/cultural cls.jpg",
     slug: "sangskritik",
   },
 ];
@@ -125,7 +125,7 @@ export default function Courses() {
                   size={1}
                 >
                   <Image
-                    src={"/placeholder.jpg"}
+                    src= "/placeholder.jpg"
                     height={300}
                     width={300}
                     alt={course.title}
