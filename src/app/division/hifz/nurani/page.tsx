@@ -3,7 +3,6 @@ import { NormalCard } from "@/components/cards/NormalCard";
 import { NoticeCard } from "@/components/cards/NoticeCard";
 import React from "react";
 import { BookOpen, Clock, Users, Star, Award, Target } from "lucide-react";
-import { div } from "framer-motion/client";
 import CommingSoon from "@/components/CommingSoon";
 
 const NuraniPage = () => {
@@ -67,7 +66,9 @@ const NuraniPage = () => {
 
   if (comingSoon) {
     return (
-      <CommingSoon />
+      <div>
+        <CommingSoon />
+      </div>
     );
   }
   

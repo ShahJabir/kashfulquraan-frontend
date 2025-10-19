@@ -4,16 +4,13 @@ import { InteractiveCardWrapper } from "@/components/cards/InteractiveCardWrappe
 import { Button } from "@/components/ui/button";
 import {
   BookOpen,
-  Clock,
-  GraduationCap,
   FileText,
-  Users,
   Download,
   CheckCircle,
   AlertCircle,
 } from "lucide-react";
 import React from "react";
-import { ContactCard } from "@/components/cards/ContactCard";
+
 
 const AdmissionPage = () => {
   const breadcrumbItems = [
@@ -21,44 +18,44 @@ const AdmissionPage = () => {
     { label: "ভর্তি", isActive: true },
   ];
 
-  const courses = [
-    {
-      name: "হিফয বিভাগ",
-      duration: "২-৩ বছর",
-      eligibility: "বয়স: ৭-১৩ বছর",
-      fees: "",
-      description: "পবিত্র কুরআন মুখস্থ করার কোর্স",
-      seats: "",
-      admissionOpen: true,
-    },
-    {
-      name: "নূরাণী মক্তব",
-      duration: "২ মাস",
-      eligibility: "",
-      fees: "",
-      description: "কুরআন শিক্ষার প্রাথমিক কোর্স",
-      seats: "",
-      admissionOpen: true,
-    },
-    {
-      name: "নাজেরা বিভাগ",
-      duration: "৬ মাস",
-      eligibility: "",
-      fees: "",
-      description: "কুরআন তেলাওয়াত ও তাজবীদ কোর্স",
-      seats: "",
-      admissionOpen: true,
-    },
-    {
-      name: "কিতাব বিভাগ",
-      duration: "৪-৬ বছর",
-      eligibility: "বয়স: ১৫-২৫ বছর",
-      fees: "মাসিক ২,০০০ টাকা",
-      description: "আরবি ভাষা ও ইসলামী শিক্ষা কোর্স",
-      seats: "৪০ টি",
-      admissionOpen: false,
-    },
-  ];
+  // const courses = [
+  //   {
+  //     name: "হিফয বিভাগ",
+  //     duration: "২-৩ বছর",
+  //     eligibility: "বয়স: ৭-১৩ বছর",
+  //     fees: "",
+  //     description: "পবিত্র কুরআন মুখস্থ করার কোর্স",
+  //     seats: "",
+  //     admissionOpen: true,
+  //   },
+  //   {
+  //     name: "নূরাণী মক্তব",
+  //     duration: "২ মাস",
+  //     eligibility: "",
+  //     fees: "",
+  //     description: "কুরআন শিক্ষার প্রাথমিক কোর্স",
+  //     seats: "",
+  //     admissionOpen: true,
+  //   },
+  //   {
+  //     name: "নাজেরা বিভাগ",
+  //     duration: "৬ মাস",
+  //     eligibility: "",
+  //     fees: "",
+  //     description: "কুরআন তেলাওয়াত ও তাজবীদ কোর্স",
+  //     seats: "",
+  //     admissionOpen: true,
+  //   },
+  //   {
+  //     name: "কিতাব বিভাগ",
+  //     duration: "৪-৬ বছর",
+  //     eligibility: "বয়স: ১৫-২৫ বছর",
+  //     fees: "মাসিক ২,০০০ টাকা",
+  //     description: "আরবি ভাষা ও ইসলামী শিক্ষা কোর্স",
+  //     seats: "৪০ টি",
+  //     admissionOpen: false,
+  //   },
+  // ];
 
   const admissionSteps = [
     "আবেদনপত্র পূরণ করুন",

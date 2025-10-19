@@ -1,5 +1,4 @@
 import { CommitteeCard } from "@/components/cards/CommitteeCard";
-import Committee from "@/components/Committee";
 import ScrollProgressBar from "@/components/ScrollProgressBar";
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { CommitteeMember } from "@/types/committee";
