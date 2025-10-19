@@ -32,7 +32,7 @@ const Navbar = () => {
 
           {/* Right - Buttons */}
           <div className="flex flex-col items-center gap-4 flex-shrink-0">
-            
+
             <Button className="bg-green-600 text-white hover:bg-green-700 px-3 py-2 rounded-full text-sm md:text-base flex items-center">
               এডমিশন
               <span className="bg-white rounded-full p-1 ml-2">
@@ -336,7 +336,7 @@ const Navbar = () => {
               যোগাযোগ
             </Link>
             <Link
-              href="/"
+              href="/404"
               className="bg-green-600 text-white hover:bg-green-700 px-2 py-1 rounded-full text-sm md:text-base flex items-center"
             >
               লগইন
@@ -541,7 +541,7 @@ const Navbar = () => {
                   যোগাযোগ
                 </Link>
                 <Link
-              href="/"
+              href="/404"
               className="bg-green-600 text-white hover:bg-green-700 px-2 py-1 rounded-full text-sm md:text-base flex items-center"
             >
               লগইন
