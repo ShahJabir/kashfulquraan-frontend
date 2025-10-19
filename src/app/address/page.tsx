@@ -88,13 +88,13 @@ const AddressPage = () => {
           reiciendis eveniet impedit vel sequi saepe.
         </p>
       </div> */}
-      <div className="py-6 px-6 md:px-60 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden"> 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+      <div className="py-6 px-6 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden"> 
+      <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-12">
           {addressData.map((address, index) => (
             <div key={address.id} className="relative group cursor-pointer">
               {/* Circular Arrow Button - Position alternates based on rotation */}
               <button
-                className='absolute right-4 z-20 w-18 h-18 bg-white/90 backdrop-blur-sm border border-[#62ad25]/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] hover:text-white hover:scale-130 shadow-lg group/btn'
+                className='absolute right-4 z-20 w-20 h-20 md:w-35 md:h-35 lg:w-25 lg:h-25 bg-white/90 backdrop-blur-sm border border-[#62ad25]/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] hover:text-white hover:scale-130 shadow-lg group/btn'
                 onClick={() => handleAddressClick(address.slug)}
               >
                 <ArrowUpRight className="w-15 h-15 text-[#69d35b] group-hover/btn:text-white transition-colors duration-300" />

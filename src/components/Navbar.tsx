@@ -39,12 +39,12 @@ const Navbar = () => {
                 <ArrowUpRight className="h-3 w-3 md:h-4 md:w-4 text-green-600" />
               </span>
             </Button>
-            <Link
+            {/* <Link
               href="/"
               className="text-gray-700 hover:text-green-700 text-sm md:text-base"
             >
               লগইন
-            </Link>
+            </Link> */}
           </div>
         </div>
       </div>
@@ -335,6 +335,15 @@ const Navbar = () => {
             >
               যোগাযোগ
             </Link>
+            <Link
+              href="/"
+              className="bg-green-600 text-white hover:bg-green-700 px-2 py-1 rounded-full text-sm md:text-base flex items-center"
+            >
+              লগইন
+              <span className="bg-white rounded-full p-1 ml-2">
+                <ArrowUpRight className="h-3 w-3 md:h-4 md:w-4 text-green-600" />
+              </span>
+            </Link>
           </div>
 
           {/* Mobile Nav Links */}
@@ -532,11 +541,11 @@ const Navbar = () => {
                   যোগাযোগ
                 </Link>
                 <Link
-                  href="/login"
-                  className="px-4 py-2 hover:bg-gray-100 rounded"
-                >
-                  লগইন
-                </Link>
+              href="/"
+              className="bg-green-600 text-white hover:bg-green-700 px-2 py-1 rounded-full text-sm md:text-base flex items-center"
+            >
+              লগইন
+            </Link>
               </div>
             </div>
           )}

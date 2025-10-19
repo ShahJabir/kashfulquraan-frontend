@@ -1,6 +1,7 @@
+
 import { CommitteeCard } from "./cards/CommitteeCard";
 import { CommitteeMember } from "@/types/committee";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import ScrollProgressBar from "./ScrollProgressBar";
 
 const committeeMembers: CommitteeMember[] = [
   {
@@ -58,7 +59,6 @@ const committeeMembers: CommitteeMember[] = [
 export default function Committee() {
   return (
     <section className="py-6 px-6 md:px-16 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden">
-      {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div
           className="w-full h-full"
@@ -72,11 +72,11 @@ export default function Committee() {
       </div>
 
       <div className="max-w-5xl mx-auto relative z-10">
-        {/* Mobile Carousel with CSS Scroll Snap */}
+        {/* Mobile carousel */}
         <div className="md:hidden">
           <div className="relative">
-            {/* Carousel Container */}
-            <div 
+            <div
+              id="committee-scroll-container"
               className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]"
             >
               {committeeMembers.map((member) => (
@@ -85,32 +85,20 @@ export default function Committee() {
                 </div>
               ))}
             </div>
-            
-            {/* Static Arrow Indicators */}
-            <div className="absolute left-2 top-1/2 -translate-y-1/2 pointer-events-none">
-              <div className="bg-white/80 backdrop-blur-sm shadow-lg rounded-full p-2">
-                <ChevronLeft className="w-2 h-2 text-gray-600" />
-              </div>
-            </div>
-            <div className="absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none">
-              <div className="bg-white/80 backdrop-blur-sm shadow-lg rounded-full p-2">
-                <ChevronRight className="w-2 h-2 text-gray-600" />
-              </div>
-            </div>
+
+            {/* Client-side progress bar */}
+            <ScrollProgressBar containerId="committee-scroll-container" />
           </div>
         </div>
 
         {/* Desktop Grid */}
         <div className="hidden md:block space-y-8">
-          {/* First Row - 3 cards */}
-          <div className="grid grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-3 gap-6">
             {committeeMembers.slice(0, 3).map((member) => (
               <CommitteeCard key={member.id} member={member} />
             ))}
           </div>
-          
-          {/* Second Row - 2 cards */}
-          <div className="grid grid-cols-2 gap-8 max-w-2xl mx-auto">
+          <div className="grid grid-cols-2 gap-8 md:max-w-md lg:max-w-2xl mx-auto">
             {committeeMembers.slice(3, 5).map((member) => (
               <CommitteeCard key={member.id} member={member} />
             ))}
