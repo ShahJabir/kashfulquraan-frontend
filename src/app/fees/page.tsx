@@ -36,7 +36,6 @@ const FeesPage = () => {
     { category: "স্ট্যাডি ট্যুর (১ বার), \n আনন্দ আয়োজন ও বড়ো ভ্রমণ", amount: "১,০০০/-" },
     { category: "অর্ধ-বার্ষিক ও বার্ষিক পরীক্ষা", amount: "৮০০/-" },
     { category: "মক্তব, নজেরা ও হিফয বিভাগের বছরে ৪টি পরীক্ষা", amount: "৮০০/-" },
-    { total: "মোট", amount: "১২,৫০০/-" },
   ];
 
   const residential_daycare_monthlyPaymentStructure = [

@@ -6,10 +6,10 @@ import { Instagram, Facebook } from "lucide-react";
 export default function ContactUs() {
   const contactInfo = {
     phones: [
+      "+8801755-774849",
       "+8801712-502223",
       "+8801333-383036",
       "+8801778-004290",
-      "+8801755-774849",
     ],
     email: "kashfulquraanofficial@gmail.com",
     address: {
@@ -119,7 +119,7 @@ export default function ContactUs() {
                 },
                 {
                   Icon: Instagram,
-                  href: "/",
+                  href: "https://www.instagram.com/kashfulquraanofficial/",
                   color: "text-green-600",
                   bg: "bg-green-100 hover:bg-green-200",
                 },
@@ -199,7 +199,7 @@ export default function ContactUs() {
         {/* Bottom Section */}
         <div className="border-t border-gray-200 pt-6 flex flex-col md:flex-row items-center justify-between text-center gap-4">
           <p className="text-gray-600 text-sm">
-            © 2025 কাশফুল কুরআন মাদ্রাসা। সকল অধিকার সংরক্ষিত।
+            © 2025 কাশফুল কুরআন শহীদিয়া বালিকা মাদরাসা এর সকল অধিকার সংরক্ষিত। 
           </p>
 
           <div className="flex flex-wrap justify-center gap-4 text-sm">
