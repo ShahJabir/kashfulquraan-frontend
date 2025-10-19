@@ -1,20 +1,37 @@
-import Image from "next/image"
-import * as React from "react"
+"use client";
 
-export default function Hero() {
-  // const plugin = React.useRef(Autoplay({ delay: 3500, stopOnInteraction: false }))
+import Image from "next/image";
+import * as React from "react";
+import { Carousel, CarouselContent, CarouselItem } from "./ui/carousel";
+import Autoplay from "embla-carousel-autoplay";
+import { HeroProps } from "@/types/heroslide";
+
+export default function Hero({ slides }: HeroProps) {
+  const defaultSlides = [
+    { src: "https://res.cloudinary.com/dog10sq8m/image/upload/v1760897169/Main_pic_1_upb4x4.jpg", alt: "Slide 1" },
+    { src: "https://res.cloudinary.com/dog10sq8m/image/upload/v1760897169/main_pic_2_fqgg6n.jpg", alt: "Slide 2" },
+    { src: "https://res.cloudinary.com/dog10sq8m/image/upload/v1760897169/main_pic_3_omlnwo.jpg", alt: "Slide 3" },
+    { src: "https://res.cloudinary.com/dog10sq8m/image/upload/v1760897169/main_pic_4_lqtkml.jpg", alt: "Slide 4" },
+    { src: "https://res.cloudinary.com/dog10sq8m/image/upload/v1760897169/main_pic_5_pb3guk.jpg", alt: "Slide 5" },
+
+  ];
+
+  const items = slides && slides.length ? slides : defaultSlides;
+  const plugin = React.useRef(
+    Autoplay({ delay: 3500, stopOnInteraction: false })
+  );
 
   return (
     <section className="mx-auto w-full max-w-6xl px-4 py-8 md:py-12">
       <div className="rounded-2xl bg-white shadow-sm">
-        {/* <Carousel
+        <Carousel
           className="w-full"
           plugins={[plugin.current]}
           onMouseEnter={plugin.current.stop}
           onMouseLeave={plugin.current.reset}
         >
           <CarouselContent className="rounded-2xl">
-            {slides.map((s, i) => (
+            {items.map((s, i) => (
               <CarouselItem key={i}>
                 <div className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl">
                   <Image
@@ -28,16 +45,8 @@ export default function Hero() {
               </CarouselItem>
             ))}
           </CarouselContent>
-        </Carousel> */}
-        <Image
-          src="/Main pic 2.jpg"
-          alt="Hero Image"
-          width={1920}  
-          height={1080}
-          className="rounded-2xl object-cover w-full h-auto"
-          priority
-        />
+        </Carousel>
       </div>
     </section>
-  )
+  );
 }
