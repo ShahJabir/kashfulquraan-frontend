@@ -2,7 +2,7 @@ import { Breadcrumb } from '@/components/ui/breadcrumb';
 import { NormalCard } from '@/components/cards/NormalCard';
 import { NoticeCard } from '@/components/cards/NoticeCard';
 import React from 'react';
-import { BookOpen, Clock, Users, Award, CheckCircle, AlertTriangle } from 'lucide-react';
+import { BookOpen, Clock, Users, Award, CheckCircle } from 'lucide-react';
 
 const KitabPage = () => {
     const breadcrumbItems = [
@@ -212,7 +212,7 @@ const KitabPage = () => {
               <ul className="space-y-2 text-[#2c1810] text-sm">
                 <li className="flex items-start gap-2">
                   <span className="text-[#d4af37] font-bold">•</span>
-                  <span>"দিনের কাজ দিনেই করা" - এই স্লোগানে ব্যক্তিগত জীবন গঠন</span>
+                  <span>দিনের কাজ দিনেই করা - এই স্লোগানে ব্যক্তিগত জীবন গঠন</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#d4af37] font-bold">•</span>

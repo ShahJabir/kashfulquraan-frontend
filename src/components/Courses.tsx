@@ -107,7 +107,7 @@ export default function Courses() {
 
         {/* Courses Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
-          {coursesData.map((course, index) => (
+          {coursesData.map((course) => (
             <div key={course.id} className="relative group cursor-pointer">
               {/* Circular Arrow Button - Position alternates based on rotation */}
               <button

@@ -6,8 +6,6 @@ import React from "react";
 import {
   BookOpen,
   Clock,
-  Users,
-  Award,
   Star,
   Heart,
   ArrowUpRight,

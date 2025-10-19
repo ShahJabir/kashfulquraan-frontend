@@ -91,7 +91,7 @@ const AddressPage = () => {
       </div> */}
       <div className="py-6 px-6 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden">
       <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-12">
-          {addressData.map((address, index) => (
+          {addressData.map((address) => (
             <div key={address.id} className="relative group cursor-pointer">
               {/* Circular Arrow Button - Position alternates based on rotation */}
               <button

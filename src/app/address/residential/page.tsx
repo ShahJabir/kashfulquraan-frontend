@@ -3,7 +3,6 @@ import { NoticeCard } from "@/components/cards/NoticeCard";
 import { NormalCard } from "@/components/cards/NormalCard";
 import React from "react";
 import { Home, Users, Clock, BookOpen, Shield, Utensils } from "lucide-react";
-import { div } from "framer-motion/client";
 import CommingSoon from "@/components/CommingSoon";
 
 const ResidentialPage = () => {
@@ -37,7 +36,9 @@ const ResidentialPage = () => {
 
   if (comingSoon) {
     return (
-      <CommingSoon />
+      <div>
+        <CommingSoon />
+      </div>
     );
   }
   

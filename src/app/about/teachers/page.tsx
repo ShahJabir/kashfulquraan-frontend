@@ -1,7 +1,5 @@
 import { CommitteeCard } from "@/components/cards/CommitteeCard";
-import Committee from "@/components/Committee";
 import ScrollProgressBar from "@/components/ScrollProgressBar";
-import { FeatureCardsGrid } from "@/components/sections/FeatureCardsGrid";
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { CommitteeMember } from "@/types/committee";
 
@@ -13,47 +11,47 @@ const teachersPage = () => {
     { label: "শিক্ষক মন্ডলীর তথ্য", isActive: true },
   ];
 
-  const featureCards = [
-    {
-      id: 1,
-      title: "Learn about our history",
-      image: {
-        src: "/placeholder.jpg",
-        alt: "Historical Islamic architecture with arched corridors",
-      },
-      cta: {
-        text: "Learn more",
-        href: "/history",
-      },
-      bgColor: "bg-blue-50",
-    },
-    {
-      id: 2,
-      title: "Our Mission and Vision",
-      image: {
-        src: "/placeholder.jpg",
-        alt: "Beautiful white mosque with blue sky background",
-      },
-      cta: {
-        text: "Learn more",
-        href: "/mission-vision",
-      },
-      bgColor: "bg-blue-50",
-    },
-    {
-      id: 3,
-      title: "See what we offer at a glance",
-      image: {
-        src: "/placeholder.jpg",
-        alt: "Students in traditional dress reading books",
-      },
-      cta: {
-        text: "Learn more",
-        href: "/offerings",
-      },
-      bgColor: "bg-purple-50",
-    },
-  ];
+  // const featureCards = [
+  //   {
+  //     id: 1,
+  //     title: "Learn about our history",
+  //     image: {
+  //       src: "/placeholder.jpg",
+  //       alt: "Historical Islamic architecture with arched corridors",
+  //     },
+  //     cta: {
+  //       text: "Learn more",
+  //       href: "/history",
+  //     },
+  //     bgColor: "bg-blue-50",
+  //   },
+  //   {
+  //     id: 2,
+  //     title: "Our Mission and Vision",
+  //     image: {
+  //       src: "/placeholder.jpg",
+  //       alt: "Beautiful white mosque with blue sky background",
+  //     },
+  //     cta: {
+  //       text: "Learn more",
+  //       href: "/mission-vision",
+  //     },
+  //     bgColor: "bg-blue-50",
+  //   },
+  //   {
+  //     id: 3,
+  //     title: "See what we offer at a glance",
+  //     image: {
+  //       src: "/placeholder.jpg",
+  //       alt: "Students in traditional dress reading books",
+  //     },
+  //     cta: {
+  //       text: "Learn more",
+  //       href: "/offerings",
+  //     },
+  //     bgColor: "bg-purple-50",
+  //   },
+  // ];
 
   const committeeMembers: CommitteeMember[] = [
     {

@@ -1,6 +1,5 @@
 import CommingSoon from '@/components/CommingSoon'
 import { Breadcrumb } from '@/components/ui/breadcrumb'
-import { tr } from 'framer-motion/client';
 import React from 'react'
 
 const ExamsPage = () => {

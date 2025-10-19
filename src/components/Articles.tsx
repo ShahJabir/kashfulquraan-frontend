@@ -1,7 +1,8 @@
 "use client";
-import { Calendar, Clock, MoreHorizontal } from "lucide-react";
+import { MoreHorizontal } from "lucide-react";
 import { useState } from "react";
 import { Button } from "./ui/button";
+import Image from "next/image";
 
 const articles = [
   {
@@ -113,7 +114,7 @@ function Articles() {
         <div className="grid lg:grid-cols-5 gap-8">
           {/* Articles List - Left Side */}
           <div className="lg:col-span-2 space-y-4">
-            {articles.map((article, index) => (
+            {articles.map((article) => (
               <div
                 key={article.id}
                 onClick={() => handleArticleClick(article)}
@@ -126,7 +127,9 @@ function Articles() {
                 <div className="flex gap-4">
                   {/* Article Image */}
                   <div className="w-20 h-20 flex-shrink-0">
-                    <img
+                    <Image
+                      width={80}
+                      height={80}
                       src="/placeholder.jpg"
                       alt={article.title}
                       className="w-full h-full object-cover rounded-xl group-hover:brightness-110 transition-all duration-300"
@@ -188,8 +191,10 @@ function Articles() {
           <div className="lg:col-span-3">
             <div className="relative max-h-142 h-80 lg:h-full rounded-2xl overflow-hidden group cursor-pointer">
               {/* Background Image */}
-              <img
-                src="placeholder.jpg"
+              <Image
+                width={400}
+                height={400}
+                src="/placeholder.jpg"
                 alt={selectedArticle.title}
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 key={selectedArticle.id} // Force re-render when article changes

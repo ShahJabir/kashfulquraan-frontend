@@ -1,7 +1,7 @@
 // Interactive Card Component with Glowing Effects
 'use client';
 import { Course } from "@/types/courses";
-import { GraduationCap, ArrowRight } from "lucide-react";
+import { GraduationCap } from "lucide-react";
 import { useState, useRef, MouseEvent } from "react";
 
 interface InteractiveCardProps {
@@ -82,14 +82,14 @@ export function InteractiveCard({ course }: InteractiveCardProps) {
         </div>
 
         {/* Admission Status Badge */}
-        {course.isAdmissionOpen && (
+        {/* {course.isAdmissionOpen && (
           <div className="absolute top-4 right-4 z-10">
             <div className="bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full flex items-center gap-1 shadow-sm">
               <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
               Admission Open!
             </div>
           </div>
-        )}
+        )} */}
 
         {/* Course Icon with Glow */}
         <div className="relative mb-6 z-10">
@@ -124,7 +124,7 @@ export function InteractiveCard({ course }: InteractiveCardProps) {
         )}
 
         {/* Action Button with Enhanced Styling */}
-        <div className="mt-auto relative z-10">
+        {/* <div className="mt-auto relative z-10">
           {course.isAdmissionOpen ? (
             <button className="w-full bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-white font-medium py-3 px-6 rounded-full transition-all duration-300 flex items-center justify-center gap-2 shadow-lg hover:shadow-xl transform hover:scale-105">
               Apply Now
@@ -136,7 +136,7 @@ export function InteractiveCard({ course }: InteractiveCardProps) {
               <ArrowRight className="w-4 h-4" />
             </button>
           )}
-        </div>
+        </div> */}
       </div>
     </div>
   );
