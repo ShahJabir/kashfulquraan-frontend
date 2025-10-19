@@ -1,4 +1,5 @@
-import Courses from '@/components/Courses'
+import CommingSoon from '@/components/CommingSoon';
+// import Courses from '@/components/Courses'
 import { Breadcrumb } from '@/components/ui/breadcrumb';
 import React from 'react'
 
@@ -11,7 +12,8 @@ const DivisionPage = () => {
   return (
     <div>
       <Breadcrumb items={breadcrumbItems} />
-        <Courses />
+      <CommingSoon />
+        {/* <Courses /> */}
     </div>
   )
 }

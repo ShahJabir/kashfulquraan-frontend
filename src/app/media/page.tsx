@@ -10,8 +10,7 @@ const MediaPage = () => {
   return (
     <div>
       <Breadcrumb items={breadcrumbItems} />
-      <h1>MediaPage</h1>
-      <CommingSoon /> 
+      <CommingSoon />
     </div>
   )
 }

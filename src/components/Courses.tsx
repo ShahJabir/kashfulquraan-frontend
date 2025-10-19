@@ -13,7 +13,7 @@ const coursesData: Course[] = [
 
     description: "আল-কুরআন হিফয কোর্স",
     image:
-      "/hifz.jpg",
+      "/placeholder.jpg",
     slug: "hifz",
   },
   {
@@ -23,7 +23,7 @@ const coursesData: Course[] = [
 
     description: "কায়েদা, তাজবিদ ও আরবি শিক্ষা কোর্স",
     image:
-      "/moktob.jpg",
+      "/placeholder.jpg",
     slug: "hifz/nurani",
   },
   {
@@ -33,7 +33,7 @@ const coursesData: Course[] = [
 
     description: "সমস্ত কুরআন দেখে দেখে বিশুদ্ধ তেলাওয়াত কোর্স",
     image:
-      "/hifz.jpg",
+      "/placeholder.jpg",
     slug: "hifz/nazrana",
   },
   {
@@ -43,7 +43,7 @@ const coursesData: Course[] = [
 
     description: "হাফেযে কুরআনদের রিভিশন কোর্স",
     image:
-      "/hifz.jpg",
+      "/placeholder.jpg",
     slug: "hifz/shunani",
   },
   {
@@ -53,7 +53,7 @@ const coursesData: Course[] = [
 
     description: "দ্বিতীয় শ্রেণী থেকে অষ্টম শ্রেণি পর্যন্ত আলিয়া ও কওমী সিলেবাস কোর্স",
     image:
-      "/general cls.jpg",
+      "/placeholder.jpg",
     slug: "kitab",
   },
   {
@@ -63,7 +63,7 @@ const coursesData: Course[] = [
 
     description: "ক্বিরায়াত, ইসলামী সংগীত, কবিতা আবৃতি, বিতর্ক, কুইজ ও আমল আখলাক শিক্ষা কোর্স",
     image:
-      "/cultural cls.jpg",
+      "/placeholder.jpg",
     slug: "sangskritik",
   },
 ];
@@ -140,7 +140,7 @@ export default function Courses() {
                   <h3 className="text-lg font-bold text-green-400 mb-2 line-clamp-1">
                     {course.title}
                   </h3>
-                  <p className="text-sm text-gray-200 mb-3 line-clamp-2">
+                  <p className="text-sm text-slate-600 mb-3 line-clamp-2">
                     {course.description}
                   </p>
 

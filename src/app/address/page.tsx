@@ -1,5 +1,5 @@
 'use client';
-import MagicBento from "@/components/MagicBento";
+import CommingSoon from "@/components/CommingSoon";
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import MaskedDiv from "@/components/ui/masked-div";
 import { ArrowUpRight } from "lucide-react";
@@ -36,7 +36,7 @@ const AddressPage = () => {
     { label: "হোম", href: "/" },
     { label: "আবাসন", isActive: true },
   ];
-  
+
   const router = useRouter();
 
   const handleAddressClick = (addressSlug: string) => {
@@ -46,7 +46,8 @@ const AddressPage = () => {
   return (
     <div>
       <Breadcrumb items={breadcrumbItems} />
-      <div className="text-center mb-6">
+      <CommingSoon />
+      {/* <div className="text-center mb-6">
         <div className="inline-block">
           <h2
             className="text-4xl md:text-5xl font-bold mb-2
@@ -59,7 +60,7 @@ const AddressPage = () => {
         <p className="text-lg text-gray-600 max-w-2xl mx-auto mt-6 leading-relaxed">
           আমাদের আবাসন সাথে পরিচিত হন
         </p>
-      </div>
+      </div> */}
       {/* <div className="md:flex flex-row items-center justify-center gap-6 mb-12">
         <MagicBento
           textAutoHide={true}
@@ -88,7 +89,7 @@ const AddressPage = () => {
           reiciendis eveniet impedit vel sequi saepe.
         </p>
       </div> */}
-      <div className="py-6 px-6 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden"> 
+      <div className="py-6 px-6 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden">
       <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-12">
           {addressData.map((address, index) => (
             <div key={address.id} className="relative group cursor-pointer">
