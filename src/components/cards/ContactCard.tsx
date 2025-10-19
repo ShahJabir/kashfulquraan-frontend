@@ -19,8 +19,8 @@ export const ContactCard = () => {
                     <h3 className="text-xl font-bold text-slate-800 mb-2">
                       ফোন
                     </h3>
-                    <p className="text-slate-600">+8801712-502223</p>
                     <p className="text-slate-600">+8801755-774849</p>
+                    <p className="text-slate-600">+8801712-502223</p>
                   </div>
                 </div>
 
@@ -33,7 +33,7 @@ export const ContactCard = () => {
                       ইমেইল
                     </h3>
                     <p className="text-slate-600">
-                      admin@kashfulquran.com
+                      admin@kashfulquraan.com
                     </p>
                     <p className="text-slate-600">kashfulquraanofficial@gmail.com</p>
                   </div>

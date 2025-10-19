@@ -13,15 +13,15 @@ const committeeMembers: CommitteeMember[] = [
     designation: "অধ্যক্ষ",
     contact: { phone: "01712502223", email: "" }
   },
-  {
+    {
     id: "2",
-    name: "শাহনাজ পারভিন",
-    role: "ভাইস চেয়ারম্যান",
+    name: "আবদুল ওয়াহাব",
+    role: "সদস্য",
     department: "অভিজ্ঞতা: ৩ বছর",
     experience: "৩ বছর",
-    photo: "/Female_Placeholder.jpg",
+    photo: "/abdul_ohab.png",
     designation: "অধ্যক্ষ",
-    contact: { phone: "01778004290", email: "abdul@example.com" }
+    contact: { phone: "01300412131", email: "abdul@example.com" }
   },
   {
     id: "3",
@@ -33,15 +33,15 @@ const committeeMembers: CommitteeMember[] = [
     designation: "অধ্যক্ষ",
     contact: { phone: "01303157537", email: "abdul@example.com" }
   },
-  {
+    {
     id: "4",
-    name: "আবদুল ওয়াহাব",
-    role: "সদস্য",
+    name: "শাহনাজ পারভিন",
+    role: "ভাইস চেয়ারম্যান",
     department: "অভিজ্ঞতা: ৩ বছর",
     experience: "৩ বছর",
-    photo: "/abdul_ohab.png",
+    photo: "/Female_Placeholder.jpg",
     designation: "অধ্যক্ষ",
-    contact: { phone: "01300412131", email: "abdul@example.com" }
+    contact: { phone: "01778004290", email: "abdul@example.com" }
   },
   {
     id: "5",
