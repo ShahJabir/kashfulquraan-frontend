@@ -125,9 +125,9 @@ export default function Courses() {
                   size={1}
                 >
                   <Image
-                    src= "/placeholder.jpg"
-                    height={300}
-                    width={300}
+                    src={course.image || '/placeholder.jpg'}
+                    height={600}
+                    width={600}
                     alt={course.title}
                     className='w-full h-full object-cover transition-all duration-500 group-hover:brightness-110'
                   />
@@ -140,7 +140,7 @@ export default function Courses() {
                   <h3 className="text-lg font-bold text-green-400 mb-2 line-clamp-1">
                     {course.title}
                   </h3>
-                  <p className="text-sm text-slate-600 mb-3 line-clamp-2">
+                  <p className="text-sm text-gray-200 mb-3 line-clamp-2">
                     {course.description}
                   </p>
 

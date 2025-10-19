@@ -13,7 +13,7 @@ export default function Home() {
       <Features />
       <MessageSection title="চেয়ারম্যানের বাণী" />
       <Courses />
-      <div className="text-center bg-gradient-to-br from-gray-50 to-gray-100">
+      <div className="text-center bg-gradient-to-br from-gray-50 to-gray-100 pt-5">
           <div className="inline-block">
             <h2 className="text-4xl md:text-5xl font-bold mb-2
             pt-3 font-serif bg-gradient-to-r from-[#62ad25] to-[#15b300] bg-clip-text text-transparent">
