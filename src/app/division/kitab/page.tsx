@@ -3,6 +3,7 @@ import { NormalCard } from '@/components/cards/NormalCard';
 import { NoticeCard } from '@/components/cards/NoticeCard';
 import React from 'react';
 import { BookOpen, Clock, Users, Award, CheckCircle } from 'lucide-react';
+import CommingSoon from '@/components/CommingSoon';
 
 const KitabPage = () => {
     const breadcrumbItems = [
@@ -27,6 +28,18 @@ const KitabPage = () => {
     "কেউ যদি হিফজ বিভাগে পড়তে চায় তাহলে জেনারেল শিক্ষার্থী হিসেবে পাঠদানের ব্যবস্থা করা যাবে। সেক্ষেত্রে সেই শিক্ষার্থীকে আবাসিক হতে হবে।",
     "দিনের কাজ দিনেই করা এই স্লোগানে ব্যক্তিগত জীবন গঠন, সামাজিক ও পারিবারিক কার্যক্রম সম্পর্কে শিক্ষা প্রদান করা হবে।"
   ];
+
+
+  const commingSoon = true;
+
+
+  if (commingSoon) {
+    return (
+      <div>
+        <CommingSoon />
+      </div>
+    )
+  }
 
   return (
     <div>

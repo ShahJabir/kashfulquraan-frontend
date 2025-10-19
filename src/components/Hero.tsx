@@ -1,30 +1,13 @@
-"use client"
-
 import Image from "next/image"
-import Autoplay from "embla-carousel-autoplay"
 import * as React from "react"
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-} from "@/components/ui/carousel"
-import { HeroProps } from "@/types/heroslide"
 
-export default function Hero({
-  slides = [
-    { src: "/Main pic 1.jpg", alt: "Slide 1" },
-    { src: "/Main pic 2.jpg", alt: "Slide 2" },
-    { src: "/Main pic 3.jpg", alt: "Slide 3" },
-    { src: "/Main pic 4.jpg", alt: "Slide 4" },
-    { src: "/Main pic 5.jpg", alt: "Slide 5" },
-  ],
-}: HeroProps) {
-  const plugin = React.useRef(Autoplay({ delay: 3500, stopOnInteraction: false }))
+export default function Hero() {
+  // const plugin = React.useRef(Autoplay({ delay: 3500, stopOnInteraction: false }))
 
   return (
     <section className="mx-auto w-full max-w-6xl px-4 py-8 md:py-12">
       <div className="rounded-2xl bg-white shadow-sm">
-        <Carousel
+        {/* <Carousel
           className="w-full"
           plugins={[plugin.current]}
           onMouseEnter={plugin.current.stop}
@@ -45,7 +28,15 @@ export default function Hero({
               </CarouselItem>
             ))}
           </CarouselContent>
-        </Carousel>
+        </Carousel> */}
+        <Image
+          src="/Main pic 2.jpg"
+          alt="Hero Image"
+          width={1920}  
+          height={1080}
+          className="rounded-2xl object-cover w-full h-auto"
+          priority
+        />
       </div>
     </section>
   )

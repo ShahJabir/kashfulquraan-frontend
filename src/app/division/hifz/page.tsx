@@ -13,6 +13,7 @@ import {
 import Image from "next/image";
 import MaskedDiv from "@/components/ui/masked-div";
 import { useRouter } from "next/navigation";
+import CommingSoon from "@/components/CommingSoon";
 
 const courseIcons = [
   {
@@ -68,6 +69,7 @@ const HifzPage = () => {
     { label: "হিফজ বিভাগ", isActive: true },
   ];
 
+  const commingSoon = true;
   const router = useRouter();
 
   const handleDepartmentClick = (depSlug: string) => {
@@ -86,7 +88,17 @@ const HifzPage = () => {
     "মত্তুদ্ধে নাজরানার মিশনের শিক্ষার্থীদের গেখামনাত পরাজিতিম প্রয়োজনীয় বিষয়াবলী গেখারই নিয়ে যেতে পারবেন।",
   ];
 
+
+  if (commingSoon) {
+    return (
+      <div>
+        <CommingSoon />
+      </div>
+    )
+  }
+
   return (
+
     <div>
       <div>
         <Breadcrumb items={breadcrumbItems} />
