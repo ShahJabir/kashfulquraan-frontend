@@ -1,3 +1,4 @@
+import { FeatureItem, FeaturesProps } from "@/types/features";
 import {
   BadgeCheck,
   BookOpen,
@@ -6,15 +7,6 @@ import {
   Megaphone,
 } from "lucide-react";
 
-type FeatureItem = {
-  label: string;
-  className: string;
-  icon?: React.ReactNode;
-};
-
-interface FeaturesProps {
-  items?: FeatureItem[];
-}
 
 const defaultItems: FeatureItem[] = [
   {
@@ -80,8 +72,7 @@ export default function Features({ items = defaultItems }: FeaturesProps) {
                     {p.icon}
                   </span>
                   {/* <span className="leading-none">{p.label}</span> */}
-                  {/* Skeleton text placeholder */}
-                  <span className="h-3 bg-gray-300/70 rounded w-20 animate-pulse"></span>
+                  <span className="leading-none">25 October event (নতুন বিল্ডিং উদ্বোধন)</span>
                 </div>
               ))}
             </div>

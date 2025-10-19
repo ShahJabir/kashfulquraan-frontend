@@ -1,3 +1,4 @@
+import { CommitteeCard } from '@/components/cards/CommitteeCard'
 import Committee from '@/components/Committee'
 import { FeatureCardsGrid } from '@/components/sections/FeatureCardsGrid'
 import { Breadcrumb } from '@/components/ui/breadcrumb'

@@ -225,22 +225,27 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                         </span>
 
                         {/* Event Indicators */}
-                        {/* <div className="absolute bottom-1 left-1 right-1 flex flex-wrap gap-1">
-                          {dayEvents.slice(0, 3).map((event) => (
-                            <div
-                              key={event.id}
-                              className={`
-                              w-2 h-2 rounded-full
-                              ${event.type === "urgent" ? "bg-red-500" : ""}
-                              ${event.type === "warning" ? "bg-orange-500" : ""}
-                              ${event.type === "event" ? "bg-green-500" : ""}
-                            `}
-                            />
-                          ))}
+                        <div className="absolute bottom-1 left-1 right-1 flex flex-wrap gap-1">
+                          {dayEvents.slice(0, 3).map((event) => {
+                            const dotColorMap: Record<string, string> = {
+                              urgent: "bg-red-500",
+                              warning: "bg-orange-500",
+                              event: "bg-green-500",
+                            };
+                            const dotColor = dotColorMap[event.type] ?? "";
+                            return (
+                              <div
+                                key={event.id}
+                                className={`
+                                w-2 h-2 rounded-full ${dotColor}
+                              `}
+                              />
+                            );
+                          })}
                           {dayEvents.length > 3 && (
                             <div className="w-2 h-2 rounded-full bg-gray-400" />
                           )}
-                        </div> */}
+                        </div>
                       </div>
                     );
                   })}
@@ -326,9 +331,6 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                   <h3 className="text-lg font-semibold text-gray-900">
                     Notice board
                   </h3>
-                  <button className="text-sm text-gray-500 hover:text-gray-700">
-                    Expand ⇱
-                  </button>
                 </div>
 
                 {/* Date Filter Indicator */}
@@ -354,7 +356,7 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                 )}
 
                 {/* Events List with Fixed Height */}
-                {/* <div className="h-115 overflow-y-auto space-y-3 pr-2">
+                <div className="h-full overflow-y-auto space-y-3 pr-2">
                   {filteredEvents.length > 0 ? (
                     filteredEvents.map((event) => (
                       <div
@@ -409,27 +411,6 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                       No events found for the selected filter.
                     </p>
                   )}
-                </div> */}
-                {/* Events List with Fixed Height with skeleton */}
-                <div className="h-115 overflow-y-auto space-y-3 pr-2">
-                  {/* Always show skeletons */}
-                  {Array.from({ length: 6 }).map((_, i) => (
-                    <div
-                      key={i}
-                      className="p-3 rounded-lg border-l-4 border-gray-200 bg-gray-100 animate-pulse"
-                    >
-                      <div className="flex items-start gap-3">
-                        {/* Circle skeleton for icon */}
-                        <div className="w-6 h-6 rounded-full bg-gray-300"></div>
-
-                        {/* Text skeletons */}
-                        <div className="flex-1 space-y-2">
-                          <div className="h-4 bg-gray-300 rounded w-3/4"></div>
-                          <div className="h-3 bg-gray-200 rounded w-1/2"></div>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
                 </div>
               </div>
             </div>

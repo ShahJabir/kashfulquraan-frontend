@@ -11,3 +11,7 @@ export interface CommitteeMember {
   };
   designation?: string;
 }
+
+export interface CommitteeCardProps {
+  member: CommitteeMember;
+}

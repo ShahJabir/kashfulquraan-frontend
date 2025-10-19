@@ -3,7 +3,8 @@ import { NormalCard } from "@/components/cards/NormalCard";
 import { NoticeCard } from "@/components/cards/NoticeCard";
 import React from "react";
 import { BookOpen, Clock, Users, Heart, Music, Volume2 } from "lucide-react";
-import { div } from "framer-motion/client";
+import CommingSoon from "@/components/CommingSoon";
+
 
 const NazranaPage = () => {
   const breadcrumbItems = [
@@ -71,6 +72,14 @@ const NazranaPage = () => {
       examples: ["হামযা", "আইন", "হা"],
     },
   ];
+
+  const comingSoon = true;
+
+  if (comingSoon) {
+    return (
+      <CommingSoon />
+    );
+  }
 
   return (
     <div>

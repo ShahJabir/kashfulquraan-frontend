@@ -8,25 +8,22 @@ import {
   CarouselContent,
   CarouselItem,
 } from "@/components/ui/carousel"
-
-type Slide = { src: string; alt?: string }
-
-interface HeroProps {
-  slides?: Slide[]
-}
+import { HeroProps } from "@/types/heroslide"
 
 export default function Hero({
   slides = [
-    { src: "/placeholder.jpg", alt: "Slide 1" },
-    { src: "/placeholder.jpg", alt: "Slide 2" },
-    { src: "/placeholder.jpg", alt: "Slide 3" },
+    { src: "/Main pic 1.jpg", alt: "Slide 1" },
+    { src: "/Main pic 2.jpg", alt: "Slide 2" },
+    { src: "/Main pic 3.jpg", alt: "Slide 3" },
+    { src: "/Main pic 4.jpg", alt: "Slide 4" },
+    { src: "/Main pic 5.jpg", alt: "Slide 5" },
   ],
 }: HeroProps) {
   const plugin = React.useRef(Autoplay({ delay: 3500, stopOnInteraction: false }))
 
   return (
     <section className="mx-auto w-full max-w-6xl px-4 py-8 md:py-12">
-      <div className="rounded-2xl bg-white p-2 shadow-sm">
+      <div className="rounded-2xl bg-white shadow-sm">
         <Carousel
           className="w-full"
           plugins={[plugin.current]}

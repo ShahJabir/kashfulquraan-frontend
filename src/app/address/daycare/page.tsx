@@ -2,8 +2,8 @@ import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { NoticeCard } from "@/components/cards/NoticeCard";
 import { NormalCard } from "@/components/cards/NormalCard";
 import React from "react";
-import { Clock, Utensils, Home, BookOpen, GraduationCap, Users, CheckCircle, Moon, Sun } from "lucide-react";
-import { div } from "framer-motion/client";
+import { Utensils, Home, BookOpen, GraduationCap, Users, CheckCircle, Moon, Sun } from "lucide-react";
+import CommingSoon from "@/components/CommingSoon";
 
 const DayCarePage = () => {
   const breadcrumbItems = [
@@ -11,6 +11,13 @@ const DayCarePage = () => {
     { label: "আবাসন", href: "/address" },
     { label: "ডে-কেয়ার", isActive: true },
   ];
+  const comingSoon = true;
+
+  if (comingSoon) {
+    return (
+      <CommingSoon />
+    );
+  }
 
   return (
     <div>

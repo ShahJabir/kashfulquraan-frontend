@@ -3,6 +3,7 @@ import { NormalCard } from "@/components/cards/NormalCard";
 import { NoticeCard } from "@/components/cards/NoticeCard";
 import React from "react";
 import { BookOpen, GraduationCap, Users } from "lucide-react";
+import CommingSoon from "@/components/CommingSoon";
 
 const ClassificationPage = () => {
   const breadcrumbItems = [
@@ -53,6 +54,14 @@ const ClassificationPage = () => {
     },
   ];
 
+  const comingSoon = true;
+
+  if (comingSoon) {
+    return (
+      <CommingSoon />
+    );
+  }
+  
   return (
     <div>
       <div>

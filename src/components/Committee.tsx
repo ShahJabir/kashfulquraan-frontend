@@ -1,4 +1,3 @@
-
 import { CommitteeCard } from "./cards/CommitteeCard";
 import { CommitteeMember } from "@/types/committee";
 import ScrollProgressBar from "./ScrollProgressBar";

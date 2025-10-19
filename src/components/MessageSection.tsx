@@ -52,32 +52,27 @@ export default function MessageSection(props: { title?: string }) {
 
         {/* Image Section (slightly smaller) */}
         <div className="order-1 lg:order-2 flex justify-center">
-          <div className="relative">
-            {/* Decorative Frame */}
-            <div
-              className="absolute inset-0 w-full h-full"
-              style={{
-                backgroundImage: `url('/decorative-frame.svg')`,
-                backgroundRepeat: "no-repeat",
-                backgroundSize: "contain",
-                backgroundPosition: "center",
-              }}
-            ></div>
+  <div className="relative w-[320px] h-[380px] flex items-center justify-center">
+    {/* Decorative Frame */}
+    <div
+      className="absolute inset-0 bg-center bg-no-repeat bg-contain z-10 scale-110 lg:scale-150"
+      style={{
+        backgroundImage: `url('/decorative-frame.svg')`,
+      }}
+    ></div>
 
-            {/* Image inside frame */}
-            <div className="relative p-10">
-              <div className="bg-white rounded-lg overflow-hidden shadow-2xl border-2 border-[#08b817]">
-                <Image
-                  src="/male-placeholder.jpg"
-                  alt="অধ্যক্ষ ড. মোঃ ফেয়জুর রহমান"
-                  width={280}
-                  height={360}
-                  className="object-cover w-full h-auto"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
+    {/* Image inside frame */}
+    <div className="relative z-0 w-[250px] h-[320px] rounded-xl overflow-hidden shadow-xl border-2 border-[#08b817] bg-white lg:scale-140">
+      <Image
+        src="/chairman.jpg"
+        alt="অধ্যক্ষ ড. মোঃ ফেয়জুর রহমান"
+        fill
+        className="object-cover"
+      />
+    </div>
+  </div>
+</div>
+
       </div>
     </section>
   );

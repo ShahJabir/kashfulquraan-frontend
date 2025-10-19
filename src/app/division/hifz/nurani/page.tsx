@@ -4,6 +4,7 @@ import { NoticeCard } from "@/components/cards/NoticeCard";
 import React from "react";
 import { BookOpen, Clock, Users, Star, Award, Target } from "lucide-react";
 import { div } from "framer-motion/client";
+import CommingSoon from "@/components/CommingSoon";
 
 const NuraniPage = () => {
   const breadcrumbItems = [
@@ -62,6 +63,14 @@ const NuraniPage = () => {
     },
   ];
 
+  const comingSoon = true;
+
+  if (comingSoon) {
+    return (
+      <CommingSoon />
+    );
+  }
+  
   return (
     <div>
       <div>

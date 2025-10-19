@@ -1,11 +1,16 @@
 "use client";
 
-import { Phone, Mail, MapPin, ExternalLink } from "lucide-react";
+import { Phone, Mail, MapPin, ExternalLink, Youtube } from "lucide-react";
 import { Instagram, Facebook, Twitter } from "lucide-react";
 
 export default function ContactUs() {
   const contactInfo = {
-    phones: ["+8801712-502223", "+8801333-383036", "+8801778-004290", "+8801755-774849"],
+    phones: [
+      "+8801712-502223",
+      "+8801333-383036",
+      "+8801778-004290",
+      "+8801755-774849",
+    ],
     email: "kashfulquraanofficial@gmail.com",
     address: {
       line1: "১৪১ গাজী ভবন, রাজশাহী বিভাগীয় স্টেডিয়াম এর প্রধান গেট সংলগ্ন,",
@@ -29,9 +34,18 @@ export default function ContactUs() {
       links: [
         { label: "শিক্ষামন্ত্রনালয়", href: "https://moedu.gov.bd/" },
         { label: "মাদ্রাসা শিক্ষা অধিদপ্তর", href: "https://dme.gov.bd/" },
-        { label: "ইসলামিক ফাউন্ডেশন", href: "https://islamicfoundation.gov.bd/" },
-        { label: "হুফফাজুল কুরআন ফাউন্ডেশন", href: "https://huffazulquran.org/" },
-        { label: "নূরানী তা'লীমূল কুরআন বোর্ড", href: "https://www.nooraniboardctg.com/" },
+        {
+          label: "ইসলামিক ফাউন্ডেশন",
+          href: "https://islamicfoundation.gov.bd/",
+        },
+        {
+          label: "হুফফাজুল কুরআন ফাউন্ডেশন",
+          href: "https://huffazulquran.org/",
+        },
+        {
+          label: "নূরানী তা'লীমূল কুরআন বোর্ড",
+          href: "https://www.nooraniboardctg.com/",
+        },
       ],
     },
   ];
@@ -40,10 +54,7 @@ export default function ContactUs() {
     const address = encodeURIComponent(
       `${contactInfo.address.line1}, ${contactInfo.address.line2}`
     );
-    window.open(
-      `https://maps.app.goo.gl/WRzjbdDWEniqph357`,
-      "_blank"
-    );
+    window.open(`https://maps.app.goo.gl/WRzjbdDWEniqph357`, "_blank");
   };
 
   return (
@@ -98,13 +109,34 @@ export default function ContactUs() {
 
             {/* Socials */}
             <div className="flex gap-3 flex-wrap">
-              {[Instagram, Facebook, Twitter].map((Icon, i) => (
+              {[
+                {
+                  Icon: Facebook,
+                  href: "https://www.facebook.com/kashfulquraanofficial",
+                  color: "text-green-600",
+                  bg: "bg-green-100 hover:bg-green-200",
+                },
+                {
+                  Icon: Instagram,
+                  href: "/",
+                  color: "text-green-600",
+                  bg: "bg-green-100 hover:bg-green-200",
+                },
+                {
+                  Icon: Youtube,
+                  href: "https://www.youtube.com/@kashfulquraan",
+                  color: "text-green-600",
+                  bg: "bg-green-100 hover:bg-green-200",
+                },
+              ].map(({ Icon, href, color, bg }, i) => (
                 <a
                   key={i}
-                  href="#"
-                  className="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center hover:bg-green-200 transition-colors"
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`w-10 h-10 ${bg} rounded-full flex items-center justify-center transition-colors`}
                 >
-                  <Icon className="w-5 h-5 text-green-600" />
+                  <Icon className={`w-5 h-5 ${color}`} />
                 </a>
               ))}
             </div>
@@ -140,7 +172,17 @@ export default function ContactUs() {
               <div className="absolute inset-0 bg-gradient-to-br from-green-100 to-green-200 opacity-50"></div>
               <div className="relative z-10 text-center">
                 <MapPin className="w-10 h-10 text-green-600 mx-auto mb-2" />
-                <div className="text-gray-600 text-sm mb-3"><iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d4556.709214783139!2d88.58930199999999!3d24.380913999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjTCsDIyJzUxLjMiTiA4OMKwMzUnMjEuNSJF!5e1!3m2!1sen!2sbd!4v1760821249115!5m2!1sen!2sbd" width="400" height="300" className="border:0;" allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe></div>
+                <div className="text-gray-600 text-sm mb-3">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d4556.709214783139!2d88.58930199999999!3d24.380913999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjTCsDIyJzUxLjMiTiA4OMKwMzUnMjEuNSJF!5e1!3m2!1sen!2sbd!4v1760821249115!5m2!1sen!2sbd"
+                    width="400"
+                    height="300"
+                    className="border:0;"
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                  ></iframe>
+                </div>
               </div>
             </div>
             <button

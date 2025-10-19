@@ -9,6 +9,7 @@ import {
   Users,
   CheckCircle,
 } from "lucide-react";
+import CommingSoon from "@/components/CommingSoon";
 
 const NonResidentialPage = () => {
   const breadcrumbItems = [
@@ -17,6 +18,13 @@ const NonResidentialPage = () => {
     { label: "অনাবাসিক", isActive: true },
   ];
 
+  const comingSoon = true;
+
+  if (comingSoon) {
+    return (
+      <CommingSoon />
+    );
+  }
   return (
     <div>
         <div>

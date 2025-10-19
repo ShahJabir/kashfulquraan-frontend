@@ -4,6 +4,7 @@ import { NormalCard } from "@/components/cards/NormalCard";
 import React from "react";
 import { Home, Users, Clock, BookOpen, Shield, Utensils } from "lucide-react";
 import { div } from "framer-motion/client";
+import CommingSoon from "@/components/CommingSoon";
 
 const ResidentialPage = () => {
   const breadcrumbItems = [
@@ -32,6 +33,14 @@ const ResidentialPage = () => {
     "দয়িলা-আবেলা নির্ধারিত স্থানে/স্থুলিতে ফেলতে হবে । কোনো অবস্থাতেই জানালা দিয়ে বাহিরে ফেলা যাবে না ।",
   ];
 
+  const comingSoon = true;
+
+  if (comingSoon) {
+    return (
+      <CommingSoon />
+    );
+  }
+  
   return (
     <div>
       <div>
