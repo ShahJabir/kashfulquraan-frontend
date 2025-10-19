@@ -1,4 +1,3 @@
-/* eslint-disable @typescript-eslint/no-unused-vars */
 'use client';
 import { Course } from "@/types/courses";
 import MaskedDiv from "./ui/masked-div";
