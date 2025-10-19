@@ -1,5 +1,5 @@
 'use client';
-import MagicBento from "@/components/MagicBento";
+import CommingSoon from "@/components/CommingSoon";
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import MaskedDiv from "@/components/ui/masked-div";
 import { ArrowUpRight } from "lucide-react";
