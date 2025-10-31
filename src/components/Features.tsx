@@ -1,47 +1,46 @@
 import { FeatureItem, FeaturesProps } from "@/types/features";
-import {
-  Users,
-  Megaphone,
-} from "lucide-react";
-
+import { Users, Megaphone } from "lucide-react";
 
 const defaultItems: FeatureItem[] = [
   {
     icon: <Users className="h-4 w-4" />,
-    label: "1 November Notice (সকাল দশটার মধ্যে সকল শিক্ষিকা ও স্টাফদের আগমন বাধ্যতামূলক)",
+    label:
+      "1 November Notice (সকাল দশটার মধ্যে সকল শিক্ষিকা ও স্টাফদের আগমন বাধ্যতামূলক)",
     className:
       "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
   },
   {
-    icon: <Users className="h-4 w-4" />,
-    label: "2 November Notice (সকাল দশটায় কমিটির সদস্যবৃন্দ সহ সকল শিক্ষক শিক্ষিকা ও কর্মকর্তা কর্মচারীদের নিয়ে মতবিনিময় সভা)",
+    icon: <Megaphone className="h-4 w-4" />,
+    label:
+      "2 November Notice (সকাল দশটায় কমিটির সদস্যবৃন্দ সহ সকল শিক্ষক শিক্ষিকা ও কর্মকর্তা কর্মচারীদের নিয়ে মতবিনিময় সভা)",
     className:
-      "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
+      "bg-green-50 text-green-700 ring-1 ring-green-200 dark:bg-green-900/20 dark:text-green-200 dark:ring-green-900/40",
   },
   {
     icon: <Users className="h-4 w-4" />,
-    label: "2 November Notice (বিকেল চারটার মধ্যে সকল শিক্ষার্থীর আগমন বাধ্যতামূলক)",
+    label:
+      "2 November Notice (বিকেল চারটার মধ্যে সকল শিক্ষার্থীর আগমন বাধ্যতামূলক)",
     className:
       "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
   },
-//   {
-//     icon: <Users className="h-4 w-4" />,
-//     label: "1 November Notice (সকাল দশটার মধ্যে সকল শিক্ষিকা ও স্টাফদের আগমন বাধ্যতামূলক)",
-//     className:
-//       "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
-//   },
-//   {
-//     icon: <Users className="h-4 w-4" />,
-//     label: "2 November Notice (সকাল দশটায় কমিটির সদস্যবৃন্দ সহ সকল শিক্ষক শিক্ষিকা ও কর্মকর্তা কর্মচারীদের নিয়ে মতবিনিময় সভা)",
-//     className:
-//       "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
-//   },
-//   {
-//     icon: <Users className="h-4 w-4" />,
-//     label: "2 November Notice (বিকেল চারটার মধ্যে সকল শিক্ষার্থীর আগমন বাধ্যতামূলক)",
-//     className:
-//       "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
-//   },
+  //   {
+  //     icon: <Users className="h-4 w-4" />,
+  //     label: "1 November Notice (সকাল দশটার মধ্যে সকল শিক্ষিকা ও স্টাফদের আগমন বাধ্যতামূলক)",
+  //     className:
+  //       "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
+  //   },
+  //   {
+  //     icon: <Users className="h-4 w-4" />,
+  //     label: "2 November Notice (সকাল দশটায় কমিটির সদস্যবৃন্দ সহ সকল শিক্ষক শিক্ষিকা ও কর্মকর্তা কর্মচারীদের নিয়ে মতবিনিময় সভা)",
+  //     className:
+  //       "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
+  //   },
+  //   {
+  //     icon: <Users className="h-4 w-4" />,
+  //     label: "2 November Notice (বিকেল চারটার মধ্যে সকল শিক্ষার্থীর আগমন বাধ্যতামূলক)",
+  //     className:
+  //       "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
+  //   },
 ];
 
 export default function Features({ items = defaultItems }: FeaturesProps) {
@@ -59,7 +58,13 @@ export default function Features({ items = defaultItems }: FeaturesProps) {
 
           {/* Pills container with infinite carousel */}
           <div className="w-full overflow-hidden">
-            <div className="flex gap-3 infinite-scroll">
+            {/* Ensure the scrolling track has intrinsic width equal to its contents
+                so translateX(-50%) matches the duplicated content width. */}
+            <div
+              className="flex gap-3 infinite-scroll w-max"
+              // slower default scroll speed; can be adjusted or made a prop
+              style={{ ["--scroll-duration" as any]: "40s" }}
+            >
               {duplicatedItems.map((p, i) => (
                 <div
                   key={i}

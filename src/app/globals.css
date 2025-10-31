@@ -181,7 +181,8 @@
 }
 
 .infinite-scroll {
-  animation: infinite-scroll 20s linear infinite;
+  /* Allow configurable duration via --scroll-duration; default to 40s for a slower scroll */
+  animation: infinite-scroll var(--scroll-duration, 40s) linear infinite;
 }
 
 .infinite-scroll:hover {
