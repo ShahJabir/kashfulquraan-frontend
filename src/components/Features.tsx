@@ -1,8 +1,5 @@
 import { FeatureItem, FeaturesProps } from "@/types/features";
 import {
-  BadgeCheck,
-  BookOpen,
-  GraduationCap,
   Users,
   Megaphone,
 } from "lucide-react";
@@ -10,40 +7,40 @@ import {
 
 const defaultItems: FeatureItem[] = [
   {
-    icon: <BookOpen className="h-4 w-4" />,
-    label: "আমি ভর্তির জন্য প্রস্তুত",
-    className:
-      "bg-rose-50 text-rose-700 ring-1 ring-rose-200 dark:bg-rose-900/20 dark:text-rose-200 dark:ring-rose-900/40",
-  },
-  {
-    icon: <BadgeCheck className="h-4 w-4" />,
-    label: "আমাদের কোর্স সুবিধা দেখুন",
-    className:
-      "bg-amber-50 text-amber-800 ring-1 ring-amber-200 dark:bg-amber-900/20 dark:text-amber-200 dark:ring-amber-900/40",
-  },
-  {
-    icon: <GraduationCap className="h-4 w-4" />,
-    label: "মানসম্মত শিক্ষা পান",
-    className:
-      "bg-green-50 text-green-800 ring-1 ring-green-200 dark:bg-green-900/20 dark:text-green-200 dark:ring-green-900/40",
-  },
-  {
     icon: <Users className="h-4 w-4" />,
-    label: "অভিজ্ঞ শিক্ষকমণ্ডলী",
+    label: "1 November Notice (সকাল দশটার মধ্যে সকল শিক্ষিকা ও স্টাফদের আগমন বাধ্যতামূলক)",
     className:
       "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
   },
   {
-    icon: <BookOpen className="h-4 w-4" />,
-    label: "হিফজ ও মক্তব বিভাগ",
+    icon: <Users className="h-4 w-4" />,
+    label: "2 November Notice (সকাল দশটার মধ্যে সকল শিক্ষিকা ও স্টাফদের আগমন বাধ্যতামূলক)",
     className:
-      "bg-blue-50 text-blue-700 ring-1 ring-blue-200 dark:bg-blue-900/20 dark:text-blue-200 dark:ring-blue-900/40",
+      "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
   },
   {
-    icon: <BadgeCheck className="h-4 w-4" />,
-    label: "আবাসিক ও অনাবাসিক",
+    icon: <Users className="h-4 w-4" />,
+    label: "2 November Notice (বিকেল চারটার মধ্যে সকল শিক্ষার্থীর আগমন বাধ্যতামূলক)",
     className:
-      "bg-purple-50 text-purple-700 ring-1 ring-purple-200 dark:bg-purple-900/20 dark:text-purple-200 dark:ring-purple-900/40",
+      "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
+  },
+  {
+    icon: <Users className="h-4 w-4" />,
+    label: "1 November Notice (সকাল দশটার মধ্যে সকল শিক্ষিকা ও স্টাফদের আগমন বাধ্যতামূলক)",
+    className:
+      "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
+  },
+  {
+    icon: <Users className="h-4 w-4" />,
+    label: "2 November Notice (সকাল দশটায় কমিটির সদস্যবৃন্দ সহ সকল শিক্ষক শিক্ষিকা ও কর্মকর্তা কর্মচারীদের নিয়ে মতবিনিময় সভা)",
+    className:
+      "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
+  },
+  {
+    icon: <Users className="h-4 w-4" />,
+    label: "2 November Notice (বিকেল চারটার মধ্যে সকল শিক্ষার্থীর আগমন বাধ্যতামূলক)",
+    className:
+      "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
   },
 ];
 
@@ -71,8 +68,7 @@ export default function Features({ items = defaultItems }: FeaturesProps) {
                   <span className="inline-flex h-5 w-5 items-center justify-center rounded-md bg-white/70 ring-1 ring-black/5 dark:bg-white/10 shrink-0">
                     {p.icon}
                   </span>
-                  {/* <span className="leading-none">{p.label}</span> */}
-                  <span className="leading-none">25 October event (নতুন বিল্ডিং উদ্বোধন)</span>
+                  <span className="leading-none">{p.label}</span>
                 </div>
               ))}
             </div>
