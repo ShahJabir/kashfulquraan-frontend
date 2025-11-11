@@ -2,26 +2,40 @@ import { FeatureItem, FeaturesProps } from "@/types/features";
 import { Users, Megaphone } from "lucide-react";
 
 const defaultItems: FeatureItem[] = [
+     {
+    icon: <Users className="h-4 w-4" />,
+    label:
+      "৩০ নভেম্বরের নোটিশ (সকল শিক্ষার্থীর পরিক্ষার ফী জমা দেওয়ার শেষ তারিখ)",
+    className:
+      "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
+  },
   {
     icon: <Users className="h-4 w-4" />,
     label:
-      "1 November Notice (সকাল দশটার মধ্যে সকল শিক্ষিকা ও স্টাফদের আগমন বাধ্যতামূলক)",
+      "১০ ডিসেম্বরের নোটিশ (মক্তব ও হেফজের বার্ষিক পরিক্ষা)",
     className:
       "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
   },
   {
     icon: <Megaphone className="h-4 w-4" />,
     label:
-      "2 November Notice (সকাল দশটায় কমিটির সদস্যবৃন্দ সহ সকল শিক্ষক শিক্ষিকা ও কর্মকর্তা কর্মচারীদের নিয়ে মতবিনিময় সভা)",
+      "১৫ ডিসেম্বরের নোটিশ (জেনারেল বিভাগের বার্ষিক পরিক্ষা)",
     className:
-      "bg-green-50 text-green-700 ring-1 ring-green-200 dark:bg-green-900/20 dark:text-green-200 dark:ring-green-900/40",
+      "bg-green-50 text-red-700 ring-1 ring-green-200 dark:bg-green-900/20 dark:text-green-200 dark:ring-green-900/40",
   },
   {
     icon: <Users className="h-4 w-4" />,
     label:
-      "2 November Notice (বিকেল চারটার মধ্যে সকল শিক্ষার্থীর আগমন বাধ্যতামূলক)",
+      "২৫ ডিসেম্বরের নোটিশ (হিফজুল কুরআন অ্যাওয়ার্ড অনুষ্ঠান)",
     className:
-      "bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
+      "bg-red-50 text-green-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
+  },
+  {
+    icon: <Users className="h-4 w-4" />,
+    label:
+      "২৬ ডিসেম্বরের থেকে ২ জানুয়ারী নোটিশ (শীতকালীন ছুটির ঘোষণা)",
+    className:
+      "bg-red-50 text-green-700 ring-1 ring-red-200 dark:bg-red-900/20 dark:text-red-200 dark:ring-red-900/40",
   },
 ];
 
