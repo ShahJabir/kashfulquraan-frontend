@@ -77,10 +77,10 @@ export default function ContactUs() {
             <div className="space-y-3 mb-6">
               {contactInfo.phones.map((phone, index) => (
                 <div key={index} className="flex items-center gap-3">
-                  <Phone className="w-5 h-5 text-green-600 dark:text-green-400 flex-shrink-0" />
+                  <Phone className="w-5 h-5 text-custom-green-dark dark:text-custom-green-light flex-shrink-0" />
                   <a
                     href={`tel:${phone}`}
-                    className="text-gray-700 dark:text-gray-300 hover:text-green-600 dark:hover:text-green-400 transition-colors"
+                    className="text-gray-700 dark:text-gray-300 hover:text-custom-green-light dark:hover:text-custom-green-light transition-colors"
                   >
                     {phone}
                   </a>
@@ -90,10 +90,10 @@ export default function ContactUs() {
 
             {/* Email */}
             <div className="flex items-center gap-3 mb-6">
-              <Mail className="w-5 h-5 text-green-600 dark:text-green-400 flex-shrink-0" />
+              <Mail className="w-5 h-5 text-custom-green-dark dark:text-custom-green-light flex-shrink-0" />
               <a
                 href={`mailto:${contactInfo.email}`}
-                className="text-gray-700 dark:text-gray-300 hover:text-green-600 dark:hover:text-green-400 transition-colors break-all"
+                className="text-gray-700 dark:text-gray-300 hover:text-custom-green-light dark:hover:text-custom-green-light transition-colors break-all"
               >
                 {contactInfo.email}
               </a>
@@ -101,7 +101,7 @@ export default function ContactUs() {
 
             {/* Address */}
             <div className="flex items-start gap-3 mb-6">
-              <MapPin className="w-5 h-5 text-green-600 dark:text-green-400 flex-shrink-0 mt-1" />
+              <MapPin className="w-5 h-5 text-custom-green-dark dark:text-custom-green-light flex-shrink-0 mt-1" />
               <div className="text-gray-700 dark:text-gray-300 text-sm md:text-base">
                 <p>{contactInfo.address.line1}</p>
                 <p>{contactInfo.address.line2}</p>
@@ -154,7 +154,7 @@ export default function ContactUs() {
                   <li key={j}>
                     <a
                       href={link.href}
-                      className="text-gray-600 dark:text-gray-400 hover:text-green-600 dark:hover:text-green-400 transition-colors block py-1"
+                      className="text-gray-600 dark:text-gray-400 hover:text-custom-green-light dark:hover:text-custom-green-light transition-colors block py-1"
                     >
                       {link.label}
                     </a>
@@ -170,9 +170,9 @@ export default function ContactUs() {
               অবস্থান
             </h4>
             <div className="bg-gray-200 dark:bg-gray-800 rounded-lg h-56 flex flex-col items-center justify-center relative overflow-hidden">
-              <div className="absolute inset-0 bg-gradient-to-br from-green-100 to-green-200 dark:from-green-900/30 dark:to-green-800/30 opacity-50"></div>
+              <div className="absolute inset-0 bg-gradient-to-br from-custom-green-light to-custom-green-dark dark:from-custom-green-dark/30 dark:to-custom-green-light/30 opacity-50"></div>
               <div className="relative z-10 text-center">
-                <MapPin className="w-10 h-10 text-green-600 dark:text-green-400 mx-auto mb-2" />
+                <MapPin className="w-10 h-10 text-custom-green-dark dark:text-custom-green-light mx-auto mb-2" />
                 <div className="text-gray-600 dark:text-gray-400 text-sm mb-3">
                   <iframe
                     src="https://www.google.com/maps/embed?pb=!1m17!1m11!1m3!1d235.99650157059295!2d88.58759918215826!3d24.378963972953628!2m2!1f42.57622267924509!2f45!3m2!1i1024!2i768!4f35!3m3!1m2!1s0x39fbef9e1b8edd21%3A0x5bba1c4299603612!2sKashful%20Quran%20Institute%20Rajshahi%20Shahidia%20Girls%20Madrasa!5e1!3m2!1sen!2sbd!4v1760886353022!5m2!1sen!2sbd"
@@ -188,7 +188,7 @@ export default function ContactUs() {
             </div>
             <button
               onClick={handleGetDirections}
-              className="bg-green-500 hover:bg-green-600 dark:bg-green-600 dark:hover:bg-green-700 text-white px-4 py-2 rounded-full text-sm font-medium transition-colors flex items-center gap-2 mx-auto"
+              className="bg-custom-green-dark hover:bg-custom-green-light dark:bg-custom-green-light dark:hover:bg-custom-green-dark text-white px-4 py-2 rounded-full text-sm font-medium transition-colors flex items-center gap-2 mx-auto"
             >
               Get Directions
               <ExternalLink className="w-4 h-4" />
@@ -205,19 +205,19 @@ export default function ContactUs() {
           <div className="flex flex-wrap justify-center gap-4 text-sm">
             <a
               href="/privacy"
-              className="text-gray-600 dark:text-gray-400 hover:text-green-600 dark:hover:text-green-400 transition-colors"
+              className="text-gray-600 dark:text-gray-400 hover:text-custom-green-light dark:hover:text-custom-green-light transition-colors"
             >
               গোপনীয়তা নীতি
             </a>
             <a
               href="/terms"
-              className="text-gray-600 dark:text-gray-400 hover:text-green-600 dark:hover:text-green-400 transition-colors"
+              className="text-gray-600 dark:text-gray-400 hover:text-custom-green-light dark:hover:text-custom-green-light transition-colors"
             >
               শর্তাবলী
             </a>
             <a
               href="/sitemap"
-              className="text-gray-600 dark:text-gray-400 hover:text-green-600 dark:hover:text-green-400 transition-colors"
+              className="text-gray-600 dark:text-gray-400 hover:text-custom-green-light dark:hover:text-custom-green-light transition-colors"
             >
               সাইট ম্যাপ
             </a>

@@ -9,12 +9,14 @@ import { sampleEvents } from "@/data/events";
 
 export default function Home() {
   return (
-    <>
+    <main
+      className="min-h-screen bg-gray-50 dark:bg-gray-900"
+    >
       <Hero />
       <Features events={sampleEvents} />
       <MessageSection title="চেয়ারম্যানের বাণী" />
       <Courses />
-      <div className="text-center bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-800 pt-5">
+      <div className="text-center bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-900 pt-5">
         <div className="inline-block">
           <h2
             className="text-4xl md:text-5xl font-bold mb-2
@@ -31,6 +33,6 @@ export default function Home() {
       <Committee />
       <Calendar events={sampleEvents} />
       <Articles />
-    </>
+    </main>
   );
 }

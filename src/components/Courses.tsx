@@ -72,7 +72,7 @@ export default function Courses() {
   };
 
   return (
-    <section className="py-6 px-6 md:px-16 bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-800 relative overflow-hidden">
+    <section className="py-6 px-6 md:px-16 bg-gradient-to-br from-gray-50 to-gray-50 dark:from-gray-900 dark:to-gray-900 relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div

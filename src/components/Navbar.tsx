@@ -62,7 +62,7 @@ const Navbar = () => {
 
           {/* Center - Title */}
           <div className="text-center flex-1">
-            <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-green-700 dark:text-green-400">
+            <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-custom-green-dark dark:text-custom-green-light">
               কাশফুল কুরআন
               <br />
               শহীদিয়া বালিকা মাদরাসা
@@ -84,10 +84,10 @@ const Navbar = () => {
                 )}
               </button>
 
-              <Button className="bg-green-600 text-white hover:bg-green-700 px-3 py-2 rounded-full text-sm md:text-base flex items-center">
+              <Button className="bg-custom-green-dark text-white hover:bg-custom-green-light px-3 py-2 rounded-full text-sm md:text-base flex items-center">
                 এডমিশন
                 <span className="bg-white rounded-full p-1 ml-2">
-                  <ArrowUpRight className="h-3 w-3 md:h-4 md:w-4 text-green-600" />
+                  <ArrowUpRight className="h-3 w-3 md:h-4 md:w-4 text-custom-green-dark" />
                 </span>
               </Button>
             </div>
@@ -125,7 +125,7 @@ const Navbar = () => {
           <div className="hidden md:flex gap-6 lg:gap-8 text-base lg:text-lg font-semibold text-gray-700 dark:text-gray-200 justify-center py-4">
             <Link
               href="/"
-              className="hover:text-green-700 dark:hover:text-green-400 transition-colors"
+              className="hover:text-custom-green-light dark:hover:text-custom-green-light transition-colors"
             >
               হোম
             </Link>
@@ -134,7 +134,7 @@ const Navbar = () => {
             <div className="relative group">
               <Link
                 href="/about/overview"
-                className="hover:text-green-700 dark:hover:text-green-400 transition-colors"
+                className="hover:text-custom-green-light dark:hover:text-custom-green-light transition-colors"
               >
                 পরিচিতি
               </Link>
@@ -212,7 +212,7 @@ const Navbar = () => {
             <div className="relative group">
               <Link
                 href="/division"
-                className="hover:text-green-700 dark:hover:text-green-400 transition-colors"
+                className="hover:text-custom-green-light dark:hover:text-custom-green-light transition-colors"
               >
                 বিভাগ
               </Link>
@@ -309,7 +309,7 @@ const Navbar = () => {
             <div className="relative group">
               <Link
                 href="/admission"
-                className="hover:text-green-700 dark:hover:text-green-400 transition-colors"
+                className="hover:text-custom-green-light dark:hover:text-custom-green-light transition-colors"
               >
                 ভর্তি
               </Link>
@@ -337,7 +337,7 @@ const Navbar = () => {
 
             <Link
               href="/fees"
-              className="hover:text-green-700 dark:hover:text-green-400 transition-colors"
+              className="hover:text-custom-green-light dark:hover:text-custom-green-light transition-colors"
             >
               মাদরাসার ফী
             </Link>
@@ -346,7 +346,7 @@ const Navbar = () => {
             <div className="relative group">
               <Link
                 href="/address"
-                className="hover:text-green-700 dark:hover:text-green-400 transition-colors"
+                className="hover:text-custom-green-light dark:hover:text-custom-green-light transition-colors"
               >
                 আবাসন
               </Link>
@@ -382,23 +382,23 @@ const Navbar = () => {
 
             <Link
               href="/media"
-              className="hover:text-green-700 dark:hover:text-green-400 transition-colors"
+              className="hover:text-custom-green-light dark:hover:text-custom-green-light transition-colors"
             >
               মিডিয়া
             </Link>
             <Link
               href="/contact"
-              className="hover:text-green-700 dark:hover:text-green-400 transition-colors"
+              className="hover:text-custom-green-light dark:hover:text-custom-green-light transition-colors"
             >
               যোগাযোগ
             </Link>
             <Link
               href="/404"
-              className="bg-green-600 text-white hover:bg-green-700 px-2 py-1 rounded-full text-sm md:text-base flex items-center"
+              className="bg-custom-green-dark text-white hover:bg-custom-green-light px-2 py-1 rounded-full text-sm md:text-base flex items-center"
             >
               লগইন
               <span className="bg-white rounded-full p-1 ml-2">
-                <ArrowUpRight className="h-3 w-3 md:h-4 md:w-4 text-green-600" />
+                <ArrowUpRight className="h-3 w-3 md:h-4 md:w-4 text-custom-green-dark" />
               </span>
             </Link>
           </div>
@@ -602,7 +602,7 @@ const Navbar = () => {
                 </Link>
                 <Link
                   href="/404"
-                  className="bg-green-600 text-white hover:bg-green-700 px-2 py-1 rounded-full text-sm md:text-base flex items-center"
+                  className="bg-custom-green-dark text-white hover:bg-custom-green-light px-2 py-1 rounded-full text-sm md:text-base flex items-center"
                 >
                   লগইন
                 </Link>
