@@ -85,7 +85,7 @@ export const NoticeCard: React.FC<NoticeCardProps> = ({
             </h2>
           </div>
           <div
-            className="bg-white/80 backdrop-blur-sm rounded-lg p-4"
+            className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-lg p-4"
             style={{ color: config.titleColor }}
           >
             {children}

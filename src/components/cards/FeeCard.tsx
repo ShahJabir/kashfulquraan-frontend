@@ -29,12 +29,16 @@ export const FeeCard: React.FC<FeeCardProps> = ({
       className={className}
     >
       <div className="overflow-x-auto">
-        <table className="w-full border-collapse border border-slate-300">
+        <table className="w-full border-collapse border border-slate-300 dark:border-gray-600">
           <thead>
-            <tr className="bg-slate-100">
-              <th className="border border-slate-300 p-3 text-left">ক্রম</th>
-              <th className="border border-slate-300 p-3 text-left">খাতসমূহ</th>
-              <th className="border border-slate-300 p-3 text-right">
+            <tr className="bg-slate-100 dark:bg-gray-700">
+              <th className="border border-slate-300 dark:border-gray-600 p-3 text-left dark:text-gray-200">
+                ক্রম
+              </th>
+              <th className="border border-slate-300 dark:border-gray-600 p-3 text-left dark:text-gray-200">
+                খাতসমূহ
+              </th>
+              <th className="border border-slate-300 dark:border-gray-600 p-3 text-right dark:text-gray-200">
                 টাকার পরিমাণ
               </th>
             </tr>
@@ -44,14 +48,18 @@ export const FeeCard: React.FC<FeeCardProps> = ({
               <tr
                 key={index}
                 className={
-                  fee.total ? "bg-green-50 font-bold" : "hover:bg-slate-50"
+                  fee.total
+                    ? "bg-green-50 dark:bg-green-900/30 font-bold"
+                    : "hover:bg-slate-50 dark:hover:bg-gray-700"
                 }
               >
-                <td className="border border-slate-300 p-3">{index + 1}</td>
-                <td className="border border-slate-300 p-3 whitespace-pre-line">
+                <td className="border border-slate-300 dark:border-gray-600 p-3 dark:text-gray-300">
+                  {index + 1}
+                </td>
+                <td className="border border-slate-300 dark:border-gray-600 p-3 whitespace-pre-line dark:text-gray-300">
                   {fee.category || fee.total}
                 </td>
-                <td className="border border-slate-300 p-3 text-right font-semibold whitespace-pre-line">
+                <td className="border border-slate-300 dark:border-gray-600 p-3 text-right font-semibold whitespace-pre-line dark:text-gray-300">
                   {fee.amount}
                 </td>
               </tr>

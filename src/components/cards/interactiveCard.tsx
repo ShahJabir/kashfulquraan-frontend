@@ -1,5 +1,5 @@
 // Interactive Card Component with Glowing Effects
-'use client';
+"use client";
 import { Course } from "@/types/courses";
 import { GraduationCap } from "lucide-react";
 import { useState, useRef, MouseEvent } from "react";
@@ -15,11 +15,11 @@ export function InteractiveCard({ course }: InteractiveCardProps) {
 
   const handleMouseMove = (e: MouseEvent<HTMLDivElement>) => {
     if (!cardRef.current) return;
-    
+
     const rect = cardRef.current.getBoundingClientRect();
     const x = e.clientX - rect.left;
     const y = e.clientY - rect.top;
-    
+
     setMousePosition({ x, y });
   };
 
@@ -39,8 +39,8 @@ export function InteractiveCard({ course }: InteractiveCardProps) {
       onMouseLeave={handleMouseLeave}
       className="relative group cursor-pointer"
       style={{
-        transform: isHovered ? 'translateY(-8px)' : 'translateY(0)',
-        transition: 'transform 0.3s ease-out',
+        transform: isHovered ? "translateY(-8px)" : "translateY(0)",
+        transition: "transform 0.3s ease-out",
       }}
     >
       {/* Glowing Background Effect */}
@@ -52,9 +52,9 @@ export function InteractiveCard({ course }: InteractiveCardProps) {
             : undefined,
         }}
       />
-      
+
       {/* Card Content */}
-      <div className="relative bg-white rounded-xl shadow-lg p-6 overflow-hidden border border-gray-100">
+      <div className="relative bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 overflow-hidden border border-gray-100 dark:border-gray-700">
         {/* Mouse Tracking Light Effect */}
         <div
           className="absolute pointer-events-none opacity-0 group-hover:opacity-30 transition-opacity duration-300"
@@ -76,7 +76,7 @@ export function InteractiveCard({ course }: InteractiveCardProps) {
                 linear-gradient(rgba(212, 175, 55, 0.1) 1px, transparent 1px),
                 linear-gradient(90deg, rgba(212, 175, 55, 0.1) 1px, transparent 1px)
               `,
-              backgroundSize: '20px 20px',
+              backgroundSize: "20px 20px",
             }}
           />
         </div>
@@ -100,7 +100,7 @@ export function InteractiveCard({ course }: InteractiveCardProps) {
         </div>
 
         {/* Course Title */}
-        <h3 className="text-2xl font-bold text-gray-900 mb-4 font-serif relative z-10 group-hover:text-green-700 transition-colors duration-300">
+        <h3 className="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-4 font-serif relative z-10 group-hover:text-green-700 dark:group-hover:text-green-400 transition-colors duration-300">
           {course.title}
         </h3>
 
@@ -109,7 +109,7 @@ export function InteractiveCard({ course }: InteractiveCardProps) {
           {course.categories.map((category, index) => (
             <span
               key={index}
-              className="px-3 py-1 bg-gradient-to-r from-[#d4af37]/10 to-[#f4d03f]/10 text-green-500 text-sm font-medium rounded-full border border-[#d4af37]/20 group-hover:border-[#d4af37]/40 transition-colors duration-300"
+              className="px-3 py-1 bg-gradient-to-r from-[#d4af37]/10 to-[#f4d03f]/10 dark:from-[#d4af37]/20 dark:to-[#f4d03f]/20 text-green-500 dark:text-green-400 text-sm font-medium rounded-full border border-[#d4af37]/20 dark:border-[#d4af37]/30 group-hover:border-[#d4af37]/40 transition-colors duration-300"
             >
               {category}
             </span>
@@ -118,7 +118,7 @@ export function InteractiveCard({ course }: InteractiveCardProps) {
 
         {/* Course Description */}
         {course.description && (
-          <p className="text-gray-600 text-sm mb-6 leading-relaxed relative z-10">
+          <p className="text-gray-600 dark:text-gray-300 text-sm mb-6 leading-relaxed relative z-10">
             {course.description}
           </p>
         )}

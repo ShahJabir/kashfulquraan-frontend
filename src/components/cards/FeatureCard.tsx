@@ -38,11 +38,11 @@ export function FeatureCard({ card, className = "" }: FeatureCardProps) {
         {/* Content Section */}
         <div className="flex-1 p-6 flex flex-col justify-between">
           <div className="mb-4">
-            <h3 className="text-xl font-semibold text-gray-900 mb-2 group-hover:text-green-500 transition-colors duration-200">
+            <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-100 mb-2 group-hover:text-green-500 dark:group-hover:text-green-400 transition-colors duration-200">
               {card.title}
             </h3>
             {card.description && (
-              <p className="text-gray-600 text-sm leading-relaxed">
+              <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
                 {card.description}
               </p>
             )}
@@ -51,7 +51,7 @@ export function FeatureCard({ card, className = "" }: FeatureCardProps) {
           {/* CTA Button */}
           <Link
             href={card.cta.href}
-            className="inline-flex items-center text-[#62ad25] hover:text-[#15b300] font-medium text-sm group/cta transition-colors duration-200"
+            className="inline-flex items-center text-[#62ad25] dark:text-green-400 hover:text-[#15b300] dark:hover:text-green-300 font-medium text-sm group/cta transition-colors duration-200"
           >
             <span className="mr-2">{card.cta.text}</span>
             <div className="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center group-hover/cta:bg-green-600 transition-colors duration-200">

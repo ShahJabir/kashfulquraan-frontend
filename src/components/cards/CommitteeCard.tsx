@@ -3,12 +3,11 @@ import { InteractiveCardWrapper } from "./InteractiveCardWrapper";
 import { CommitteeCardProps } from "@/types/committee";
 import { Phone } from "lucide-react";
 
-
 export function CommitteeCard({ member }: CommitteeCardProps) {
   return (
     <InteractiveCardWrapper>
       {/* Member Photo */}
-      <div className="relative aspect-[3/4] overflow-hidden">
+      <div className="relative aspect-[3/4] overflow-hidden ">
         <div className="w-full h-full bg-gradient-to-br from-gray-200 to-gray-300 flex items-center justify-center relative z-20">
           {/* Glowing Effect on Photo Area */}
           <div className="absolute inset-0 bg-gradient-to-br from-[#d4af37]/10 to-[#f4d03f]/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
@@ -27,19 +26,19 @@ export function CommitteeCard({ member }: CommitteeCardProps) {
       <div className="p-6">
         {/* Name */}
         <div>
-          <p className="text-sm text-gray-700 font-semibold group-hover:text-[#248D27] transition-colors duration-300">
+          <p className="text-sm text-gray-700 dark:text-gray-200 font-semibold group-hover:text-[#248D27] dark:group-hover:text-green-400 transition-colors duration-300">
             {member.name}
           </p>
         </div>
 
         {/* Role/Subject */}
         <div className="flex items-center gap-2 mb-2">
-          <p className="text-sm text-gray-700 font-medium group-hover:text-[#248D27] transition-colors duration-300">
+          <p className="text-sm text-gray-700 dark:text-gray-300 font-medium group-hover:text-[#248D27] dark:group-hover:text-green-400 transition-colors duration-300">
             {member.role}
           </p>
         </div>
 
-        { /* Placeholder for designation */ }
+        {/* Placeholder for designation */}
         {/* <div className="flex items-center gap-2 mb-2">
           <div className="h-4 bg-gray-200 rounded animate-pulse w-24">
             
@@ -56,11 +55,11 @@ export function CommitteeCard({ member }: CommitteeCardProps) {
 
         {/* Contact Info (if available) */}
         {member.contact && (
-          <div className="space-y-2 pt-4 border-gray-100 group-hover:border-[#288b14]/30 transition-colors duration-300">
+          <div className="space-y-2 pt-4 border-gray-100 dark:border-gray-700 group-hover:border-[#288b14]/30 transition-colors duration-300">
             {member.contact.phone && (
               <div className="flex items-center gap-2">
-                <Phone className="w-4 h-4 text-gray-400 group-hover:text-[#288b14] transition-colors duration-300" />
-                <span className="text-sm text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                <Phone className="w-4 h-4 text-gray-400 dark:text-gray-500 group-hover:text-[#288b14] dark:group-hover:text-green-400 transition-colors duration-300" />
+                <span className="text-sm text-gray-600 dark:text-gray-300 group-hover:text-gray-700 dark:group-hover:text-gray-200 transition-colors duration-300">
                   {member.contact.phone}
                 </span>
               </div>

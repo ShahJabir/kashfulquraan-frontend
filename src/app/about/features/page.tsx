@@ -11,25 +11,25 @@ const FeaturePage = () => {
 
   const features = [
     "মাতৃস্নেহ ও ঘরোয়া পরিবেশে শিক্ষাদান",
-"শরীয়াহ সম্মত পর্দাভিত্তিক কোলাহলমুক্ত পরিবেশ",
-"অভ্যন্তরীন যাবতীয় মহিলা দ্বারা পরিচালিত",
-"অভিজ্ঞ মহিলা পরিচালক দ্বারা তত্ত্ববধায়নের ব্যবস্থা",
-"ইংরেজি, আরবী, বাংলা শিক্ষা ও সুন্দর হাতের লেখা",
-"অডিও-ভিডিও, কন্টেন্ট এর মাধ্যমে শিক্ষা ও পাঠদান",
-"নিয়ন্ত্রিত অনলাইন ইসলামিক কিডস কন্টেন্ট দর্শনের ব্যবস্থা",
-"শরীয়তসম্মত  সুস্থ বিনোদন, খেলাধুলা ও ভ্রমণ",
-"প্রাথমিক স্থাস্থ্য পরীক্ষা চিকিৎসা ও ঔষধের ব্যবস্থা",
-"ডেইলি ডায়েরী মেইনটেইনেন্স ও তথ্যবই সংরক্ষন",
-"মেধা বিকাশে কুইজ ও বিতর্ক প্রতিযোগিতার ব্যবস্থা",
-"বার্ষিক শিক্ষাসফর ও সাংস্কৃতিক অনুষ্ঠান",
-"মত বিনিময় সভা ও অভিভাবক সমাবেশ",
-"সাপ্তাহিক নসীহা ক্লাস ও আমল আখলাক শিক্ষা",
-"অভিজ্ঞ শিক্ষক-শিক্ষামন্ডলী দ্বারা শিক্ষাদান",
-"রাজশাহীর বিশিষ্ট ওলামায়েকেরাম দ্বারা পরিচালিত",
+    "শরীয়াহ সম্মত পর্দাভিত্তিক কোলাহলমুক্ত পরিবেশ",
+    "অভ্যন্তরীন যাবতীয় মহিলা দ্বারা পরিচালিত",
+    "অভিজ্ঞ মহিলা পরিচালক দ্বারা তত্ত্ববধায়নের ব্যবস্থা",
+    "ইংরেজি, আরবী, বাংলা শিক্ষা ও সুন্দর হাতের লেখা",
+    "অডিও-ভিডিও, কন্টেন্ট এর মাধ্যমে শিক্ষা ও পাঠদান",
+    "নিয়ন্ত্রিত অনলাইন ইসলামিক কিডস কন্টেন্ট দর্শনের ব্যবস্থা",
+    "শরীয়তসম্মত  সুস্থ বিনোদন, খেলাধুলা ও ভ্রমণ",
+    "প্রাথমিক স্থাস্থ্য পরীক্ষা চিকিৎসা ও ঔষধের ব্যবস্থা",
+    "ডেইলি ডায়েরী মেইনটেইনেন্স ও তথ্যবই সংরক্ষন",
+    "মেধা বিকাশে কুইজ ও বিতর্ক প্রতিযোগিতার ব্যবস্থা",
+    "বার্ষিক শিক্ষাসফর ও সাংস্কৃতিক অনুষ্ঠান",
+    "মত বিনিময় সভা ও অভিভাবক সমাবেশ",
+    "সাপ্তাহিক নসীহা ক্লাস ও আমল আখলাক শিক্ষা",
+    "অভিজ্ঞ শিক্ষক-শিক্ষামন্ডলী দ্বারা শিক্ষাদান",
+    "রাজশাহীর বিশিষ্ট ওলামায়েকেরাম দ্বারা পরিচালিত",
   ];
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
       <div className="">
         <Breadcrumb items={breadcrumbItems} />
 
@@ -41,7 +41,7 @@ const FeaturePage = () => {
             </h2>
             <div className="h-1 bg-gradient-to-r from-[#62ad25] to-[#15b300] rounded-full mx-auto w-32"></div>
           </div>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto mt-6 leading-relaxed">
+          <p className="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto mt-6 leading-relaxed">
             কাশফুল কুরআন মাদ্রাসায় আগামী শিক্ষাবর্ষ ভর্তির জন্য আবেদন করুন
           </p>
         </div>
@@ -49,7 +49,7 @@ const FeaturePage = () => {
         <div className="max-w-7xl mx-auto pb-12 space-y-5 px-4">
           {/* নগদীকুল বালিকা মাদ্রাসার বৈশিষ্ট্য Section */}
           <InteractiveCardWrapper>
-            <div className="bg-white/70 backdrop-blur-sm border border-white/20 rounded-2xl p-8 md:p-12 shadow-xl relative overflow-hidden">
+            <div className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm border border-white/20 dark:border-gray-700/20 rounded-2xl p-8 md:p-12 shadow-xl relative overflow-hidden">
               {/* Background Pattern */}
               <div className="absolute inset-0 opacity-5">
                 <div
@@ -87,8 +87,8 @@ const FeaturePage = () => {
               <div className="grid md:grid-cols-2 gap-4 relative z-10">
                 {features.map((feature, index) => (
                   <div key={index} className="flex items-start gap-3">
-                    <CheckCircle className="w-5 h-5 text-green-600 flex-shrink-0 mt-1" />
-                    <p className="text-base md:text-lg text-slate-700 leading-relaxed">
+                    <CheckCircle className="w-5 h-5 text-green-600 dark:text-green-400 flex-shrink-0 mt-1" />
+                    <p className="text-base md:text-lg text-slate-700 dark:text-gray-300 leading-relaxed">
                       {feature}
                     </p>
                   </div>

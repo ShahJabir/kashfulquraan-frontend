@@ -38,7 +38,7 @@ const AdmissionRulesPage = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
       <div className="">
         <Breadcrumb items={breadcrumbItems} />
 
@@ -59,7 +59,7 @@ const AdmissionRulesPage = () => {
         <div className="max-w-7xl mx-auto pb-12 px-4 space-y-8">
           {/* Main Admission Rules Section */}
           <InteractiveCardWrapper>
-            <div className="bg-white/70 backdrop-blur-sm border border-white/20 rounded-2xl p-8 md:p-12 shadow-xl relative overflow-hidden">
+            <div className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm border border-white/20 dark:border-gray-700/20 rounded-2xl p-8 md:p-12 shadow-xl relative overflow-hidden">
               {/* Background Pattern */}
               <div className="absolute inset-0 opacity-5">
                 <div
@@ -97,8 +97,8 @@ const AdmissionRulesPage = () => {
               <div className="space-y-6 relative z-10">
                 {admissionRules.map((rule, index) => (
                   <div key={index} className="flex items-start gap-4">
-                    <CheckCircle className="w-6 h-6 text-green-600 flex-shrink-0 mt-1" />
-                    <p className="text-base md:text-lg text-slate-700 leading-relaxed">
+                    <CheckCircle className="w-6 h-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-1" />
+                    <p className="text-base md:text-lg text-slate-700 dark:text-gray-300 leading-relaxed">
                       {rule}
                     </p>
                   </div>
@@ -116,8 +116,10 @@ const AdmissionRulesPage = () => {
                 <div className="space-y-4 ml-8">
                   {applicationProcess.map((item, index) => (
                     <div key={index} className="flex items-start gap-3">
-                      <span className="text-green-600 text-xl">●</span>
-                      <p className="text-base md:text-lg text-slate-700 leading-relaxed">
+                      <span className="text-green-600 dark:text-green-400 text-xl">
+                        ●
+                      </span>
+                      <p className="text-base md:text-lg text-slate-700 dark:text-gray-300 leading-relaxed">
                         {item}
                       </p>
                     </div>
@@ -129,8 +131,8 @@ const AdmissionRulesPage = () => {
               <div className="mt-10 space-y-6 relative z-10">
                 {additionalRules.map((rule, index) => (
                   <div key={index} className="flex items-start gap-4">
-                    <CheckCircle className="w-6 h-6 text-green-600 flex-shrink-0 mt-1" />
-                    <p className="text-base md:text-lg text-slate-700 leading-relaxed">
+                    <CheckCircle className="w-6 h-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-1" />
+                    <p className="text-base md:text-lg text-slate-700 dark:text-gray-300 leading-relaxed">
                       {rule}
                     </p>
                   </div>
@@ -139,13 +141,16 @@ const AdmissionRulesPage = () => {
 
               {/* Contact Section */}
               <div className="mt-10 relative z-10">
-                <div className="bg-gradient-to-r from-green-600 to-green-700 rounded-lg p-6">
+                <div className="bg-gradient-to-r from-green-600 to-green-700 dark:from-green-700 dark:to-green-800 rounded-lg p-6">
                   <h4 className="text-xl md:text-2xl font-bold text-white text-center mb-4">
                     ছাত্রীদের সাথে যোগাযোগ নম্বর (আসর থেকে মাগরিবের পর্যন্ত):
                   </h4>
                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
                     {phoneNumbers.map((number, index) => (
-                      <div key={index} className="flex items-center justify-center gap-2 bg-white/20 backdrop-blur-sm rounded-lg p-3">
+                      <div
+                        key={index}
+                        className="flex items-center justify-center gap-2 bg-white/20 dark:bg-white/10 backdrop-blur-sm rounded-lg p-3"
+                      >
                         <Phone className="w-5 h-5 text-white" />
                         <span className="text-white font-semibold text-lg">
                           {number}

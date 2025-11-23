@@ -87,7 +87,7 @@ const SignUpPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden">
+    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-800 relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div
@@ -137,7 +137,7 @@ const SignUpPage = () => {
               </h1>
               <div className="h-1 bg-gradient-to-r from-[#056608] to-[#52C755] rounded-full mx-auto w-20"></div>
             </div>
-            <p className="text-gray-600 mt-4 text-lg">
+            <p className="text-gray-600 dark:text-gray-300 mt-4 text-lg">
               নতুন অ্যাকাউন্ট তৈরি করুন
             </p>
           </div>
@@ -146,10 +146,10 @@ const SignUpPage = () => {
           <InteractiveCardWrapper>
             <div className="p-8">
               <div className="text-center mb-6">
-                <h2 className="text-2xl font-bold text-gray-900 mb-2">
+                <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-2">
                   নিবন্ধন করুন
                 </h2>
-                <p className="text-gray-600">
+                <p className="text-gray-600 dark:text-gray-300">
                   আমাদের সাথে যুক্ত হয়ে শিক্ষার যাত্রা শুরু করুন
                 </p>
               </div>
@@ -159,13 +159,13 @@ const SignUpPage = () => {
                 <div>
                   <label
                     htmlFor="fullName"
-                    className="block text-sm font-medium text-gray-700 mb-2"
+                    className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2"
                   >
                     পূর্ণ নাম *
                   </label>
                   <div className="relative">
                     <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-                      <User className="h-5 w-5 text-gray-400" />
+                      <User className="h-5 w-5 text-gray-400 dark:text-gray-500" />
                     </div>
                     <input
                       type="text"
@@ -173,7 +173,7 @@ const SignUpPage = () => {
                       name="fullName"
                       value={formData.fullName}
                       onChange={handleInputChange}
-                      className="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#49d437] focus:border-[#37d437] transition-colors duration-200 bg-white/50 backdrop-blur-sm"
+                      className="block w-full pl-10 pr-3 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#49d437] focus:border-[#37d437] transition-colors duration-200 bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm dark:text-gray-200"
                       placeholder="আপনার পূর্ণ নাম লিখুন"
                       required
                     />
@@ -198,7 +198,7 @@ const SignUpPage = () => {
                       name="email"
                       value={formData.email}
                       onChange={handleInputChange}
-                      className="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 backdrop-blur-sm"
+                      className="block w-full pl-10 pr-3 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm dark:text-gray-200"
                       placeholder="আপনার ইমেইল ঠিকানা লিখুন"
                       required
                     />
@@ -223,7 +223,7 @@ const SignUpPage = () => {
                       name="phone"
                       value={formData.phone}
                       onChange={handleInputChange}
-                      className="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 backdrop-blur-sm"
+                      className="block w-full pl-10 pr-3 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm dark:text-gray-200"
                       placeholder="+880 1234567890"
                     />
                   </div>
@@ -247,7 +247,7 @@ const SignUpPage = () => {
                       name="dateOfBirth"
                       value={formData.dateOfBirth}
                       onChange={handleInputChange}
-                      className="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 backdrop-blur-sm"
+                      className="block w-full pl-10 pr-3 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm dark:text-gray-200"
                     />
                   </div>
                 </div>
@@ -270,7 +270,7 @@ const SignUpPage = () => {
                       value={formData.address}
                       onChange={handleInputChange}
                       rows={3}
-                      className="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 backdrop-blur-sm resize-none"
+                      className="block w-full pl-10 pr-3 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm resize-none dark:text-gray-200"
                       placeholder="আপনার বর্তমান ঠিকানা লিখুন"
                     />
                   </div>
@@ -294,7 +294,7 @@ const SignUpPage = () => {
                       name="password"
                       value={formData.password}
                       onChange={handleInputChange}
-                      className="block w-full pl-10 pr-10 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 backdrop-blur-sm"
+                      className="block w-full pl-10 pr-10 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm dark:text-gray-200"
                       placeholder="শক্তিশালী পাসওয়ার্ড তৈরি করুন"
                       required
                     />
@@ -313,7 +313,9 @@ const SignUpPage = () => {
                   {formData.password && (
                     <div className="mt-2">
                       <div className="flex items-center justify-between text-xs">
-                        <span className="text-gray-500">পাসওয়ার্ড শক্তি:</span>
+                        <span className="text-gray-500 dark:text-gray-400">
+                          পাসওয়ার্ড শক্তি:
+                        </span>
                         <span className={getPasswordStrengthText().color}>
                           {getPasswordStrengthText().text}
                         </span>
@@ -354,7 +356,7 @@ const SignUpPage = () => {
                       name="confirmPassword"
                       value={formData.confirmPassword}
                       onChange={handleInputChange}
-                      className="block w-full pl-10 pr-10 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 backdrop-blur-sm"
+                      className="block w-full pl-10 pr-10 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm dark:text-gray-200"
                       placeholder="পাসওয়ার্ড আবার লিখুন"
                       required
                     />
@@ -400,7 +402,7 @@ const SignUpPage = () => {
                     />
                     <label
                       htmlFor="agreeToTerms"
-                      className="ml-2 block text-sm text-gray-700"
+                      className="ml-2 block text-sm text-gray-700 dark:text-gray-300"
                     >
                       আমি{" "}
                       <Link
@@ -449,16 +451,18 @@ const SignUpPage = () => {
                 {/* Divider */}
                 <div className="relative my-6">
                   <div className="absolute inset-0 flex items-center">
-                    <div className="w-full border-t border-gray-300"></div>
+                    <div className="w-full border-t border-gray-300 dark:border-gray-600"></div>
                   </div>
                   <div className="relative flex justify-center text-sm">
-                    <span className="px-2 bg-white text-gray-500">অথবা</span>
+                    <span className="px-2 bg-white dark:bg-gray-800 text-gray-500 dark:text-gray-400">
+                      অথবা
+                    </span>
                   </div>
                 </div>
 
                 {/* Login Link */}
                 <div className="text-center">
-                  <p className="text-sm text-gray-600">
+                  <p className="text-sm text-gray-600 dark:text-gray-400">
                     ইতিমধ্যে অ্যাকাউন্ট আছে?{" "}
                     <Link
                       href="/login"
@@ -476,7 +480,7 @@ const SignUpPage = () => {
           <div className="text-center mt-8">
             <Link
               href="/"
-              className="inline-flex items-center text-gray-600 hover:text-[#52C755] transition-colors duration-200"
+              className="inline-flex items-center text-gray-600 dark:text-gray-400 hover:text-[#52C755] dark:hover:text-green-400 transition-colors duration-200"
             >
               ← মূল পাতায় ফিরে যান
             </Link>

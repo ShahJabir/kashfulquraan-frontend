@@ -74,7 +74,7 @@ function Articles() {
 
   return (
     <section
-      className="py-4 px-6 md:px-16 relative overflow-hidden"
+      className="py-4 px-6 md:px-16 relative overflow-hidden dark:bg-gray-900"
       style={{
         backgroundImage: `url('/islamic-pattern.svg')`,
         backgroundRepeat: "repeat",
@@ -83,7 +83,7 @@ function Articles() {
       }}
     >
       {/* Overlay for better text readability */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#e8dcc0]/90 to-[#f2e9d3]/90"></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-[#e8dcc0]/90 to-[#f2e9d3]/90 dark:from-gray-900/90 dark:to-gray-800/90"></div>
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div
@@ -101,12 +101,12 @@ function Articles() {
         {/* Section Header */}
         <div className="text-center mb-12">
           <div className="inline-block">
-            <h2 className="text-2xl md:text-5xl font-bold mb-1 pt-3 font-serif bg-gradient-to-r from-[#62ad25] to-[#15b300] bg-clip-text text-transparent">
+            <h2 className="text-2xl md:text-5xl font-bold mb-1 pt-3 font-serif bg-gradient-to-r from-custom-green-light to-custom-green-dark bg-clip-text text-transparent">
               সংবাদ ও প্রতিবেদন
             </h2>
-            <div className="h-1 bg-gradient-to-r from-[#62ad25] to-[#15b300] rounded-full mx-auto w-32"></div>
+            <div className="h-1 bg-gradient-to-r from-custom-green-light to-custom-green-dark rounded-full mx-auto w-32"></div>
           </div>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto mt-6 leading-relaxed">
+          <p className="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto mt-6 leading-relaxed">
             আমাদের প্রতিষ্ঠানের সর্বশেষ সংবাদ ও কার্যক্রমসমূহ
           </p>
         </div>
@@ -118,10 +118,10 @@ function Articles() {
               <div
                 key={article.id}
                 onClick={() => handleArticleClick(article)}
-                className={`bg-white/70 backdrop-blur-sm border rounded-2xl p-4 hover:shadow-lg transition-all duration-300 hover:scale-[1.02] group cursor-pointer ${
+                className={`bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm border rounded-2xl p-4 hover:shadow-lg transition-all duration-300 hover:scale-[1.02] group cursor-pointer ${
                   selectedArticle.id === article.id
-                    ? "border-[#62ad25] bg-[#62ad25]/10 shadow-lg scale-[1.02]"
-                    : "border-white/20"
+                    ? "border-[#62ad25] bg-[#62ad25]/10 dark:bg-[#62ad25]/20 shadow-lg scale-[1.02]"
+                    : "border-white/20 dark:border-gray-700/40"
                 }`}
               >
                 <div className="flex gap-4">
@@ -181,7 +181,7 @@ function Articles() {
             ))}
 
             {/* More Button */}
-            <Button className="w-full flex items-center justify-center gap-2 py-3 text-green-500 hover:text-green-700 transition-colors duration-300 group bg-white/70 hover:bg-white/70 ">
+            <Button className="w-full flex items-center justify-center gap-2 py-3 text-green-500 dark:text-green-400 hover:text-green-700 dark:hover:text-green-300 transition-colors duration-300 group bg-white/70 dark:bg-gray-800/70 hover:bg-white/70 dark:hover:bg-gray-800/70 ">
               <MoreHorizontal className="w-4 h-4" />
               <span className="text-sm font-medium">More</span>
             </Button>

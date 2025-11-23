@@ -11,9 +11,9 @@ const committeeMembers: CommitteeMember[] = [
     experience: "৭ বছর",
     photo: "/chairman.jpg",
     designation: "অধ্যক্ষ",
-    contact: { phone: "01712502223", email: "" }
+    contact: { phone: "01712502223", email: "" },
   },
-    {
+  {
     id: "2",
     name: "আবদুল ওয়াহাব",
     role: "সদস্য",
@@ -21,7 +21,7 @@ const committeeMembers: CommitteeMember[] = [
     experience: "৩ বছর",
     photo: "/abdul_ohab.png",
     designation: "অধ্যক্ষ",
-    contact: { phone: "01300412131", email: "abdul@example.com" }
+    contact: { phone: "01300412131", email: "abdul@example.com" },
   },
   {
     id: "3",
@@ -31,9 +31,9 @@ const committeeMembers: CommitteeMember[] = [
     experience: "২০ বছর",
     photo: "/abdul hai.jpg",
     designation: "অধ্যক্ষ",
-    contact: { phone: "01303157537", email: "abdul@example.com" }
+    contact: { phone: "01303157537", email: "abdul@example.com" },
   },
-    {
+  {
     id: "4",
     name: "শাহনাজ পারভিন",
     role: "ভাইস চেয়ারম্যান",
@@ -41,7 +41,7 @@ const committeeMembers: CommitteeMember[] = [
     experience: "৩ বছর",
     photo: "/Female_Placeholder.jpg",
     designation: "অধ্যক্ষ",
-    contact: { phone: "01778004290", email: "abdul@example.com" }
+    contact: { phone: "01778004290", email: "abdul@example.com" },
   },
   {
     id: "5",
@@ -51,13 +51,13 @@ const committeeMembers: CommitteeMember[] = [
     experience: "৩ বছর",
     photo: "/Female_Placeholder.jpg",
     designation: "অধ্যক্ষ",
-    contact: { phone: "01720560509", email: "abdul@example.com" }
+    contact: { phone: "01720560509", email: "abdul@example.com" },
   },
 ];
 
 export default function Committee() {
   return (
-    <section className="py-6 px-6 md:px-16 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden">
+    <section className="py-6 px-6 md:px-16 bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-900 relative overflow-hidden">
       <div className="absolute inset-0 opacity-5">
         <div
           className="w-full h-full"
@@ -79,7 +79,10 @@ export default function Committee() {
               className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]"
             >
               {committeeMembers.map((member) => (
-                <div key={member.id} className="min-w-full snap-center flex-shrink-0">
+                <div
+                  key={member.id}
+                  className="min-w-full snap-center flex-shrink-0"
+                >
                   <CommitteeCard member={member} />
                 </div>
               ))}
