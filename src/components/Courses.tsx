@@ -90,10 +90,10 @@ export default function Courses() {
         {/* Section Header */}
         <div className="text-center mb-12">
           <div className="inline-block">
-            <h2 className="text-2xl md:text-5xl font-bold mb-1 pt-3 font-serif bg-gradient-to-r from-[#62ad25] to-[#15b300] bg-clip-text text-transparent">
+            <h2 className="text-2xl md:text-5xl font-bold mb-1 pt-3 font-serif bg-gradient-to-r from-custom-green-light to-custom-green-dark bg-clip-text text-transparent">
               বিভাগ
             </h2>
-            <div className="h-1 bg-gradient-to-r from-[#62ad25] to-[#15b300] rounded-full mx-auto w-20"></div>
+            <div className="h-1 bg-gradient-to-r from-custom-green-light to-custom-green-dark rounded-full mx-auto w-20"></div>
           </div>
           <p className="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto mt-6 leading-relaxed">
             আমাদের প্রতিষ্ঠানে বিভিন্ন স্তরের ইসলামী শিক্ষার বিভাগসমূহ
@@ -109,7 +109,7 @@ export default function Courses() {
                 className="absolute right-4 z-20 w-18 h-18 bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm border border-[#62ad25]/20 dark:border-[#62ad25]/40 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] hover:text-white hover:scale-130 shadow-lg group/btn"
                 onClick={() => handleCourseClick(course.slug)}
               >
-                <ArrowUpRight className="w-15 h-15 text-[#69d35b] group-hover/btn:text-white transition-colors duration-300" />
+                <ArrowUpRight className="w-15 h-15 text-custom-green-light group-hover/btn:text-white transition-colors duration-300" />
               </button>
 
               {/* MaskedDiv with Course Image */}
@@ -133,10 +133,10 @@ export default function Courses() {
               {/* Course Content */}
               <div className="absolute bottom-4 z-10">
                 <div className="p-4 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
-                  <h3 className="text-lg font-bold text-green-400 dark:text-green-300 mb-2 line-clamp-1">
+                  <h3 className="text-lg font-bold text-custom-green-light dark:text-custom-green-dark mb-2 line-clamp-1">
                     {course.title}
                   </h3>
-                  <p className="text-sm text-slate-600 dark:text-slate-300 mb-3 line-clamp-2">
+                  <p className="text-sm text-slate-600 dark:text-slate-700 mb-3 line-clamp-2">
                     {course.description}
                   </p>
 

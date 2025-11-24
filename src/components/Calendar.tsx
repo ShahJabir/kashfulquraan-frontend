@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { sampleEvents, EventType } from "@/data/events";
+import Link from "next/link";
 
 interface CalendarProps {
   events?: EventType[];
@@ -363,23 +364,24 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                 <div className="h-full overflow-y-auto space-y-3 pr-2">
                   {filteredEvents.length > 0 ? (
                     filteredEvents.map((event) => (
-                      <div
+                      <Link
                         key={event.id}
+                        href={`/event/${event.id}`}
                         className={`
-                        p-3 rounded-lg border-l-4 transition-colors
+                        block p-3 rounded-lg border-l-4 transition-all hover:shadow-md cursor-pointer
                         ${
                           event.type === "urgent"
-                            ? "bg-red-50 dark:bg-red-900/20 border-red-500"
+                            ? "bg-red-50 dark:bg-red-900/20 border-red-500 hover:bg-red-100 dark:hover:bg-red-900/30"
                             : ""
                         }
                         ${
                           event.type === "warning"
-                            ? "bg-orange-50 dark:bg-orange-900/20 border-orange-500"
+                            ? "bg-orange-50 dark:bg-orange-900/20 border-orange-500 hover:bg-orange-100 dark:hover:bg-orange-900/30"
                             : ""
                         }
                         ${
                           event.type === "event"
-                            ? "bg-green-50 dark:bg-green-900/20 border-green-500"
+                            ? "bg-green-50 dark:bg-green-900/20 border-green-500 hover:bg-green-100 dark:hover:bg-green-900/30"
                             : ""
                         }
                       `}
@@ -408,7 +410,7 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                             </p>
                           </div>
                         </div>
-                      </div>
+                      </Link>
                     ))
                   ) : (
                     <p className="text-gray-500 dark:text-gray-400 text-sm text-center py-4">
