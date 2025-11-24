@@ -63,7 +63,7 @@ const StaffPage = () => {
       },
     ];
   return (
-    <div>
+    <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
       <Breadcrumb items={breadcrumbItems} />
       <div className="text-center mb-6">
         <div className="inline-block">

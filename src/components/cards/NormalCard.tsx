@@ -26,9 +26,9 @@ const headerColorClasses = {
 };
 
 const patternIntensityClasses = {
-  light: "from-white/80 to-white/60",
-  medium: "from-white/60 to-white/40",
-  strong: "from-white/40 to-white/20",
+  light: "from-white/80 to-white/60 dark:from-gray-900/80 dark:to-gray-900/60",
+  medium: "from-white/60 to-white/40 dark:from-gray-900/60 dark:to-gray-900/40",
+  strong: "from-white/40 to-white/20 dark:from-gray-900/40 dark:to-gray-900/20",
 };
 
 export const NormalCard: React.FC<NormalCardProps> = ({
@@ -53,7 +53,7 @@ export const NormalCard: React.FC<NormalCardProps> = ({
   return (
     <Card
       className={cn(
-        "relative overflow-hidden",
+        "relative overflow-hidden dark:bg-gray-800 dark:border-gray-700",
         className
       )}
       style={cardStyle}
@@ -85,7 +85,9 @@ export const NormalCard: React.FC<NormalCardProps> = ({
       </CardHeader>
 
       {/* Content */}
-      <CardContent className="p-6 relative z-10">{children}</CardContent>
+      <CardContent className="p-6 relative z-10 dark:text-gray-200">
+        {children}
+      </CardContent>
     </Card>
   );
 };

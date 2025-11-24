@@ -21,7 +21,7 @@ const AdmissionCancelPage = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
       <div className="">
         <Breadcrumb items={breadcrumbItems} />
 
@@ -33,7 +33,7 @@ const AdmissionCancelPage = () => {
             </h2>
             <div className="h-1 bg-gradient-to-r from-[#62ad25] to-[#15b300] rounded-full mx-auto w-32"></div>
           </div>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto mt-6 leading-relaxed">
+          <p className="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto mt-6 leading-relaxed">
             ভর্তি বাতিলের নিয়ম ও শর্তাবলী
           </p>
         </div>
@@ -41,7 +41,7 @@ const AdmissionCancelPage = () => {
         <div className="max-w-7xl mx-auto pb-12 px-4">
           {/* Admission Cancel Rules Section */}
           <InteractiveCardWrapper>
-            <div className="bg-white/70 backdrop-blur-sm border border-white/20 rounded-2xl p-8 md:p-12 shadow-xl relative overflow-hidden">
+            <div className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm border border-white/20 dark:border-gray-700/20 rounded-2xl p-8 md:p-12 shadow-xl relative overflow-hidden">
               {/* Background Pattern */}
               <div className="absolute inset-0 opacity-5">
                 <div
@@ -79,8 +79,8 @@ const AdmissionCancelPage = () => {
               <div className="space-y-6 relative z-10">
                 {admissionCancelRules.map((rule, index) => (
                   <div key={index} className="flex items-start gap-4">
-                    <CheckCircle className="w-6 h-6 text-green-600 flex-shrink-0 mt-1" />
-                    <p className="text-base md:text-lg text-slate-700 leading-relaxed">
+                    <CheckCircle className="w-6 h-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-1" />
+                    <p className="text-base md:text-lg text-slate-700 dark:text-gray-300 leading-relaxed">
                       {rule}
                     </p>
                   </div>

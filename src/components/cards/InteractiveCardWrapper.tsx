@@ -55,7 +55,7 @@ export function InteractiveCardWrapper({
       />
 
       {/* Card Content */}
-      <div className="relative bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100">
+      <div className="relative bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden border border-gray-100 dark:border-gray-700">
         {/* Mouse Tracking Light Effect */}
         <div
           className="absolute pointer-events-none opacity-0 group-hover:opacity-30 transition-opacity duration-300 z-10"

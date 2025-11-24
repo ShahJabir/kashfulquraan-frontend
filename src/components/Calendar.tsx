@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { sampleEvents, EventType } from "@/data/events";
+import Link from "next/link";
 
 interface CalendarProps {
   events?: EventType[];
@@ -135,32 +136,32 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
   const dayNames = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
       {/* Calendar Content */}
       <section className="py-16 px-6 md:px-16">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             {/* Calendar Section */}
             <div className="lg:col-span-2">
-              <div className="bg-white rounded-xl shadow-lg p-6">
+              <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6">
                 {/* Calendar Header */}
                 <div className="flex items-center justify-between mb-6">
-                  <h2 className="text-2xl font-bold text-gray-900">
+                  <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">
                     {monthNames[currentDate.getMonth()]}{" "}
                     {currentDate.getFullYear()}
                   </h2>
                   <div className="flex items-center gap-2">
                     <button
                       onClick={goToPreviousMonth}
-                      className="p-2 hover:bg-gray-100 rounded-full transition-colors"
+                      className="p-2 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors"
                     >
-                      <ChevronLeft className="w-5 h-5 text-gray-600" />
+                      <ChevronLeft className="w-5 h-5 text-gray-600 dark:text-gray-300" />
                     </button>
                     <button
                       onClick={goToNextMonth}
-                      className="p-2 hover:bg-gray-100 rounded-full transition-colors"
+                      className="p-2 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors"
                     >
-                      <ChevronRight className="w-5 h-5 text-gray-600" />
+                      <ChevronRight className="w-5 h-5 text-gray-600 dark:text-gray-300" />
                     </button>
                   </div>
                 </div>
@@ -170,7 +171,7 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                   {dayNames.map((day) => (
                     <div
                       key={day}
-                      className="p-3 text-center text-sm font-medium text-gray-500"
+                      className="p-3 text-center text-sm font-medium text-gray-500 dark:text-gray-400"
                     >
                       {day}
                     </div>
@@ -203,22 +204,26 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                           handleDateClick(day.date, day.isCurrentMonth)
                         }
                         className={`
-                        relative p-3 min-h-[80px] border border-gray-100 transition-colors cursor-pointer
+                        relative p-3 min-h-[80px] border border-gray-100 dark:border-gray-700 transition-colors cursor-pointer
                         ${
                           day.isCurrentMonth
                             ? isSelected
-                              ? "bg-blue-100 border-blue-300"
-                              : "hover:bg-gray-50"
-                            : "text-gray-300"
+                              ? "bg-blue-100 dark:bg-blue-900/30 border-blue-300 dark:border-blue-600"
+                              : "hover:bg-gray-50 dark:hover:bg-gray-700"
+                            : "text-gray-300 dark:text-gray-600"
                         }
-                        ${!day.isCurrentMonth ? "bg-gray-50" : "bg-white"}
+                        ${
+                          !day.isCurrentMonth
+                            ? "bg-gray-50 dark:bg-gray-800/50"
+                            : "bg-white dark:bg-gray-800"
+                        }
                       `}
                       >
                         <span
                           className={`text-sm font-medium ${
                             day.isCurrentMonth
-                              ? "text-gray-900"
-                              : "text-gray-400"
+                              ? "text-gray-900 dark:text-gray-100"
+                              : "text-gray-400 dark:text-gray-600"
                           }`}
                         >
                           {day.date}
@@ -256,7 +261,7 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
             {/* Events Sidebar */}
             <div className="space-y-6">
               {/* Filter Buttons */}
-              <div className="bg-white rounded-xl shadow-lg p-6">
+              <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6">
                 <div className="flex flex-wrap gap-2">
                   <button
                     onClick={() => {
@@ -267,8 +272,8 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                     px-4 py-2 rounded-full text-sm font-medium transition-colors
                     ${
                       selectedFilter === "all"
-                        ? "bg-gray-900 text-white"
-                        : "bg-gray-100 text-gray-700 hover:bg-gray-200"
+                        ? "bg-gray-900 dark:bg-gray-700 text-white"
+                        : "bg-gray-100 dark:bg-gray-700/50 text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-600"
                     }
                   `}
                   >
@@ -284,7 +289,7 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                     ${
                       selectedFilter === "urgent"
                         ? "bg-red-500 text-white"
-                        : "bg-red-100 text-red-700 hover:bg-red-200"
+                        : "bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-300 hover:bg-red-200 dark:hover:bg-red-900/50"
                     }
                   `}
                   >
@@ -300,7 +305,7 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                     ${
                       selectedFilter === "warning"
                         ? "bg-orange-500 text-white"
-                        : "bg-orange-100 text-orange-700 hover:bg-orange-200"
+                        : "bg-orange-100 dark:bg-orange-900/30 text-orange-700 dark:text-orange-300 hover:bg-orange-200 dark:hover:bg-orange-900/50"
                     }
                   `}
                   >
@@ -316,7 +321,7 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                     ${
                       selectedFilter === "event"
                         ? "bg-green-500 text-white"
-                        : "bg-green-100 text-green-700 hover:bg-green-200"
+                        : "bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-300 hover:bg-green-200 dark:hover:bg-green-900/50"
                     }
                   `}
                   >
@@ -326,18 +331,18 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
               </div>
 
               {/* Events List */}
-              <div className="bg-white rounded-xl shadow-lg p-6">
+              <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6">
                 <div className="flex items-center justify-between mb-4">
-                  <h3 className="text-lg font-semibold text-gray-900">
+                  <h3 className="text-lg font-semibold text-gray-900 dark:text-gray-100">
                     Notice board
                   </h3>
                 </div>
 
                 {/* Date Filter Indicator */}
                 {selectedDate && (
-                  <div className="mb-4 p-3 bg-blue-50 border border-blue-200 rounded-lg">
+                  <div className="mb-4 p-3 bg-blue-50 dark:bg-blue-900/30 border border-blue-200 dark:border-blue-700 rounded-lg">
                     <div className="flex items-center justify-between">
-                      <p className="text-sm text-blue-800 font-medium">
+                      <p className="text-sm text-blue-800 dark:text-blue-200 font-medium">
                         Showing events for:{" "}
                         {new Date(selectedDate).toLocaleDateString("en-US", {
                           year: "numeric",
@@ -347,7 +352,7 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                       </p>
                       <button
                         onClick={() => setSelectedDate(null)}
-                        className="text-blue-600 hover:text-blue-800 text-sm underline"
+                        className="text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 text-sm underline"
                       >
                         Clear
                       </button>
@@ -359,23 +364,24 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                 <div className="h-full overflow-y-auto space-y-3 pr-2">
                   {filteredEvents.length > 0 ? (
                     filteredEvents.map((event) => (
-                      <div
+                      <Link
                         key={event.id}
+                        href={`/event/${event.id}`}
                         className={`
-                        p-3 rounded-lg border-l-4 transition-colors
+                        block p-3 rounded-lg border-l-4 transition-all hover:shadow-md cursor-pointer
                         ${
                           event.type === "urgent"
-                            ? "bg-red-50 border-red-500"
+                            ? "bg-red-50 dark:bg-red-900/20 border-red-500 hover:bg-red-100 dark:hover:bg-red-900/30"
                             : ""
                         }
                         ${
                           event.type === "warning"
-                            ? "bg-orange-50 border-orange-500"
+                            ? "bg-orange-50 dark:bg-orange-900/20 border-orange-500 hover:bg-orange-100 dark:hover:bg-orange-900/30"
                             : ""
                         }
                         ${
                           event.type === "event"
-                            ? "bg-green-50 border-green-500"
+                            ? "bg-green-50 dark:bg-green-900/20 border-green-500 hover:bg-green-100 dark:hover:bg-green-900/30"
                             : ""
                         }
                       `}
@@ -396,18 +402,18 @@ const Calendar = ({ events = sampleEvents }: CalendarProps) => {
                               : "📅"}
                           </div>
                           <div className="flex-1">
-                            <p className="text-sm font-medium text-gray-900">
+                            <p className="text-sm font-medium text-gray-900 dark:text-gray-100">
                               {event.title}
                             </p>
-                            <p className="text-xs text-gray-500 mt-1">
+                            <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">
                               {new Date(event.date).toLocaleDateString("bn-BD")}
                             </p>
                           </div>
                         </div>
-                      </div>
+                      </Link>
                     ))
                   ) : (
-                    <p className="text-gray-500 text-sm text-center py-4">
+                    <p className="text-gray-500 dark:text-gray-400 text-sm text-center py-4">
                       No events found for the selected filter.
                     </p>
                   )}

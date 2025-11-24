@@ -27,7 +27,7 @@ const LoginPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden">
+    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-800 relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div
@@ -77,17 +77,21 @@ const LoginPage = () => {
               </h1>
               <div className="h-1 bg-gradient-to-r from-[#056608] to-[#52C755] rounded-full mx-auto w-20"></div>
             </div>
-            <p className="text-gray-600 mt-4 text-lg">স্বাগতম | Welcome Back</p>
+            <p className="text-gray-600 dark:text-gray-300 mt-4 text-lg">
+              স্বাগতম | Welcome Back
+            </p>
           </div>
 
           {/* Login Card */}
           <InteractiveCardWrapper>
             <div className="p-8">
               <div className="text-center mb-6">
-                <h2 className="text-2xl font-bold text-gray-900 mb-2">
+                <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-2">
                   লগইন করুন
                 </h2>
-                <p className="text-gray-600">আপনার অ্যাকাউন্টে প্রবেশ করুন</p>
+                <p className="text-gray-600 dark:text-gray-300">
+                  আপনার অ্যাকাউন্টে প্রবেশ করুন
+                </p>
               </div>
 
               <form onSubmit={handleSubmit} className="space-y-6">
@@ -95,7 +99,7 @@ const LoginPage = () => {
                 <div>
                   <label
                     htmlFor="email"
-                    className="block text-sm font-medium text-gray-700 mb-2"
+                    className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2"
                   >
                     ইমেইল বা ব্যবহারকারীর নাম
                   </label>
@@ -109,7 +113,7 @@ const LoginPage = () => {
                       name="email"
                       value={formData.email}
                       onChange={handleInputChange}
-                      className="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 backdrop-blur-sm"
+                      className="block w-full pl-10 pr-3 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm dark:text-gray-200"
                       placeholder="আপনার ইমেইল লিখুন"
                       required
                     />
@@ -134,7 +138,7 @@ const LoginPage = () => {
                       name="password"
                       value={formData.password}
                       onChange={handleInputChange}
-                      className="block w-full pl-10 pr-10 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 backdrop-blur-sm"
+                      className="block w-full pl-10 pr-10 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#52C755] focus:border-[#52C755] transition-colors duration-200 bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm dark:text-gray-200"
                       placeholder="আপনার পাসওয়ার্ড লিখুন"
                       required
                     />
@@ -165,7 +169,7 @@ const LoginPage = () => {
                     />
                     <label
                       htmlFor="rememberMe"
-                      className="ml-2 block text-sm text-gray-700"
+                      className="ml-2 block text-sm text-gray-700 dark:text-gray-300"
                     >
                       মনে রাখুন
                     </label>
@@ -190,16 +194,18 @@ const LoginPage = () => {
                 {/* Divider */}
                 <div className="relative my-6">
                   <div className="absolute inset-0 flex items-center">
-                    <div className="w-full border-t border-gray-300"></div>
+                    <div className="w-full border-t border-gray-300 dark:border-gray-600"></div>
                   </div>
                   <div className="relative flex justify-center text-sm">
-                    <span className="px-2 bg-white text-gray-500">অথবা</span>
+                    <span className="px-2 bg-white dark:bg-gray-800 text-gray-500 dark:text-gray-400">
+                      অথবা
+                    </span>
                   </div>
                 </div>
 
                 {/* Register Link */}
                 <div className="text-center">
-                  <p className="text-sm text-gray-600">
+                  <p className="text-sm text-gray-600 dark:text-gray-400">
                     নতুন অ্যাকাউন্ট তৈরি করতে চান?{" "}
                     <Link
                       href="/signup"
@@ -217,7 +223,7 @@ const LoginPage = () => {
           <div className="text-center mt-8">
             <Link
               href="/"
-              className="inline-flex items-center text-gray-600 hover:text-[#056608] transition-colors duration-200"
+              className="inline-flex items-center text-gray-600 dark:text-gray-400 hover:text-[#056608] dark:hover:text-green-400 transition-colors duration-200"
             >
               ← মূল পাতায় ফিরে যান
             </Link>

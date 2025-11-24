@@ -11,7 +11,6 @@ import {
 } from "lucide-react";
 import React from "react";
 
-
 const AdmissionPage = () => {
   const breadcrumbItems = [
     { label: "হোম", href: "/" },
@@ -75,34 +74,35 @@ const AdmissionPage = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100">
-      <div className="container mx-auto px-4">
-        <Breadcrumb items={breadcrumbItems} />
-
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100 dark:from-gray-900 dark:via-gray-900 dark:to-gray-800">
+      <Breadcrumb items={breadcrumbItems} />
+      <div className="min-h-screen container mx-auto px-4">
         {/* Header Section */}
         <div className="text-center mb-6">
           <div className="inline-block">
-            <h2 className="text-4xl md:text-5xl font-bold mb-2
-            pt-3 font-serif bg-gradient-to-r from-[#62ad25] to-[#1dc706] bg-clip-text text-transparent">
+            <h2
+              className="text-4xl md:text-5xl font-bold mb-2
+            pt-3 font-serif bg-gradient-to-r from-[#62ad25] to-[#1dc706] bg-clip-text text-transparent"
+            >
               ভর্তি তথ্য
             </h2>
             <div className="h-1 bg-gradient-to-r from-[#62ad25] to-[#1dc706] rounded-full mx-auto w-20"></div>
           </div>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto mt-6 leading-relaxed">
+          <p className="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto mt-6 leading-relaxed">
             কাশফুল কুরআন মাদরাসায় আগামী শিক্ষাবর্ষে ভর্তির জন্য আবেদন করুন
           </p>
         </div>
 
         {/* Admission Notice */}
         <InteractiveCardWrapper className="mb-12">
-          <div className="bg-gradient-to-r from-[#62ad25]/10 to-[#1dc706]/10 backdrop-blur-sm border border-[#d4af37]/20 rounded-2xl p-6">
+          <div className="bg-gradient-to-r from-[#62ad25]/10 to-[#1dc706]/10 dark:from-[#62ad25]/20 dark:to-[#1dc706]/20 backdrop-blur-sm border border-[#d4af37]/20 dark:border-[#d4af37]/30 rounded-2xl p-6">
             <div className="flex items-center gap-3 mb-4">
-              <AlertCircle className="w-6 h-6 text-[#d4af37]" />
-              <h2 className="text-2xl font-bold text-slate-800">
+              <AlertCircle className="w-6 h-6 text-[#d4af37] dark:text-[#f4d03f]" />
+              <h2 className="text-2xl font-bold text-slate-800 dark:text-gray-100">
                 গুরুত্বপূর্ণ ঘোষণা
               </h2>
             </div>
-            <div className="space-y-2 text-slate-700">
+            <div className="space-y-2 text-slate-700 dark:text-gray-300">
               <p>• ভর্তির আবেদন শুরু: ১ই নভেম্বর, ২০২৬</p>
               <p>• আবেদনের শেষ তারিখ: ১৫ই জানুয়ারী, ২০২৬</p>
               <p>• ভর্তি পরীক্ষার তারিখ: ২০ই জানুয়ারী, ২০২৬</p>
@@ -168,7 +168,7 @@ const AdmissionPage = () => {
           </h2> */}
           <div className="max-w-4xl mx-auto">
             <InteractiveCardWrapper>
-              <div className="bg-white/70 backdrop-blur-sm border border-white/20 rounded-2xl p-8">
+              <div className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm border border-white/20 dark:border-gray-700/20 rounded-2xl p-8">
                 <div className="grid md:grid-cols-2 gap-8">
                   <div>
                     <h3 className="text-2xl font-bold text-slate-800 mb-6 flex items-center gap-3">
@@ -181,7 +181,9 @@ const AdmissionPage = () => {
                           <div className="w-8 h-8 bg-[#37d43f] text-white rounded-full flex items-center justify-center font-bold">
                             {index + 1}
                           </div>
-                          <p className="text-slate-700">{step}</p>
+                          <p className="text-slate-700 dark:text-gray-300">
+                            {step}
+                          </p>
                         </div>
                       ))}
                     </div>
@@ -194,8 +196,10 @@ const AdmissionPage = () => {
                     <div className="space-y-3">
                       {requiredDocuments.map((doc, index) => (
                         <div key={index} className="flex items-start gap-3">
-                          <CheckCircle className="w-5 h-5 text-green-600 mt-0.5 flex-shrink-0" />
-                          <p className="text-slate-700">{doc}</p>
+                          <CheckCircle className="w-5 h-5 text-green-600 dark:text-green-400 mt-0.5 flex-shrink-0" />
+                          <p className="text-slate-700 dark:text-gray-300">
+                            {doc}
+                          </p>
                         </div>
                       ))}
                     </div>
@@ -210,9 +214,9 @@ const AdmissionPage = () => {
         <section className="mb-12">
           <div className="grid md:grid-cols-2 gap-8">
             <InteractiveCardWrapper>
-              <div className="bg-gradient-to-br from-[#1dc706]/10 to-[#62ad25]/10 backdrop-blur-sm border border-[#1dc706]/20 rounded-2xl p-8 text-center">
-                <Download className="w-12 h-12 text-[#1dc706] mx-auto mb-4" />
-                <h3 className="text-2xl font-bold text-slate-800 mb-4">
+              <div className="bg-gradient-to-br from-[#1dc706]/10 to-[#62ad25]/10 dark:from-[#1dc706]/20 dark:to-[#62ad25]/20 backdrop-blur-sm border border-[#1dc706]/20 dark:border-[#1dc706]/30 rounded-2xl p-8 text-center">
+                <Download className="w-12 h-12 text-[#1dc706] dark:text-green-400 mx-auto mb-4" />
+                <h3 className="text-2xl font-bold text-slate-800 dark:text-gray-100 mb-4">
                   আবেদনপত্র ডাউনলোড
                 </h3>
                 <p className="text-slate-600 mb-6">
@@ -225,9 +229,9 @@ const AdmissionPage = () => {
             </InteractiveCardWrapper>
 
             <InteractiveCardWrapper>
-              <div className="bg-gradient-to-br from-green-50 to-emerald-100 border border-green-200 rounded-2xl p-8 text-center">
-                <FileText className="w-12 h-12 text-green-600 mx-auto mb-4" />
-                <h3 className="text-2xl font-bold text-slate-800 mb-4">
+              <div className="bg-gradient-to-br from-green-50 to-emerald-100 dark:from-green-900/20 dark:to-emerald-900/20 border border-green-200 dark:border-green-700/30 rounded-2xl p-8 text-center">
+                <FileText className="w-12 h-12 text-green-600 dark:text-green-400 mx-auto mb-4" />
+                <h3 className="text-2xl font-bold text-slate-800 dark:text-gray-100 mb-4">
                   অনলাইন আবেদন
                 </h3>
                 <p className="text-slate-600 mb-6">

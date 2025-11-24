@@ -1,4 +1,4 @@
-'use client';
+"use client";
 import { Course } from "@/types/courses";
 import MaskedDiv from "./ui/masked-div";
 import { ArrowUpRight } from "lucide-react";
@@ -12,8 +12,7 @@ const coursesData: Course[] = [
     categories: ["Science", "Arts", "Commerce"],
 
     description: "আল-কুরআন হিফয কোর্স",
-    image:
-      "/placeholder.jpg",
+    image: "/placeholder.jpg",
     slug: "hifz",
   },
   {
@@ -22,8 +21,7 @@ const coursesData: Course[] = [
     categories: ["Science", "Arts", "Commerce"],
 
     description: "কায়েদা, তাজবিদ ও আরবি শিক্ষা কোর্স",
-    image:
-      "/placeholder.jpg",
+    image: "/placeholder.jpg",
     slug: "hifz/nurani",
   },
   {
@@ -32,8 +30,7 @@ const coursesData: Course[] = [
     categories: ["Science", "Arts", "Commerce"],
 
     description: "সমস্ত কুরআন দেখে দেখে বিশুদ্ধ তেলাওয়াত কোর্স",
-    image:
-      "/placeholder.jpg",
+    image: "/placeholder.jpg",
     slug: "hifz/nazrana",
   },
   {
@@ -42,8 +39,7 @@ const coursesData: Course[] = [
     categories: ["Science", "Arts", "Commerce"],
 
     description: "হাফেযে কুরআনদের রিভিশন কোর্স",
-    image:
-      "/placeholder.jpg",
+    image: "/placeholder.jpg",
     slug: "hifz/shunani",
   },
   {
@@ -51,9 +47,9 @@ const coursesData: Course[] = [
     title: "কিতাব ও জেনারেল বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
 
-    description: "দ্বিতীয় শ্রেণী থেকে অষ্টম শ্রেণি পর্যন্ত আলিয়া ও কওমী সিলেবাস কোর্স",
-    image:
-      "/placeholder.jpg",
+    description:
+      "দ্বিতীয় শ্রেণী থেকে অষ্টম শ্রেণি পর্যন্ত আলিয়া ও কওমী সিলেবাস কোর্স",
+    image: "/placeholder.jpg",
     slug: "kitab",
   },
   {
@@ -61,9 +57,9 @@ const coursesData: Course[] = [
     title: "সাংস্কৃতিক বিভাগ",
     categories: ["Science", "Arts", "Commerce"],
 
-    description: "ক্বিরায়াত, ইসলামী সংগীত, কবিতা আবৃতি, বিতর্ক, কুইজ ও আমল আখলাক শিক্ষা কোর্স",
-    image:
-      "/placeholder.jpg",
+    description:
+      "ক্বিরায়াত, ইসলামী সংগীত, কবিতা আবৃতি, বিতর্ক, কুইজ ও আমল আখলাক শিক্ষা কোর্স",
+    image: "/placeholder.jpg",
     slug: "sangskritik",
   },
 ];
@@ -76,7 +72,7 @@ export default function Courses() {
   };
 
   return (
-    <section className="py-6 px-6 md:px-16 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden">
+    <section className="py-6 px-6 md:px-16 bg-gradient-to-br from-gray-50 to-gray-50 dark:from-gray-900 dark:to-gray-900 relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div
@@ -94,12 +90,12 @@ export default function Courses() {
         {/* Section Header */}
         <div className="text-center mb-12">
           <div className="inline-block">
-            <h2 className="text-2xl md:text-5xl font-bold mb-1 pt-3 font-serif bg-gradient-to-r from-[#62ad25] to-[#15b300] bg-clip-text text-transparent">
+            <h2 className="text-2xl md:text-5xl font-bold mb-1 pt-3 font-serif bg-gradient-to-r from-custom-green-light to-custom-green-dark bg-clip-text text-transparent">
               বিভাগ
             </h2>
-            <div className="h-1 bg-gradient-to-r from-[#62ad25] to-[#15b300] rounded-full mx-auto w-20"></div>
+            <div className="h-1 bg-gradient-to-r from-custom-green-light to-custom-green-dark rounded-full mx-auto w-20"></div>
           </div>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto mt-6 leading-relaxed">
+          <p className="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto mt-6 leading-relaxed">
             আমাদের প্রতিষ্ঠানে বিভিন্ন স্তরের ইসলামী শিক্ষার বিভাগসমূহ
           </p>
         </div>
@@ -110,37 +106,37 @@ export default function Courses() {
             <div key={course.id} className="relative group cursor-pointer">
               {/* Circular Arrow Button - Position alternates based on rotation */}
               <button
-                className='absolute right-4 z-20 w-18 h-18 bg-white/90 backdrop-blur-sm border border-[#62ad25]/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] hover:text-white hover:scale-130 shadow-lg group/btn'
+                className="absolute right-4 z-20 w-18 h-18 bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm border border-[#62ad25]/20 dark:border-[#62ad25]/40 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] hover:text-white hover:scale-130 shadow-lg group/btn"
                 onClick={() => handleCourseClick(course.slug)}
               >
-                <ArrowUpRight className="w-15 h-15 text-[#69d35b] group-hover/btn:text-white transition-colors duration-300" />
+                <ArrowUpRight className="w-15 h-15 text-custom-green-light group-hover/btn:text-white transition-colors duration-300" />
               </button>
 
               {/* MaskedDiv with Course Image */}
               <div className="relative overflow-hidden">
                 <MaskedDiv
                   maskType="type-1"
-                  className='transition-all duration-500'
+                  className="transition-all duration-500"
                   backgroundColor="linear-gradient(135deg, rgba(212, 175, 55, 0.15), rgba(244, 208, 63, 0.1))"
                   size={1}
                 >
                   <Image
-                    src={course.image || '/placeholder.jpg'}
+                    src={course.image || "/placeholder.jpg"}
                     height={600}
                     width={600}
                     alt={course.title}
-                    className='w-full h-full object-cover transition-all duration-500 group-hover:brightness-110'
+                    className="w-full h-full object-cover transition-all duration-500 group-hover:brightness-110"
                   />
                 </MaskedDiv>
               </div>
 
               {/* Course Content */}
-              <div className='absolute bottom-4 z-10'>
+              <div className="absolute bottom-4 z-10">
                 <div className="p-4 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
-                  <h3 className="text-lg font-bold text-green-400 mb-2 line-clamp-1">
+                  <h3 className="text-lg font-bold text-custom-green-light dark:text-custom-green-dark mb-2 line-clamp-1">
                     {course.title}
                   </h3>
-                  <p className="text-sm text-slate-600 mb-3 line-clamp-2">
+                  <p className="text-sm text-slate-600 dark:text-slate-700 mb-3 line-clamp-2">
                     {course.description}
                   </p>
 
