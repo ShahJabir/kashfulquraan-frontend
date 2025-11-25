@@ -54,13 +54,7 @@ const ClassificationPage = () => {
     },
   ];
 
-  const comingSoon = true;
-
-  if (comingSoon) {
-    return (
-      <CommingSoon />
-    );
-  }
+  
   
   return (
     <div>
@@ -77,7 +71,7 @@ const ClassificationPage = () => {
       }}
     >
       {/* Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#e8dcc0]/90 to-[#f2e9d3]/90"></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-[#e8dcc0]/90 to-[#f2e9d3]/90 dark:from-gray-900/90 dark:to-gray-800/90"></div>
 
       <div className="container mx-auto px-4 py-8 relative z-10">
         
@@ -85,12 +79,12 @@ const ClassificationPage = () => {
         {/* Header Section */}
         <div className="text-center mb-12 pt-8">
           <div className="inline-block">
-            <h1 className="text-4xl md:text-5xl font-bold mb-1 pt-3 font-serif bg-gradient-to-r from-[#62ad25] to-[#15b300] bg-clip-text text-transparent">
+            <h1 className="text-4xl md:text-5xl font-bold mb-1 pt-3 font-serif bg-gradient-to-r from-custom-green-light to-custom-green-dark bg-clip-text text-transparent">
               জেনারেল পাঠদানের শ্রেণীবিন্যাস ও তথ্য
             </h1>
-            <div className="h-1 bg-gradient-to-r from-[#62ad25] to-[#15b300] rounded-full mx-auto w-96"></div>
+            <div className="h-1 bg-gradient-to-r from-custom-green-light to-custom-green-dark rounded-full mx-auto w-96"></div>
           </div>
-          <p className="text-lg text-gray-600 max-w-4xl mx-auto mt-6 leading-relaxed">
+          <p className="text-lg text-gray-600 dark:text-gray-300 max-w-4xl mx-auto mt-6 leading-relaxed">
             বয়স অনুযায়ী শ্রেণী বিন্যাস চার্ট আছে
           </p>
         </div>

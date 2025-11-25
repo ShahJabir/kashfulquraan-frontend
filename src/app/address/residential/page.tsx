@@ -31,16 +31,6 @@ const ResidentialPage = () => {
     "ডেভিসিংহ অন্যান্য কাপড় নিজ নিজ দায়িত্বে শুকিতে রাখতে হবে ।",
     "দয়িলা-আবেলা নির্ধারিত স্থানে/স্থুলিতে ফেলতে হবে । কোনো অবস্থাতেই জানালা দিয়ে বাহিরে ফেলা যাবে না ।",
   ];
-
-  const comingSoon = true;
-
-  if (comingSoon) {
-    return (
-      <div>
-        <CommingSoon />
-      </div>
-    );
-  }
   
   return (
     <div>
@@ -57,18 +47,18 @@ const ResidentialPage = () => {
       }}
     >
       {/* Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#e8dcc0]/90 to-[#f2e9d3]/90"></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-[#e8dcc0]/90 to-[#f2e9d3]/90 dark:from-gray-900/90 dark:to-gray-800/90"></div>
 
       <div className="container mx-auto px-4 py-8 relative z-10">
         {/* Header Section */}
         <div className="text-center mb-12 pt-8">
           <div className="inline-block">
-            <h1 className="text-4xl md:text-5xl font-bold mb-1 pt-3 font-serif bg-gradient-to-r from-[#62ad25] to-[#15b300] bg-clip-text text-transparent">
+            <h1 className="text-4xl md:text-5xl font-bold mb-1 pt-3 font-serif bg-gradient-to-r from-custom-green-light to-custom-green-dark bg-clip-text text-transparent">
               হিফয-মক্তব ও জেনারেল শিক্ষার্থীদের আবাসিক
             </h1>
-            <div className="h-1 bg-gradient-to-r from-[#62ad25] to-[#15b300] rounded-full mx-auto w-80"></div>
+            <div className="h-1 bg-gradient-to-r from-custom-green-light to-custom-green-dark rounded-full mx-auto w-80"></div>
           </div>
-          <p className="text-lg text-gray-600 max-w-4xl mx-auto mt-6 leading-relaxed">
+          <p className="text-lg text-gray-600  dark:text-gray-300 max-w-4xl mx-auto mt-6 leading-relaxed">
             মানসম্মত শিক্ষা ও নৈতিক চরিত্র গঠনে সম্পূর্ণ আবাসিক ব্যবস্থাপনা
           </p>
         </div>

@@ -11,13 +11,7 @@ const DayCarePage = () => {
     { label: "আবাসন", href: "/address" },
     { label: "ডে-কেয়ার", isActive: true },
   ];
-  const comingSoon = true;
 
-  if (comingSoon) {
-    return (
-      <CommingSoon />
-    );
-  }
 
   return (
     <div>
@@ -34,7 +28,7 @@ const DayCarePage = () => {
       }}
     >
       {/* Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#e8dcc0]/90 to-[#f2e9d3]/90"></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-[#e8dcc0]/90 to-[#f2e9d3]/90 dark:from-gray-900/90 dark:to-gray-800/90"></div>
       
       <div className="container mx-auto px-4 py-8 relative z-10">
         
@@ -47,7 +41,7 @@ const DayCarePage = () => {
             </h1>
             <div className="h-1 bg-gradient-to-r from-[#62ad25] to-[#15b300] rounded-full mx-auto w-72"></div>
           </div>
-          <p className="text-lg text-gray-600 max-w-3xl mx-auto mt-6 leading-relaxed">
+          <p className="text-lg text-gray-600 dark:text-gray-300 max-w-3xl mx-auto mt-6 leading-relaxed">
             সকাল ৬টা হতে রাত ৯টা পর্যন্ত - সম্পূর্ণ দিনব্যাপী শিক্ষা ও যত্নের ব্যবস্থা
           </p>
         </div>
