@@ -62,15 +62,7 @@ const NuraniPage = () => {
     },
   ];
 
-  const comingSoon = true;
-
-  if (comingSoon) {
-    return (
-      <div>
-        <CommingSoon />
-      </div>
-    );
-  }
+  
   
   return (
     <div>
@@ -87,7 +79,7 @@ const NuraniPage = () => {
       }}
     >
       {/* Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#e8dcc0]/90 to-[#f2e9d3]/90"></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-[#e8dcc0]/90 to-[#f2e9d3]/90 dark:from-gray-900/90 dark:to-gray-800/90"></div>
 
       <div className="container mx-auto px-4 py-8 relative z-10">
         
@@ -95,12 +87,12 @@ const NuraniPage = () => {
         {/* Header Section */}
         <div className="text-center mb-12 pt-8">
           <div className="inline-block">
-            <h1 className="text-4xl md:text-5xl font-bold mb-1 pt-3 font-serif bg-gradient-to-r from-[#056608] to-[#52C755] bg-clip-text text-transparent">
+            <h1 className="text-4xl md:text-5xl font-bold mb-1 pt-3 font-serif bg-gradient-to-r from-custom-green-light to-custom-green-dark bg-clip-text text-transparent">
               নূরাণী মক্তব বিভাগ
             </h1>
-            <div className="h-1 bg-gradient-to-r from-[#056608] to-[#52C755] rounded-full mx-auto w-80"></div>
+            <div className="h-1 bg-gradient-to-r from-custom-green-light to-custom-green-dark rounded-full mx-auto w-80"></div>
           </div>
-          <p className="text-lg text-gray-600 max-w-4xl mx-auto mt-6 leading-relaxed">
+          <p className="text-lg text-gray-600 dark:text-gray-300 max-w-4xl mx-auto mt-6 leading-relaxed">
             কুরআন শিক্ষার প্রাথমিক ভিত্তি স্থাপনে নূরাণী পদ্ধতির বিশেষ
             ব্যবস্থাপনা
           </p>

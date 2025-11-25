@@ -30,17 +30,6 @@ const KitabPage = () => {
   ];
 
 
-  const commingSoon = true;
-
-
-  if (commingSoon) {
-    return (
-      <div>
-        <CommingSoon />
-      </div>
-    )
-  }
-
   return (
     <div>
       <div>

@@ -1,4 +1,4 @@
-'use client';
+"use client";
 import CommingSoon from "@/components/CommingSoon";
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import MaskedDiv from "@/components/ui/masked-div";
@@ -8,28 +8,31 @@ import { useRouter } from "next/navigation";
 import React from "react";
 
 const addressData = [
-    {
-      id: 1,
-      title: "আবাসিক",
-      description: "আবাসিক শিক্ষাব্যবস্থা শিক্ষার্থীদের শৃঙ্খলা, নৈতিকতা ও সামগ্রিক উন্নয়নে সহায়ক।",
-      image: "/placeholder.jpg",
-      slug: "residential",
-    },
-    {
-      id: 2,
-      title: "অনাবাসিক",
-      description: "অনাবাসিক শিক্ষাব্যবস্থা শিক্ষার্থীদের সময়নিষ্ঠা, দায়িত্ববোধ ও আত্মনিয়ন্ত্রণে গড়ে তুলতে সহায়তা করে।",
-      image: "/placeholder.jpg",
-      slug: "non-residential",
-    },
-    {
-      id: 3,
-      title: "ডে-কেয়ার",
-      description: "ডে-কেয়ার শিক্ষার্থীদের সার্বিক বিকাশে সহায়তা করে, যেখানে যত্নসহকারে পাঠদান, পুষ্টিকর খাবার ও সুশৃঙ্খল পরিবেশ নিশ্চিত করা হয়।",
-      image: "/placeholder.jpg",
-      slug: "daycare",
-    },
-  ];
+  {
+    id: 1,
+    title: "আবাসিক",
+    description:
+      "আবাসিক শিক্ষাব্যবস্থা শিক্ষার্থীদের শৃঙ্খলা, নৈতিকতা ও সামগ্রিক উন্নয়নে সহায়ক।",
+    image: "/placeholder.jpg",
+    slug: "residential",
+  },
+  {
+    id: 2,
+    title: "অনাবাসিক",
+    description:
+      "অনাবাসিক শিক্ষাব্যবস্থা শিক্ষার্থীদের সময়নিষ্ঠা, দায়িত্ববোধ ও আত্মনিয়ন্ত্রণে গড়ে তুলতে সহায়তা করে।",
+    image: "/placeholder.jpg",
+    slug: "non-residential",
+  },
+  {
+    id: 3,
+    title: "ডে-কেয়ার",
+    description:
+      "ডে-কেয়ার শিক্ষার্থীদের সার্বিক বিকাশে সহায়তা করে, যেখানে যত্নসহকারে পাঠদান, পুষ্টিকর খাবার ও সুশৃঙ্খল পরিবেশ নিশ্চিত করা হয়।",
+    image: "/placeholder.jpg",
+    slug: "daycare",
+  },
+];
 
 const AddressPage = () => {
   const breadcrumbItems = [
@@ -46,7 +49,7 @@ const AddressPage = () => {
   return (
     <div>
       <Breadcrumb items={breadcrumbItems} />
-      <CommingSoon />
+
       {/* <div className="text-center mb-6">
         <div className="inline-block">
           <h2
@@ -89,24 +92,23 @@ const AddressPage = () => {
           reiciendis eveniet impedit vel sequi saepe.
         </p>
       </div> */}
-      <div className="py-6 px-6 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden">
-      <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-12">
+      <div className="py-6 px-6 bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-900 relative overflow-hidden">
+        <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-12">
           {addressData.map((address) => (
             <div key={address.id} className="relative group cursor-pointer">
               {/* Circular Arrow Button - Position alternates based on rotation */}
               <button
-                className='absolute right-4 z-20 w-20 h-20 md:w-35 md:h-35 lg:w-25 lg:h-25 bg-white/90 backdrop-blur-sm border border-[#62ad25]/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] hover:text-white hover:scale-130 shadow-lg group/btn'
+                className="absolute right-4 z-20 w-20 h-20 md:w-35 md:h-35 lg:w-25 lg:h-25 bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm border border-[#62ad25]/20 dark:border-emerald-500/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] dark:hover:bg-emerald-600 hover:text-white hover:scale-130 shadow-lg group/btn"
                 onClick={() => handleAddressClick(address.slug)}
               >
-                <ArrowUpRight className="w-15 h-15 text-[#69d35b] group-hover/btn:text-white transition-colors duration-300" />
+                <ArrowUpRight className="w-15 h-15 text-[#69d35b] dark:text-emerald-400 group-hover/btn:text-white transition-colors duration-300" />
               </button>
 
               {/* MaskedDiv with Course Image */}
               <div className="relative overflow-hidden">
                 <MaskedDiv
                   maskType="type-1"
-                  className='transition-all duration-500'
-                  backgroundColor="linear-gradient(135deg, rgba(212, 175, 55, 0.15), rgba(244, 208, 63, 0.1))"
+                  className="transition-all duration-500 bg-gradient-to-br from-[rgba(212,175,55,0.15)] to-[rgba(244,208,63,0.1)] dark:from-[rgba(16,185,129,0.15)] dark:to-[rgba(20,184,166,0.1)]"
                   size={1}
                 >
                   <Image
@@ -114,18 +116,18 @@ const AddressPage = () => {
                     height={300}
                     width={300}
                     alt={address.title}
-                    className='w-full h-full object-cover transition-all duration-500 group-hover:brightness-110'
+                    className="w-full h-full object-cover transition-all duration-500 group-hover:brightness-110 dark:group-hover:brightness-125"
                   />
                 </MaskedDiv>
               </div>
 
               {/* Course Content */}
-              <div className='absolute bottom-4 z-10'>
+              <div className="absolute bottom-4 z-10">
                 <div className="p-4 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
-                  <h3 className="text-lg font-bold text-green-400 mb-2 line-clamp-1">
+                  <h3 className="text-lg font-bold text-green-400 dark:text-emerald-400 mb-2 line-clamp-1">
                     {address.title}
                   </h3>
-                  <p className="text-sm text-slate-600 mb-3 line-clamp-2">
+                  <p className="text-sm text-slate-600 dark:text-gray-600 mb-3 line-clamp-2">
                     {address.description}
                   </p>
 
@@ -146,7 +148,7 @@ const AddressPage = () => {
             </div>
           ))}
         </div>
-        </div>
+      </div>
     </div>
   );
 };
