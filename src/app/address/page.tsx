@@ -1,4 +1,5 @@
 "use client";
+import FeeCard from "@/components/cards/FeeCard";
 import CommingSoon from "@/components/CommingSoon";
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import MaskedDiv from "@/components/ui/masked-div";
@@ -39,6 +40,26 @@ const AddressPage = () => {
     { label: "হোম", href: "/" },
     { label: "আবাসন", isActive: true },
   ];
+  const ExtraYearlyFees = [
+    { category: "বার্ষিক ম্যাগাজিন", amount: "৫০০/-" },
+    { category: "হিফয সমাপ্তকারী বার্ষিক অনুষ্ঠান", amount: "৫,০০০/-" },
+    { category: "হিফয সবক গ্রহণকারী বার্ষিক অনুষ্ঠান", amount: "২,০০০/-" },
+    { category: "নাযেরা সবক গ্রহণকারী বার্ষিক অনুষ্ঠান", amount: "১,৫০০/-" },
+    { category: "সাধারণ সকল শিক্ষার্থী বার্ষিক অনুষ্ঠান", amount: "৫০০/-" },
+    {
+      category: "বার্ষিক (ক্লাস পার্টি) (২ বার), \n আনন্দ আয়োজন ও ছোটো ভ্রমণ",
+      amount: "৪০০/-",
+    },
+    {
+      category: "স্ট্যাডি ট্যুর (১ বার), \n আনন্দ আয়োজন ও বড়ো ভ্রমণ",
+      amount: "১,০০০/-",
+    },
+    { category: "অর্ধ-বার্ষিক ও বার্ষিক পরীক্ষা", amount: "৮০০/-" },
+    {
+      category: "মক্তব, নজেরা ও হিফয বিভাগের বছরে ৪টি পরীক্ষা",
+      amount: "৮০০/-",
+    },
+  ];
 
   const router = useRouter();
 
@@ -47,7 +68,7 @@ const AddressPage = () => {
   };
 
   return (
-    <div>
+    <div className="dark:bg-gray-900 min-h-screen">
       <Breadcrumb items={breadcrumbItems} />
 
       {/* <div className="text-center mb-6">
@@ -95,15 +116,18 @@ const AddressPage = () => {
       <div className="py-6 px-6 bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-900 relative overflow-hidden">
         <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-12">
           {addressData.map((address) => (
-            <div 
-              key={address.id} 
+            <div
+              key={address.id}
               className="relative group cursor-pointer"
               onClick={() => handleAddressClick(address.slug)}
             >
               {/* Circular Arrow Button - Position alternates based on rotation */}
               <button
                 className="absolute right-4 z-20 w-20 h-20 md:w-32 md:h-32 lg:w-24 lg:h-24 bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm border border-[#62ad25]/20 dark:border-emerald-500/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] dark:hover:bg-emerald-600 hover:text-white hover:scale-125 shadow-lg group/btn"
-                onClick={(e) => { e.stopPropagation(); handleAddressClick(address.slug); }}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  handleAddressClick(address.slug);
+                }}
               >
                 <ArrowUpRight className="w-14 h-14 text-[#69d35b] dark:text-emerald-400 group-hover/btn:text-white transition-colors duration-300" />
               </button>
@@ -152,6 +176,14 @@ const AddressPage = () => {
             </div>
           ))}
         </div>
+      </div>
+      {/* Exam Routine */}
+      <div className="mx-12">
+        <FeeCard
+          title="খাবার রুটিন"
+          feeData={ExtraYearlyFees}
+          headerColor="green"
+        />
       </div>
     </div>
   );
