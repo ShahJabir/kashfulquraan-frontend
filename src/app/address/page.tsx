@@ -95,13 +95,17 @@ const AddressPage = () => {
       <div className="py-6 px-6 bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-900 relative overflow-hidden">
         <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-12">
           {addressData.map((address) => (
-            <div key={address.id} className="relative group cursor-pointer">
+            <div 
+              key={address.id} 
+              className="relative group cursor-pointer"
+              onClick={() => handleAddressClick(address.slug)}
+            >
               {/* Circular Arrow Button - Position alternates based on rotation */}
               <button
-                className="absolute right-4 z-20 w-20 h-20 md:w-35 md:h-35 lg:w-25 lg:h-25 bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm border border-[#62ad25]/20 dark:border-emerald-500/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] dark:hover:bg-emerald-600 hover:text-white hover:scale-130 shadow-lg group/btn"
-                onClick={() => handleAddressClick(address.slug)}
+                className="absolute right-4 z-20 w-20 h-20 md:w-32 md:h-32 lg:w-24 lg:h-24 bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm border border-[#62ad25]/20 dark:border-emerald-500/20 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#69d35b] dark:hover:bg-emerald-600 hover:text-white hover:scale-125 shadow-lg group/btn"
+                onClick={(e) => { e.stopPropagation(); handleAddressClick(address.slug); }}
               >
-                <ArrowUpRight className="w-15 h-15 text-[#69d35b] dark:text-emerald-400 group-hover/btn:text-white transition-colors duration-300" />
+                <ArrowUpRight className="w-14 h-14 text-[#69d35b] dark:text-emerald-400 group-hover/btn:text-white transition-colors duration-300" />
               </button>
 
               {/* MaskedDiv with Course Image */}
@@ -112,7 +116,7 @@ const AddressPage = () => {
                   size={1}
                 >
                   <Image
-                    src={"/placeholder.jpg"}
+                    src={address.image}
                     height={300}
                     width={300}
                     alt={address.title}
@@ -127,7 +131,7 @@ const AddressPage = () => {
                   <h3 className="text-lg font-bold text-green-400 dark:text-emerald-400 mb-2 line-clamp-1">
                     {address.title}
                   </h3>
-                  <p className="text-sm text-slate-600 dark:text-gray-600 mb-3 line-clamp-2">
+                  <p className="text-sm text-slate-600 dark:text-slate-500 mb-3 line-clamp-2">
                     {address.description}
                   </p>
 
