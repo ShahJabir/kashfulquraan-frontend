@@ -74,7 +74,7 @@ const AdmissionPage = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100 dark:from-gray-900 dark:via-gray-900 dark:to-gray-800">
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100 dark:from-gray-900 dark:via-gray-900 dark:to-gray-900">
       <Breadcrumb items={breadcrumbItems} />
       <div className="min-h-screen container mx-auto px-4">
         {/* Header Section */}
@@ -211,7 +211,7 @@ const AdmissionPage = () => {
         </section>
 
         {/* Application Form & Downloads */}
-        <section className="mb-12">
+        <section >
           <div className="grid md:grid-cols-2 gap-8">
             <InteractiveCardWrapper>
               <div className="bg-gradient-to-br from-[#1dc706]/10 to-[#62ad25]/10 dark:from-[#1dc706]/20 dark:to-[#62ad25]/20 backdrop-blur-sm border border-[#1dc706]/20 dark:border-[#1dc706]/30 rounded-2xl p-8 text-center">

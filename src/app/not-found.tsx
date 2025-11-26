@@ -6,7 +6,7 @@ import Lottie from "lottie-react"
 
 export default function NotFound() {
   return (
-    <div className="flex flex-col items-center justify-center bg-gray-50">
+    <div className="flex flex-col items-center justify-center bg-gray-50 dark:bg-gray-900">
       <Button asChild className="mt-10">
         <Link href="/">Go back home</Link>
       </Button>
