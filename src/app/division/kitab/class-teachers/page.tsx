@@ -1,6 +1,9 @@
-import CommingSoon from '@/components/CommingSoon'
+
 import { Breadcrumb } from '@/components/ui/breadcrumb';
 import React from 'react'
+import { CommitteeMember } from "@/types/committee";
+import { CommitteeCard } from '@/components/cards/CommitteeCard';
+import ScrollProgressBar from '@/components/ScrollProgressBar';
 
 const ClassTeachersPage = () => {
     const breadcrumbItems = [
@@ -8,11 +11,116 @@ const ClassTeachersPage = () => {
     { label: 'কিতাব বিভাগ', href: '/division/kitab' },
     { label: 'শ্রেণী শিক্ষকের তালিকা', isActive : true},
   ];
+  const committeeMembers: CommitteeMember[] = [
+      {
+        id: "1",
+        name: "",
+        role: "",
+        department: "",
+        experience: "",
+        photo: "/male-placeholder.jpg",
+        designation: "অধ্যক্ষ",
+        contact: { phone: "", email: "" },
+      },
+      {
+          id: "2",
+          name: "",
+          role: "",
+          department: "",
+          experience: "",
+          photo: "/male-placeholder.jpg",
+          designation: "অধ্যক্ষ",
+          contact: { phone: "", email: "" },
+        },
+  
+  
+        {
+          id: "3",
+          name: "",
+          role: "",
+          department: "",
+          experience: "",
+          photo: "/male-placeholder.jpg",
+          designation: "অধ্যক্ষ",
+          contact: { phone: "", email: "" },
+        },
+        {
+          id: "4",
+          name: "",
+          role: "",
+          department: "",
+          experience: "",
+          photo: "/male-placeholder.jpg",
+          designation: "অধ্যক্ষ",
+          contact: { phone: "", email: "" },
+        },
+        {
+          id: "5",
+          name: "",
+          role: "",
+          department: "",
+          experience: "",
+          photo: "/male-placeholder.jpg",
+          designation: "অধ্যক্ষ",
+          contact: { phone: "", email: "" },
+        },
+    ];
   return (
-    <div>
+    <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
         <Breadcrumb items={breadcrumbItems} />
-      <CommingSoon />
+        <div className="text-center mb-6 bg-gray-50 dark:bg-gray-900">
+                <div className="inline-block">
+                  <h2
+                    className="text-4xl md:text-5xl font-bold mb-2
+                    pt-3 font-serif bg-gradient-to-r from-custom-green-light to-custom-green-dark bg-clip-text text-transparent"
+                  >
+                    শ্রেণী শিক্ষকের তালিকা
+                  </h2>
+                  <div className="h-1 bg-gradient-to-r from-custom-green-light to-custom-green-dark rounded-full mx-auto w-20"></div>
+                </div>
+                <p className="text-lg text-gray-600 max-w-2xl mx-auto mt-6 leading-relaxed">
+                  আমাদের অভিজ্ঞ ও দক্ষ শিক্ষকমন্ডলীর সাথে পরিচিত হন
+                </p>
+              </div>
+              <div className="max-w-5xl mx-auto relative z-10 ">
+                {/* Mobile carousel */}
+                <div className="md:hidden">
+                  <div className="relative">
+                    <div
+                      id="committee-scroll-container"
+                      className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]"
+                    >
+                      {committeeMembers.map((member) => (
+                        <div
+                          key={member.id}
+                          className="min-w-full snap-center flex-shrink-0"
+                        >
+                          <CommitteeCard member={member} />
+                        </div>
+                      ))}
+                    </div>
+        
+                    {/* Client-side progress bar */}
+                    <ScrollProgressBar containerId="committee-scroll-container" />
+                  </div>
+                </div>
+        
+                {/* Desktop Grid */}
+                <div className="hidden md:block space-y-8">
+                  <div className="grid grid-cols-3 gap-6">
+                    {committeeMembers.slice(0, 3).map((member) => (
+                      <CommitteeCard key={member.id} member={member} />
+                    ))}
+                  </div>
+                  <div className="grid grid-cols-2 gap-8 md:max-w-md lg:max-w-2xl mx-auto">
+                    {committeeMembers.slice(3, 5).map((member) => (
+                      <CommitteeCard key={member.id} member={member} />
+                    ))}
+                  </div>
+                </div>
+              </div>
     </div>
+
   )
 }
 
