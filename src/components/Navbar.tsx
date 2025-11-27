@@ -84,15 +84,18 @@ const Navbar = () => {
                 )}
               </button>
 
-              <Button className="bg-custom-green-dark text-white hover:bg-custom-green-light px-3 py-2 rounded-full text-sm md:text-base flex items-center">
+              <Link
+                href="/admissionform"
+                className="bg-custom-green-dark text-white hover:bg-custom-green-light px-3 py-2 rounded-full text-sm md:text-base flex items-center"
+              >
                 এডমিশন
                 <span className="bg-white rounded-full p-1 ml-2">
                   <ArrowUpRight className="h-3 w-3 md:h-4 md:w-4 text-custom-green-dark" />
                 </span>
-              </Button>
+              </Link>
             </div>
             {/* <Link
-              href="/"
+              href="/login"
               className="text-gray-700 hover:text-green-700 text-sm md:text-base"
             >
               লগইন
@@ -393,7 +396,7 @@ const Navbar = () => {
               যোগাযোগ
             </Link>
             <Link
-              href="/404"
+              href="/login"
               className="bg-custom-green-dark text-white hover:bg-custom-green-light px-2 py-1 rounded-full text-sm md:text-base flex items-center"
             >
               লগইন
@@ -601,10 +604,13 @@ const Navbar = () => {
                   যোগাযোগ
                 </Link>
                 <Link
-                  href="/404"
+                  href="/login"
                   className="bg-custom-green-dark text-white hover:bg-custom-green-light px-2 py-1 rounded-full text-sm md:text-base flex items-center"
                 >
                   লগইন
+                  <span className="bg-white rounded-full p-1 ml-2">
+                    <ArrowUpRight className="h-4 w-4 md:h-4 md:w-4 text-custom-green-dark" />
+                  </span>
                 </Link>
               </div>
             </div>
