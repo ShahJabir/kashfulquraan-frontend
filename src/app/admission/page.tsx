@@ -103,10 +103,10 @@ const AdmissionPage = () => {
               </h2>
             </div>
             <div className="space-y-2 text-slate-700 dark:text-gray-300">
-              <p>• ভর্তির আবেদন শুরু: ১ই নভেম্বর, ২০২৬</p>
-              <p>• আবেদনের শেষ তারিখ: ১৫ই জানুয়ারী, ২০২৬</p>
-              <p>• ভর্তি পরীক্ষার তারিখ: ২০ই জানুয়ারী, ২০২৬</p>
-              <p>• ক্লাস শুরু: ২৩ই জানুয়ারী, ২০২৬</p>
+              <p>• ভর্তির আবেদন শুরু: ১ই নভেম্বর, ২০২৫</p>
+              <p>• আবেদনের শেষ তারিখ: ১৫ই জানুয়ারী, ২০২৬</p>
+              <p>• ভর্তি পরীক্ষার তারিখ: ২০ই জানুয়ারী, ২০২৬</p>
+              <p>• ক্লাস শুরু: ২৩ই জানুয়ারী, ২০২৬</p>
             </div>
           </div>
         </InteractiveCardWrapper>
@@ -211,7 +211,7 @@ const AdmissionPage = () => {
         </section>
 
         {/* Application Form & Downloads */}
-        <section >
+        <section>
           <div className="grid md:grid-cols-2 gap-8">
             <InteractiveCardWrapper>
               <div className="bg-gradient-to-br from-[#1dc706]/10 to-[#62ad25]/10 dark:from-[#1dc706]/20 dark:to-[#62ad25]/20 backdrop-blur-sm border border-[#1dc706]/20 dark:border-[#1dc706]/30 rounded-2xl p-8 text-center">

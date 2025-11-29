@@ -102,13 +102,10 @@ const ContactPage = () => {
 
         {/* Map Section */}
         <div className="bg-white dark:bg-gray-900 rounded-3xl shadow-xl overflow-hidden">
-          <div
-            className="aspect-video bg-gray-200 dark:bg-gray-800 flex flex-col items-center justify-center"
-            role="img"
-            aria-label="Interactive map placeholder - coming soon"
-          >
+          <div className="aspect-video bg-gray-200 dark:bg-gray-800 flex flex-col items-center justify-center">
             <iframe
               src="https://www.google.com/maps/embed?pb=!1m17!1m11!1m3!1d235.99650157059295!2d88.58759918215826!3d24.378963972953628!2m2!1f42.57622267924509!2f45!3m2!1i1024!2i768!4f35!3m3!1m2!1s0x39fbef9e1b8edd21%3A0x5bba1c4299603612!2sKashful%20Quran%20Institute%20Rajshahi%20Shahidia%20Girls%20Madrasa!5e1!3m2!1sen!2sbd!4v1760886353022!5m2!1sen!2sbd"
+              title="Kashful Quran Institute Rajshahi Location Map"
               className="w-full h-full"
               style={{ border: 0 }}
               allowFullScreen
