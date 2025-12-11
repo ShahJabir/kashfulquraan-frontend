@@ -184,7 +184,7 @@ const SignUpPage = () => {
                 <div>
                   <label
                     htmlFor="email"
-                    className="block text-sm font-medium text-gray-700 mb-2"
+                    className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2"
                   >
                     ইমেইল ঠিকানা *
                   </label>
@@ -209,7 +209,7 @@ const SignUpPage = () => {
                 <div>
                   <label
                     htmlFor="phone"
-                    className="block text-sm font-medium text-gray-700 mb-2"
+                    className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2"
                   >
                     মোবাইল নম্বর
                   </label>
@@ -233,7 +233,7 @@ const SignUpPage = () => {
                 <div>
                   <label
                     htmlFor="dateOfBirth"
-                    className="block text-sm font-medium text-gray-700 mb-2"
+                    className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2"
                   >
                     জন্ম তারিখ
                   </label>
@@ -256,7 +256,7 @@ const SignUpPage = () => {
                 <div>
                   <label
                     htmlFor="address"
-                    className="block text-sm font-medium text-gray-700 mb-2"
+                    className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2"
                   >
                     ঠিকানা
                   </label>
@@ -280,7 +280,7 @@ const SignUpPage = () => {
                 <div>
                   <label
                     htmlFor="password"
-                    className="block text-sm font-medium text-gray-700 mb-2"
+                    className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2"
                   >
                     পাসওয়ার্ড *
                   </label>
@@ -342,7 +342,7 @@ const SignUpPage = () => {
                 <div>
                   <label
                     htmlFor="confirmPassword"
-                    className="block text-sm font-medium text-gray-700 mb-2"
+                    className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2"
                   >
                     পাসওয়ার্ড নিশ্চিত করুন *
                   </label>
@@ -432,7 +432,7 @@ const SignUpPage = () => {
                     />
                     <label
                       htmlFor="subscribeNewsletter"
-                      className="ml-2 block text-sm text-gray-700"
+                      className="ml-2 block text-sm text-gray-700 dark:text-gray-300"
                     >
                       শিক্ষামূলক সংবাদ ও আপডেট পেতে চাই
                     </label>

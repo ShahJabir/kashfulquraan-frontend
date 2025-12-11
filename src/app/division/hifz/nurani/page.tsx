@@ -3,7 +3,6 @@ import { NormalCard } from "@/components/cards/NormalCard";
 import { NoticeCard } from "@/components/cards/NoticeCard";
 import React from "react";
 import { BookOpen, Clock, Users, Star, Award, Target } from "lucide-react";
-import CommingSoon from "@/components/CommingSoon";
 
 const NuraniPage = () => {
   const breadcrumbItems = [
@@ -196,7 +195,7 @@ const NuraniPage = () => {
                         >
                           {index + 1}
                         </div>
-                        <h3 className="text-lg font-bold text-[#2c1810]">
+                        <h3 className="text-lg font-bold text-[#2c1810] dark:text-gray-100">
                           {level.level}
                         </h3>
                       </div>
