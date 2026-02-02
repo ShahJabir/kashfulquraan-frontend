@@ -3,6 +3,7 @@
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import React, { useState } from "react";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
 
 interface MediaItem {
   id: number;
@@ -16,7 +17,7 @@ interface MediaItem {
 const MediaPage = () => {
   const [activeTab, setActiveTab] = useState<"photo" | "video">("photo");
   const [selectedYear, setSelectedYear] = useState<string>("all");
-
+  const router = useRouter();
   const breadcrumbItems = [
     { label: "হোম", href: "/" },
     { label: "মিডিয়া", isActive: true },
@@ -153,8 +154,13 @@ const MediaPage = () => {
       (selectedYear === "all" || item.year === selectedYear)
   );
 
+  const handleMediaClick = (itemId: number) => {
+    // Add your click handling logic here
+    router.push(`/media/${itemId}`);
+  };
+
   return (
-    <div className="min-h-screen bg-gradient-to-br from-emerald-50 via-white to-teal-50 dark:from-gray-900 dark:via-gray-900 dark:to-gray-900">
+    <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
       <Breadcrumb items={breadcrumbItems} />
       <div className="container mx-auto px-4 py-8 rounded-lg">
         {/* Tabs */}
@@ -209,6 +215,7 @@ const MediaPage = () => {
         <div className="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredMedia.map((item) => (
             <div
+            onClick={ () => handleMediaClick(item.id) }
               key={item.id}
               className="bg-white dark:bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 cursor-pointer group"
             >
