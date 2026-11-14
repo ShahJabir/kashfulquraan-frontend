@@ -31,8 +31,9 @@ export default function Hero({ slides }: HeroProps) {
   ];
 
   const items = slides && slides.length ? slides : defaultSlides;
-  const plugin = React.useRef(
-    Autoplay({ delay: 3500, stopOnInteraction: false })
+  const plugin = React.useMemo(
+    () => Autoplay({ delay: 3500, stopOnInteraction: false }),
+    []
   );
 
   return (
@@ -40,9 +41,9 @@ export default function Hero({ slides }: HeroProps) {
       <div className="rounded-2xl bg-white dark:bg-gray-800 shadow-sm">
         <Carousel
           className="w-full"
-          plugins={[plugin.current]}
-          onMouseEnter={plugin.current.stop}
-          onMouseLeave={plugin.current.reset}
+          plugins={[plugin]}
+          onMouseEnter={() => plugin.stop()}
+          onMouseLeave={() => plugin.reset()}
         >
           <CarouselContent className="rounded-2xl">
             {items.map((s, i) => (

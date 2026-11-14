@@ -1,50 +1,56 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { Button } from "./ui/button";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Menu, X, Sun, Moon } from "lucide-react";
 import Logo from "./Logo";
 
+const subscribeToTheme = (onStoreChange: () => void) => {
+  const observer = new MutationObserver(onStoreChange);
+  observer.observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ["class"],
+  });
+
+  return () => observer.disconnect();
+};
+
+const getIsDark = () =>
+  typeof document !== "undefined" &&
+  document.documentElement.classList.contains("dark");
+
 const Navbar = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [isDark, setIsDark] = useState(false);
+  const isDark = React.useSyncExternalStore(
+    subscribeToTheme,
+    getIsDark,
+    () => false
+  );
 
   useEffect(() => {
+    let saved: string | null = null;
     try {
-      const saved = localStorage.getItem("theme");
-      if (saved === "dark") {
-        document.documentElement.classList.add("dark");
-        setIsDark(true);
-      } else if (saved === "light") {
-        document.documentElement.classList.remove("dark");
-        setIsDark(false);
-      } else {
-        // follow system preference if no saved preference
-        const prefersDark =
-          window.matchMedia &&
-          window.matchMedia("(prefers-color-scheme: dark)").matches;
-        if (prefersDark) {
-          document.documentElement.classList.add("dark");
-          setIsDark(true);
-        } else {
-          document.documentElement.classList.remove("dark");
-          setIsDark(false);
-        }
-      }
-    } catch (e) {
-      // ignore
+      saved = localStorage.getItem("theme");
+    } catch (error) {
+      console.error("Could not read the saved theme preference.", error);
     }
+
+    const prefersDark =
+      window.matchMedia?.("(prefers-color-scheme: dark)").matches ?? false;
+    document.documentElement.classList.toggle(
+      "dark",
+      saved === "dark" || (saved !== "light" && prefersDark)
+    );
   }, []);
 
   const toggleTheme = () => {
+    const nowDark = !document.documentElement.classList.contains("dark");
+    document.documentElement.classList.toggle("dark", nowDark);
+
     try {
-      document.documentElement.classList.toggle("dark");
-      const nowDark = document.documentElement.classList.contains("dark");
-      setIsDark(nowDark);
       localStorage.setItem("theme", nowDark ? "dark" : "light");
-    } catch (e) {
-      // ignore
+    } catch (error) {
+      console.error("Could not save the theme preference.", error);
     }
   };
 

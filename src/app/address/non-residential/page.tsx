@@ -9,7 +9,6 @@ import {
   Users,
   CheckCircle,
 } from "lucide-react";
-import CommingSoon from "@/components/CommingSoon";
 
 const NonResidentialPage = () => {
   const breadcrumbItems = [

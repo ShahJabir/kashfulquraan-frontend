@@ -175,10 +175,10 @@ const LoginPage = () => {
                     </label>
                   </div>
                   <Link
-                    href="/forgot-password"
+                    href="/contact"
                     className="text-sm text-[#52C755] hover:text-[#056608] transition-colors duration-200"
                   >
-                    পাসওয়ার্ড ভুলে গেছেন?
+                    পাসওয়ার্ড ভুলে গেছেন? যোগাযোগ করুন
                   </Link>
                 </div>
 

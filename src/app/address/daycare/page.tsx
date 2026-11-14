@@ -3,7 +3,6 @@ import { NoticeCard } from "@/components/cards/NoticeCard";
 import { NormalCard } from "@/components/cards/NormalCard";
 import React from "react";
 import { Utensils, Home, BookOpen, GraduationCap, Users, CheckCircle, Moon, Sun } from "lucide-react";
-import CommingSoon from "@/components/CommingSoon";
 
 const DayCarePage = () => {
   const breadcrumbItems = [

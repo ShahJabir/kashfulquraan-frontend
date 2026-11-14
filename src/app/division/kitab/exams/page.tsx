@@ -3,8 +3,6 @@ import { NormalCard } from "@/components/cards/NormalCard";
 import { NoticeCard } from "@/components/cards/NoticeCard";
 import React from "react";
 import { BookOpen, Clock, Users, Star, Award, Target } from "lucide-react";
-import FeeCard from "@/components/cards/FeeCard";
-import { ExtraYearlyFees } from "@/constants/fees";
 import ExamSchedule from "@/components/ExamSchedule";
 
 const ExamsPage = () => {

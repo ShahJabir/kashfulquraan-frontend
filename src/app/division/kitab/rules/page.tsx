@@ -1,5 +1,4 @@
 import { NormalCard } from "@/components/cards/NormalCard";
-import CommingSoon from "@/components/CommingSoon";
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { CheckCircle } from "lucide-react";
 import React from "react";

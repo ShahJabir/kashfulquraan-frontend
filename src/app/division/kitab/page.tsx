@@ -3,7 +3,6 @@ import { NormalCard } from '@/components/cards/NormalCard';
 import { NoticeCard } from '@/components/cards/NoticeCard';
 import React from 'react';
 import { BookOpen, Clock, Users, Award, CheckCircle } from 'lucide-react';
-import CommingSoon from '@/components/CommingSoon';
 
 const KitabPage = () => {
     const breadcrumbItems = [

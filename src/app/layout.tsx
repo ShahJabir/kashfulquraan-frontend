@@ -26,7 +26,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="bn-BD" suppressHydrationWarning>
       <head>
         <script
           dangerouslySetInnerHTML={{

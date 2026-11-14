@@ -1,7 +1,7 @@
 import React from "react";
 import { notFound } from "next/navigation";
 import { sampleEvents } from "@/data/events";
-import { Calendar, Download, AlertCircle, Bell, Megaphone } from "lucide-react";
+import { Calendar, Download } from "lucide-react";
 import Link from "next/link";
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 
@@ -27,41 +27,6 @@ const EventPage = async ({ params }: EventPageProps) => {
       day: "numeric",
     });
   };
-
-  const getEventTypeStyles = (type: string) => {
-    switch (type) {
-      case "urgent":
-        return {
-          badge:
-            "bg-red-100 dark:bg-red-900/30 text-red-800 dark:text-red-200 border-red-200 dark:border-red-800",
-          icon: <AlertCircle className="h-5 w-5" />,
-          label: "জরুরী",
-        };
-      case "warning":
-        return {
-          badge:
-            "bg-yellow-100 dark:bg-yellow-900/30 text-yellow-800 dark:text-yellow-200 border-yellow-200 dark:border-yellow-800",
-          icon: <Megaphone className="h-5 w-5" />,
-          label: "সতর্কতা",
-        };
-      case "event":
-        return {
-          badge:
-            "bg-blue-100 dark:bg-blue-900/30 text-blue-800 dark:text-blue-200 border-blue-200 dark:border-blue-800",
-          icon: <Bell className="h-5 w-5" />,
-          label: "অনুষ্ঠান",
-        };
-      default:
-        return {
-          badge:
-            "bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-gray-200 border-gray-200 dark:border-gray-700",
-          icon: <Bell className="h-5 w-5" />,
-          label: "সাধারণ",
-        };
-    }
-  };
-
-  const typeStyles = getEventTypeStyles(event.type);
 
   // Convert Google Drive link to embeddable format
   const getEmbedUrl = (url: string) => {

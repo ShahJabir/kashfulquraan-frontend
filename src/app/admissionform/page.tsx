@@ -5,6 +5,40 @@ import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { User, Users, MapPin, CheckCircle, ArrowUpRight } from "lucide-react";
 import { FormData } from "@/types/admissionform";
 
+type StepIndicatorProps = {
+  currentStep: number;
+  step: number;
+  label: string;
+  icon: React.ReactNode;
+};
+
+function StepIndicator({ currentStep, step, label, icon }: StepIndicatorProps) {
+  return (
+    <div className="flex flex-col items-center flex-1">
+      <div
+        className={`w-12 h-12 rounded-full flex items-center justify-center transition-all ${
+          currentStep === step
+            ? "bg-custom-green-light text-white scale-110"
+            : currentStep > step
+            ? "bg-gray-400 dark:bg-gray-600 text-white"
+            : "bg-gray-200 dark:bg-gray-700 text-gray-500 dark:text-gray-400"
+        }`}
+      >
+        {icon}
+      </div>
+      <p
+        className={`text-xs mt-2 font-medium ${
+          currentStep === step
+            ? "text-custom-green-light dark:text-custom-green-light"
+            : "text-gray-500 dark:text-gray-400"
+        }`}
+      >
+        {label}
+      </p>
+    </div>
+  );
+}
+
 const AdmissionFormPage = () => {
   const [currentStep, setCurrentStep] = useState(1);
   const [formData, setFormData] = useState<FormData>({
@@ -84,39 +118,6 @@ const AdmissionFormPage = () => {
     // Handle form submission
   };
 
-  const StepIndicator = ({
-    step,
-    label,
-    icon,
-  }: {
-    step: number;
-    label: string;
-    icon: React.ReactNode;
-  }) => (
-    <div className="flex flex-col items-center flex-1">
-      <div
-        className={`w-12 h-12 rounded-full flex items-center justify-center transition-all ${
-          currentStep === step
-            ? "bg-custom-green-light text-white scale-110"
-            : currentStep > step
-            ? "bg-gray-400 dark:bg-gray-600 text-white"
-            : "bg-gray-200 dark:bg-gray-700 text-gray-500 dark:text-gray-400"
-        }`}
-      >
-        {icon}
-      </div>
-      <p
-        className={`text-xs mt-2 font-medium ${
-          currentStep === step
-            ? "text-custom-green-light dark:text-custom-green-light"
-            : "text-gray-500 dark:text-gray-400"
-        }`}
-      >
-        {label}
-      </p>
-    </div>
-  );
-
   return (
     <div className="min-h-screen bg-gradient-to-br from-emerald-50 via-white to-teal-50 dark:from-gray-900 dark:via-gray-900 dark:to-gray-900">
       <Breadcrumb items={breadcrumbItems} />
@@ -137,16 +138,19 @@ const AdmissionFormPage = () => {
               style={{ width: `${((currentStep - 1) / 2) * 100}%` }}
             ></div>
             <StepIndicator
+              currentStep={currentStep}
               step={1}
               label="Student information"
               icon={<User className="w-6 h-6" />}
             />
             <StepIndicator
+              currentStep={currentStep}
               step={2}
               label="Parents"
               icon={<Users className="w-6 h-6" />}
             />
             <StepIndicator
+              currentStep={currentStep}
               step={3}
               label="Adress"
               icon={<MapPin className="w-6 h-6" />}
