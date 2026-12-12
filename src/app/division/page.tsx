@@ -1,7 +1,6 @@
-import CommingSoon from '@/components/CommingSoon';
-// import Courses from '@/components/Courses'
-import { Breadcrumb } from '@/components/ui/breadcrumb';
-import React from 'react'
+import CommingSoon from "@/components/CommingSoon";
+import Courses from "@/components/Courses";
+import { Breadcrumb } from "@/components/ui/breadcrumb";
 
 const DivisionPage = () => {
   const breadcrumbItems = [
@@ -12,10 +11,10 @@ const DivisionPage = () => {
   return (
     <div>
       <Breadcrumb items={breadcrumbItems} />
-      <CommingSoon />
-        {/* <Courses /> */}
+      {/* <CommingSoon /> */}
+      <Courses />
     </div>
-  )
-}
+  );
+};
 
-export default DivisionPage
+export default DivisionPage;

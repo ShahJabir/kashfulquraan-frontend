@@ -2,14 +2,8 @@
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { NormalCard } from "@/components/cards/NormalCard";
 import { NoticeCard } from "@/components/cards/NoticeCard";
-import React from "react";
-import {
-  BookOpen,
-  Clock,
-  Star,
-  Heart,
-  ArrowUpRight,
-} from "lucide-react";
+
+import { BookOpen, Clock, Star, Heart, ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import MaskedDiv from "@/components/ui/masked-div";
 import { useRouter } from "next/navigation";
@@ -69,7 +63,7 @@ const HifzPage = () => {
     { label: "হিফজ বিভাগ", isActive: true },
   ];
 
-  const commingSoon = true;
+  const commingSoon = false;
   const router = useRouter();
 
   const handleDepartmentClick = (depSlug: string) => {
@@ -88,17 +82,15 @@ const HifzPage = () => {
     "মত্তুদ্ধে নাজরানার মিশনের শিক্ষার্থীদের গেখামনাত পরাজিতিম প্রয়োজনীয় বিষয়াবলী গেখারই নিয়ে যেতে পারবেন।",
   ];
 
-
   if (commingSoon) {
     return (
       <div>
         <CommingSoon />
       </div>
-    )
+    );
   }
 
   return (
-
     <div>
       <div>
         <Breadcrumb items={breadcrumbItems} />
